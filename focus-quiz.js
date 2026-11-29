@@ -20,6 +20,15 @@
 .fq-sumrow{border-top:2px dashed #f2e1d2;padding-top:10px;margin-top:10px}.fq-sumlabel{font-weight:900;color:#63493f;font-size:17px;display:flex;gap:8px;align-items:center}.fq-sumlabel span{font-size:26px}.fq-sumrow .fq-forms{margin:8px 0 4px}.fq-phrase{margin:8px 0 2px;padding:6px 12px}.fq-phrase p{align-items:center}
 @media(max-width:550px){.fq-forms{grid-template-columns:repeat(2,minmax(0,1fr))}.fq-form.all{grid-column:span 2}.fq-icon{font-size:40px;padding:9px}}`;
  document.head.appendChild(css);
+ // 闖關頁面的中文字體：jf 粉圓（Huninn，Google Fonts，圓體，Kuo 覺得原本系統字體不好看）
+ const font = document.createElement('link'); font.rel = 'stylesheet'; font.href = 'https://fonts.googleapis.com/css2?family=Huninn&display=swap';
+ document.head.appendChild(font);
+ const fontCss = document.createElement('style');
+ fontCss.textContent = `#app.fq-font,#app.fq-font button,#app.fq-font h1,#app.fq-font h2,#app.fq-font h3{font-family:'Huninn',ui-rounded,'Noto Sans TC','PingFang TC',system-ui,sans-serif}
+#app.fq-font h1,#app.fq-font h2,#app.fq-font h3,#app.fq-font strong,#app.fq-font b,#app.fq-font .fq-cardtitle,#app.fq-font .fq-num,#app.fq-font .fq-text,#app.fq-font .fq-sumlabel,#app.fq-font .fq-mine,#app.fq-font .fq-trap,#app.fq-font .fq-steps span,#app.fq-font .fq-verdict,#app.fq-font .grammar-option,#app.fq-font .btn,#app.fq-font .fq-ex p,#app.fq-font .answer,#app.fq-font .fq-form small,#app.fq-font .fq-cardtitle small,#app.fq-font .fq-ex small,#app.fq-font small,#app.fq-font .muted{font-weight:400}`;
+ document.head.appendChild(fontCss);
+ const fontOn = on => { const a = $('app'); if (a) a.classList.toggle('fq-font', on); };
+ document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#tabs')) fontOn(false); }, true);
 
  const shuffleArr = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
  const storeKey = () => 'kitten-academy-focus:' + (db.active || '訪客');
@@ -60,6 +69,7 @@
      <div class="progress"><div style="width:${run.at / n * 100}%"></div></div>${steps()}`;
  }
  function show() {
+   fontOn(true);
    stop(); stage = 'focus'; header();
    ({q1: () => question('q1'), card: showCard, q2: () => question('q2'), q3: () => question('q3')})[run.step]();
    window.scrollTo({top: 0});
@@ -151,7 +161,7 @@
    $('fq-exit').onclick = exit;
  }
  function finish() {
-   stop(); stage = 'focus-end'; header();
+   stop(); stage = 'focus-end'; header(); fontOn(true);
    const {pack, missed, retry} = run, n = pack.sets.length, np = pack.sets.reduce((t, x) => t + prac(x).length, 0);
    let body;
    if (!retry) {
@@ -192,7 +202,7 @@
  const previous = window.onHomeRendered;
  window.onHomeRendered = function() {
    if (previous) previous();
-   stop(); run = null;
+   stop(); run = null; fontOn(false);
    load().then(list => {
      const search = $('search-wrap');
      if (!search || stage !== 'home' || $('focus-box') || !list.length) return;
