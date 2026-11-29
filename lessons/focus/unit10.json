@@ -2,7 +2,7 @@
  "id": "focus-unit10",
  "unit": "unit10",
  "title": "Unit 10 文法語意闖關",
- "subtitle": "課本 p.88–96 · 10 組易混淆重點，約 10 分鐘",
+ "subtitle": "課本 p.88–96 · 10 組易混淆重點，每組練習 5 題，約 15–20 分鐘",
  "sets": [
   {
    "id": "lie",
@@ -125,32 +125,78 @@
     },
     "trap": "lay 撞衫了！「躺」的過去式 lay ＝「放置」的原形 lay。看時態，再看後面有沒有接被放的東西。"
    },
-   "q2": {
-    "q": "Tom ____ to his parents about his grades yesterday.",
+   "q3": {
+    "q": "Yesterday I ____ in bed until noon.",
     "choices": [
-     "lied",
      "lay",
      "laid",
+     "lied",
      "lain"
     ],
     "answer": 0,
-    "explain": "對父母「說謊」→ lie（說謊）的過去式 lied。lay 是「躺」的過去式，laid 是「放置」的過去式。"
+    "explain": "昨天「躺」在床上 → lie（躺）的過去式 lay。"
    },
-   "q3": {
-    "q": "Our school ____ at the foot of a mountain.",
-    "choices": [
-     "lies",
-     "lays",
-     "lie",
-     "laid"
-    ],
-    "answer": 0,
-    "explain": "「位於」用 lie；主詞 Our school 是第三人稱單數、現在式 → lies。lays 是「放置」。"
-   }
+   "practice": [
+    {
+     "q": "Tom ____ to his parents about his grades yesterday.",
+     "choices": [
+      "lied",
+      "lay",
+      "laid",
+      "lain"
+     ],
+     "answer": 0,
+     "explain": "對父母「說謊」→ lie（說謊）的過去式 lied。lay 是「躺」的過去式，laid 是「放置」的過去式。"
+    },
+    {
+     "q": "The cat is ____ in the sun.",
+     "choices": [
+      "lying",
+      "laying",
+      "lieing",
+      "lain"
+     ],
+     "answer": 0,
+     "explain": "貓「躺」在陽光下，後面沒有接被放的東西 → lie 的 V-ing：lying。laying 是「放置」。"
+    },
+    {
+     "q": "The old letter had ____ in the drawer for years.",
+     "choices": [
+      "lain",
+      "laid",
+      "lied",
+      "lay"
+     ],
+     "answer": 0,
+     "explain": "信「躺／放在」抽屜裡，自己待著，沒有受詞 → lie 的過去分詞 lain（had lain）。"
+    },
+    {
+     "q": "Please ____ the baby gently on the bed.",
+     "choices": [
+      "lay",
+      "lie",
+      "lain",
+      "lied"
+     ],
+     "answer": 0,
+     "explain": "把寶寶「放」到床上，後面有受詞 the baby → lay（放置）。"
+    },
+    {
+     "q": "Taiwan ____ off the southeast coast of China.",
+     "choices": [
+      "lies",
+      "lays",
+      "laid",
+      "lied"
+     ],
+     "answer": 0,
+     "explain": "「位於」用 lie，主詞單數、現在式 → lies。"
+    }
+   ]
   },
   {
    "id": "rise-raise",
-   "title": "rise vs. raise",
+   "title": "rise（自己升）vs. raise（把東西舉起）",
    "q1": {
     "q": "____ your hand if you know the answer.",
     "zh": "如果知道答案，請舉手。",
@@ -247,32 +293,78 @@
     },
     "trap": "沒有 rised 這個字！動詞後面有接東西 → raise；沒有 → rise。"
    },
-   "q2": {
-    "q": "Prices ____ a lot last year.",
-    "choices": [
-     "rose",
-     "raised",
-     "rised",
-     "risen"
-    ],
-    "answer": 0,
-    "explain": "價格自己上漲，後面沒有受詞 → rise，過去式 rose。raised 後面要接東西；沒有 rised 這個字。"
-   },
    "q3": {
-    "q": "The students ____ money for the homeless last month.",
+    "q": "The river ____ after the heavy rain.",
     "choices": [
-     "raised",
      "rose",
+     "raised",
      "rised",
      "risen"
     ],
     "answer": 0,
-    "explain": "募款 raise money，money 是受詞 → raise，過去式 raised。"
-   }
+    "explain": "河水自己上漲，沒有受詞 → rise 的過去式 rose。"
+   },
+   "practice": [
+    {
+     "q": "Prices ____ a lot last year.",
+     "choices": [
+      "rose",
+      "raised",
+      "rised",
+      "risen"
+     ],
+     "answer": 0,
+     "explain": "價格自己上漲，後面沒有受詞 → rise，過去式 rose。raised 後面要接東西；沒有 rised 這個字。"
+    },
+    {
+     "q": "The farmer ____ chickens and pigs on his farm.",
+     "choices": [
+      "raises",
+      "rises",
+      "rose",
+      "risen"
+     ],
+     "answer": 0,
+     "explain": "「飼養」雞和豬，後面有受詞 → raise，主詞單數 → raises。"
+    },
+    {
+     "q": "The number of students has ____ this year.",
+     "choices": [
+      "risen",
+      "raised",
+      "rose",
+      "rised"
+     ],
+     "answer": 0,
+     "explain": "人數自己增加，沒有受詞 → rise 的過去分詞 risen（has risen）。"
+    },
+    {
+     "q": "Our boss ____ our pay last month.",
+     "choices": [
+      "raised",
+      "rose",
+      "risen",
+      "rised"
+     ],
+     "answer": 0,
+     "explain": "老闆「調高」薪水，有受詞 our pay → raise 的過去式 raised。"
+    },
+    {
+     "q": "Smoke was ____ from the chimney.",
+     "choices": [
+      "rising",
+      "raising",
+      "rose",
+      "risen"
+     ],
+     "answer": 0,
+     "explain": "煙自己往上升，沒有受詞 → rise 的 V-ing：rising。"
+    }
+   ]
   },
   {
    "id": "allow",
-   "title": "allow sb to V",
+   "title": "allow sb to V（≠ let sb V）",
    "q1": {
     "q": "My parents wouldn't allow me ____ out alone.",
     "zh": "我爸媽不允許我一個人出門。",
@@ -355,32 +447,78 @@
     },
     "trap": "let me go ✓、let me to go ✗；allow me to go ✓、allow me go ✗。"
    },
-   "q2": {
-    "q": "My mom lets me use her laptop, but she doesn't allow me ____ games on it.",
-    "choices": [
-     "to play",
-     "play",
-     "playing",
-     "played"
-    ],
-    "answer": 0,
-    "explain": "let me use（let 不加 to），allow me to play（allow 要加 to）。"
-   },
    "q3": {
-    "q": "Students are not allowed ____ food into the library.",
+    "q": "Mom ____ me stay up late on Fridays.",
     "choices": [
-     "to bring",
-     "bring",
-     "bringing",
-     "brought"
+     "lets",
+     "allows",
+     "asks",
+     "wants"
     ],
     "answer": 0,
-    "explain": "被動 be allowed to V：被允許做某事。"
-   }
+    "explain": "空格後面是 me + 原形 stay → let me stay。allows、asks、wants 後面都要 to stay。"
+   },
+   "practice": [
+    {
+     "q": "My mom lets me use her laptop, but she doesn't allow me ____ games on it.",
+     "choices": [
+      "to play",
+      "play",
+      "playing",
+      "played"
+     ],
+     "answer": 0,
+     "explain": "let me use（let 不加 to），allow me to play（allow 要加 to）。"
+    },
+    {
+     "q": "Students are not allowed ____ food into the library.",
+     "choices": [
+      "to bring",
+      "bring",
+      "bringing",
+      "brought"
+     ],
+     "answer": 0,
+     "explain": "被動 be allowed to V：被允許做某事。"
+    },
+    {
+     "q": "My dad won't let me ____ out late.",
+     "choices": [
+      "go",
+      "to go",
+      "going",
+      "went"
+     ],
+     "answer": 0,
+     "explain": "let + 人 + 原形 V，不加 to。"
+    },
+    {
+     "q": "Smoking is not ____ in this building.",
+     "choices": [
+      "allowed",
+      "allowing",
+      "allow",
+      "to allow"
+     ],
+     "answer": 0,
+     "explain": "事情不被允許 → be not allowed。"
+    },
+    {
+     "q": "The teacher allowed us ____ our dictionaries during the test.",
+     "choices": [
+      "to use",
+      "use",
+      "using",
+      "used"
+     ],
+     "answer": 0,
+     "explain": "allow + 人 + to V。"
+    }
+   ]
   },
   {
    "id": "sure",
-   "title": "be sure to / of / that",
+   "title": "sure 後面接什麼？",
    "q1": {
     "q": "When traveling to Paris, be sure ____ the Eiffel Tower.",
     "zh": "到巴黎旅遊時，一定要去看看艾菲爾鐵塔。",
@@ -460,32 +598,78 @@
     },
     "trap": "be sure of 後面不能接原形動詞；be sure that 後面一定要有主詞。"
    },
-   "q2": {
-    "q": "Are you sure ____ the answer? Please check it again.",
-    "choices": [
-     "about",
-     "to",
-     "that",
-     "at"
-    ],
-    "answer": 0,
-    "explain": "後面是名詞 the answer → be sure of / about + 名詞。"
-   },
    "q3": {
-    "q": "I'm sure ____ my team will win the game tonight.",
+    "q": "Be sure ____ your homework before dinner.",
     "choices": [
-     "that",
-     "of",
-     "about",
-     "to"
+     "to finish",
+     "finishing",
+     "of finish",
+     "that finish"
     ],
     "answer": 0,
-    "explain": "後面是完整句子（my team will win…）→ be sure (that) + 句子。"
-   }
+    "explain": "提醒「一定要」做 → be sure to V。"
+   },
+   "practice": [
+    {
+     "q": "Are you sure ____ the answer? Please check it again.",
+     "choices": [
+      "about",
+      "to",
+      "that",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "後面是名詞 the answer → be sure of / about + 名詞。"
+    },
+    {
+     "q": "I'm sure ____ my team will win the game tonight.",
+     "choices": [
+      "that",
+      "of",
+      "about",
+      "to"
+     ],
+     "answer": 0,
+     "explain": "後面是完整句子（my team will win…）→ be sure (that) + 句子。"
+    },
+    {
+     "q": "Be sure ____ off the lights before you leave.",
+     "choices": [
+      "to turn",
+      "turning",
+      "of turn",
+      "that turn"
+     ],
+     "answer": 0,
+     "explain": "提醒別人「一定要」做某事 → be sure to V。"
+    },
+    {
+     "q": "Please make sure ____ the door is locked.",
+     "choices": [
+      "that",
+      "of",
+      "to",
+      "about"
+     ],
+     "answer": 0,
+     "explain": "後面是完整句子（the door is locked）→ make sure (that) + 句子。"
+    },
+    {
+     "q": "Jack is very sure ____ himself.",
+     "choices": [
+      "of",
+      "to",
+      "that",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "後面是名詞／代名詞 himself → be sure of。be sure of oneself＝有自信。"
+    }
+   ]
   },
   {
    "id": "either",
-   "title": "either 的用法",
+   "title": "either 的常考用法",
    "q1": {
     "q": "Josh can't sing, and he can't dance ____.",
     "zh": "喬許不會唱歌，也不會跳舞。",
@@ -565,32 +749,78 @@
     },
     "trap": "Either you or he ___ → 看 he → is；Either he or you ___ → 看 you → are。"
    },
-   "q2": {
-    "q": "Amy didn't finish her homework, and Ben didn't ____.",
-    "choices": [
-     "either",
-     "too",
-     "neither",
-     "also"
-    ],
-    "answer": 0,
-    "explain": "前後都是否定句（didn't），句尾的「也」用 either。"
-   },
    "q3": {
-    "q": "Either Tom or his parents ____ going to pick you up.",
+    "q": "Either my brother or I ____ going to cook dinner tonight.",
     "choices": [
-     "are",
-     "is",
      "am",
+     "is",
+     "are",
      "be"
     ],
     "answer": 0,
-    "explain": "either A or B 的動詞跟靠近的 B（his parents，複數）→ are。"
-   }
+    "explain": "either A or B 的動詞跟靠近的 B（I）→ am。"
+   },
+   "practice": [
+    {
+     "q": "Amy didn't finish her homework, and Ben didn't ____.",
+     "choices": [
+      "either",
+      "too",
+      "neither",
+      "also"
+     ],
+     "answer": 0,
+     "explain": "前後都是否定句（didn't），句尾的「也」用 either。"
+    },
+    {
+     "q": "Either Tom or his parents ____ going to pick you up.",
+     "choices": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "answer": 0,
+     "explain": "either A or B 的動詞跟靠近的 B（his parents，複數）→ are。"
+    },
+    {
+     "q": "I like this song, and my sister likes it ____.",
+     "choices": [
+      "too",
+      "either",
+      "neither",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "前後都是肯定句 → 句尾的「也」用 too。"
+    },
+    {
+     "q": "\"I don't eat meat.\" \"____ do I.\"",
+     "choices": [
+      "Neither",
+      "Either",
+      "Too",
+      "So"
+     ],
+     "answer": 0,
+     "explain": "附和否定句「我也不」→ Neither do I.（neither 自己就是否定）。"
+    },
+    {
+     "q": "You can choose ____ the red one or the blue one.",
+     "choices": [
+      "either",
+      "neither",
+      "both",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "either A or B：不是 A 就是 B。neither 要配 nor，both 要配 and。"
+    }
+   ]
   },
   {
    "id": "except",
-   "title": "except vs. besides",
+   "title": "except（排除）vs. besides（加上）",
    "q1": {
     "q": "No one can do it ____ Peter.",
     "zh": "除了彼得以外，沒有人能做這件事。",
@@ -661,8 +891,8 @@
     },
     "trap": "beside（在旁邊）≠ besides（除了……還有），差一個 s 意思完全不同。"
    },
-   "q2": {
-    "q": "All the students ____ Kevin passed the test. Kevin was the only one who failed.",
+   "q3": {
+    "q": "I like all fruits ____ bananas. I never eat them.",
     "choices": [
      "except",
      "besides",
@@ -670,23 +900,69 @@
      "unless"
     ],
     "answer": 0,
-    "explain": "Kevin 沒通過，是被「排除」的那個 → except。"
+    "explain": "從不吃香蕉 → 被排除 → except。"
    },
-   "q3": {
-    "q": "____ English, Mia can also speak Japanese and Korean.",
-    "choices": [
-     "Besides",
-     "Except",
-     "Beside",
-     "Unless"
-    ],
-    "answer": 0,
-    "explain": "會英文，「還」會日文和韓文 → 加上去 → Besides。"
-   }
+   "practice": [
+    {
+     "q": "All the students ____ Kevin passed the test. Kevin was the only one who failed.",
+     "choices": [
+      "except",
+      "besides",
+      "beside",
+      "unless"
+     ],
+     "answer": 0,
+     "explain": "Kevin 沒通過，是被「排除」的那個 → except。"
+    },
+    {
+     "q": "____ English, Mia can also speak Japanese and Korean.",
+     "choices": [
+      "Besides",
+      "Except",
+      "Beside",
+      "Unless"
+     ],
+     "answer": 0,
+     "explain": "會英文，「還」會日文和韓文 → 加上去 → Besides。"
+    },
+    {
+     "q": "The store is open every day ____ Monday.",
+     "choices": [
+      "except",
+      "besides",
+      "beside",
+      "unless"
+     ],
+     "answer": 0,
+     "explain": "星期一不開 → 被排除 → except。"
+    },
+    {
+     "q": "Amy sat ____ me in class.",
+     "choices": [
+      "beside",
+      "besides",
+      "except",
+      "unless"
+     ],
+     "answer": 0,
+     "explain": "坐在我「旁邊」→ beside（沒有 s）。"
+    },
+    {
+     "q": "The trip was great, ____ it rained a lot.",
+     "choices": [
+      "except",
+      "besides",
+      "beside",
+      "without"
+     ],
+     "answer": 0,
+     "explain": "except 當連接詞接句子：只不過……。"
+    }
+   ]
   },
   {
    "id": "stay",
-   "title": "stay + 形容詞",
+   "title": "stay 的用法",
    "q1": {
     "q": "To stay ____, you should exercise regularly.",
     "zh": "要保持健康，你就應規律運動。",
@@ -777,32 +1053,78 @@
     },
     "trap": "stay healthily ✗、stay quietly ✗ → 保持什麼狀態要用形容詞。"
    },
-   "q2": {
-    "q": "Please stay ____ while the baby is sleeping.",
-    "choices": [
-     "quiet",
-     "quietly",
-     "quietness",
-     "quiets"
-    ],
-    "answer": 0,
-    "explain": "stay＋形容詞 quiet（保持安靜）。quietly 是副詞。"
-   },
    "q3": {
-    "q": "The convenience store stays ____ 24 hours a day.",
+    "q": "Try to stay ____ during the test.",
     "choices": [
-     "open",
-     "opened",
-     "opening",
-     "openly"
+     "calm",
+     "calmly",
+     "calmness",
+     "calms"
     ],
     "answer": 0,
-    "explain": "open 本身就是形容詞「開著的」→ stay open。opened 是動詞「打開」的過去式／過去分詞。"
-   }
+    "explain": "stay＋形容詞 calm（保持冷靜）。calmly 是副詞。"
+   },
+   "practice": [
+    {
+     "q": "Please stay ____ while the baby is sleeping.",
+     "choices": [
+      "quiet",
+      "quietly",
+      "quietness",
+      "quiets"
+     ],
+     "answer": 0,
+     "explain": "stay＋形容詞 quiet（保持安靜）。quietly 是副詞。"
+    },
+    {
+     "q": "The convenience store stays ____ 24 hours a day.",
+     "choices": [
+      "open",
+      "opened",
+      "opening",
+      "openly"
+     ],
+     "answer": 0,
+     "explain": "open 本身就是形容詞「開著的」→ stay open。opened 是動詞「打開」的過去式／過去分詞。"
+    },
+    {
+     "q": "We stayed ____ my uncle's house in Tainan.",
+     "choices": [
+      "at",
+      "up",
+      "away",
+      "off"
+     ],
+     "answer": 0,
+     "explain": "stay「住」在某地方 → stay at + 地點。"
+    },
+    {
+     "q": "Don't stay ____ too late. You have school tomorrow.",
+     "choices": [
+      "up",
+      "away",
+      "at",
+      "off"
+     ],
+     "answer": 0,
+     "explain": "stay up＝熬夜。"
+    },
+    {
+     "q": "You should stay ____ from strangers.",
+     "choices": [
+      "away",
+      "up",
+      "off",
+      "out"
+     ],
+     "answer": 0,
+     "explain": "stay away from＝遠離。"
+    }
+   ]
   },
   {
    "id": "covered-filled",
-   "title": "covered with / filled with / full of",
+   "title": "be covered with / be filled with / be full of",
    "q1": {
     "q": "In winter, the mountain is covered ____ snow.",
     "zh": "冬天時，整座山被白雪覆蓋。",
@@ -873,28 +1195,74 @@
     },
     "trap": "filled of ✗、full with ✗ 是最常見的混搭錯誤。"
    },
-   "q2": {
-    "q": "The kitchen was filled ____ the smell of fresh bread.",
-    "choices": [
-     "with",
-     "of",
-     "from",
-     "at"
-    ],
-    "answer": 0,
-    "explain": "be filled with：充滿……。filled 配 with，不配 of。"
-   },
    "q3": {
-    "q": "The box is full ____ old toys.",
+    "q": "The bottle is full ____ juice.",
     "choices": [
      "of",
      "with",
      "by",
-     "in"
+     "at"
     ],
     "answer": 0,
-    "explain": "be full of：充滿……。形容詞 full 配 of。"
-   }
+    "explain": "形容詞 full 配 of。"
+   },
+   "practice": [
+    {
+     "q": "The kitchen was filled ____ the smell of fresh bread.",
+     "choices": [
+      "with",
+      "of",
+      "from",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "be filled with：充滿……。filled 配 with，不配 of。"
+    },
+    {
+     "q": "The box is full ____ old toys.",
+     "choices": [
+      "of",
+      "with",
+      "by",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "be full of：充滿……。形容詞 full 配 of。"
+    },
+    {
+     "q": "The ground was covered ____ leaves.",
+     "choices": [
+      "with",
+      "of",
+      "at",
+      "for"
+     ],
+     "answer": 0,
+     "explain": "be covered with：被……覆蓋。"
+    },
+    {
+     "q": "The glass is ____ of water.",
+     "choices": [
+      "full",
+      "filled",
+      "covered",
+      "fill"
+     ],
+     "answer": 0,
+     "explain": "後面是 of → be full of。filled 要配 with。"
+    },
+    {
+     "q": "Her eyes were ____ with tears.",
+     "choices": [
+      "filled",
+      "full",
+      "fill",
+      "filling"
+     ],
+     "answer": 0,
+     "explain": "後面是 with → be filled with。full 要配 of。"
+    }
+   ]
   },
   {
    "id": "piece",
@@ -978,32 +1346,78 @@
     },
     "trap": "修飾不可數名詞用 much / a lot of，不用 many。"
    },
-   "q2": {
-    "q": "Our new apartment doesn't have much ____ yet.",
-    "choices": [
-     "furniture",
-     "furnitures",
-     "a furniture",
-     "furniture's"
-    ],
-    "answer": 0,
-    "explain": "furniture 不可數：不加 -s、不加 a；much 也是修飾不可數名詞。"
-   },
    "q3": {
-    "q": "Please take out two ____ paper.",
+    "q": "She bought three ____ furniture for her new room.",
     "choices": [
      "pieces of",
      "piece of",
-     "papers of",
-     "paper of"
+     "furnitures of",
+     "furniture of"
     ],
     "answer": 0,
-    "explain": "兩張紙：piece 變複數 → two pieces of paper，paper 不變。"
-   }
+    "explain": "三件家具：piece 變複數 → three pieces of furniture。"
+   },
+   "practice": [
+    {
+     "q": "Our new apartment doesn't have much ____ yet.",
+     "choices": [
+      "furniture",
+      "furnitures",
+      "a furniture",
+      "furniture's"
+     ],
+     "answer": 0,
+     "explain": "furniture 不可數：不加 -s、不加 a；much 也是修飾不可數名詞。"
+    },
+    {
+     "q": "Please take out two ____ paper.",
+     "choices": [
+      "pieces of",
+      "piece of",
+      "papers of",
+      "paper of"
+     ],
+     "answer": 0,
+     "explain": "兩張紙：piece 變複數 → two pieces of paper，paper 不變。"
+    },
+    {
+     "q": "Let me give you ____: never give up.",
+     "choices": [
+      "a piece of advice",
+      "an advice",
+      "advices",
+      "a advice"
+     ],
+     "answer": 0,
+     "explain": "advice 不可數：用 a piece of advice。"
+    },
+    {
+     "q": "This painting is a beautiful ____ of art.",
+     "choices": [
+      "piece",
+      "pieces",
+      "peace",
+      "paper"
+     ],
+     "answer": 0,
+     "explain": "a piece of art＝一件藝術作品。peace 是「和平」。"
+    },
+    {
+     "q": "I have ____ homework to do tonight.",
+     "choices": [
+      "a lot of",
+      "many",
+      "a",
+      "two"
+     ],
+     "answer": 0,
+     "explain": "homework 不可數：不能用 many、a 或數字，要用 a lot of / much。"
+    }
+   ]
   },
   {
    "id": "watch-see",
-   "title": "watch vs. see",
+   "title": "watch 還是 see？",
    "q1": {
     "q": "It was so foggy that Greg could barely ____.",
     "zh": "天氣太霧了，所以葛瑞格看不太清楚。",
@@ -1100,28 +1514,74 @@
     },
     "trap": "看電影兩種都可以：watch a movie（看的過程）、see a movie（去看了一部電影）。"
    },
-   "q2": {
-    "q": "Could you ____ my little brother while I go to the store?",
-    "choices": [
-     "watch",
-     "see",
-     "look",
-     "read"
-    ],
-    "answer": 0,
-    "explain": "幫忙「看顧」某人 → watch（= look after）。"
-   },
    "q3": {
-    "q": "Oh, I ____. So that's how the machine works!",
+    "q": "My grandpa likes to ____ TV after dinner.",
     "choices": [
-     "see",
      "watch",
+     "see",
      "look",
      "read"
     ],
     "answer": 0,
-    "explain": "I see.＝我明白了。see 有「明白」的意思。"
-   }
+    "explain": "看電視 → watch TV（專心看一段時間）。"
+   },
+   "practice": [
+    {
+     "q": "Could you ____ my little brother while I go to the store?",
+     "choices": [
+      "watch",
+      "see",
+      "look",
+      "read"
+     ],
+     "answer": 0,
+     "explain": "幫忙「看顧」某人 → watch（= look after）。"
+    },
+    {
+     "q": "Oh, I ____. So that's how the machine works!",
+     "choices": [
+      "see",
+      "watch",
+      "look",
+      "read"
+     ],
+     "answer": 0,
+     "explain": "I see.＝我明白了。see 有「明白」的意思。"
+    },
+    {
+     "q": "You should ____ a doctor if you still feel sick.",
+     "choices": [
+      "see",
+      "watch",
+      "look",
+      "read"
+     ],
+     "answer": 0,
+     "explain": "看醫生 → see a doctor。"
+    },
+    {
+     "q": "____ out! There's a car coming!",
+     "choices": [
+      "Watch",
+      "See",
+      "Read",
+      "Make"
+     ],
+     "answer": 0,
+     "explain": "Watch out!＝小心！"
+    },
+    {
+     "q": "Did you ____ my glasses? I can't find them.",
+     "choices": [
+      "see",
+      "watch",
+      "look",
+      "read"
+     ],
+     "answer": 0,
+     "explain": "有沒有「看見」我的眼鏡 → see。"
+    }
+   ]
   }
  ]
 }

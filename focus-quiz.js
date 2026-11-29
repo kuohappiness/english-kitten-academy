@@ -1,6 +1,6 @@
 // 文法語意闖關：題庫在 lessons/focus/（例如 unit10.json）
-// 每組三步：第一題 → 重點卡（獨立一頁，3 秒後才出現「下一題」）→ 同類型第二題。
-// 第二題答錯的概念，最後進入「再練一次」：再看一次重點卡，再做第三題。
+// 每組三步：第一題 → 重點卡（一步一頁）→ 練習 5 題（practice，涵蓋重點卡的每個字義）。
+// 練習有答錯的概念，最後進入「再練一次」：再看一次重點卡，再做第三題。
 // 成績只存在這台裝置（localStorage），不影響闖關積分與排行榜。
 (function(){
  const FILES = ['focus/unit10.json'];
@@ -14,7 +14,7 @@
 .fq-ex{background:#f2faf7;border-radius:14px;padding:10px 14px;margin:12px 0}.fq-ex p{margin:6px 0;font-weight:800;color:#3c5f53;display:flex;gap:8px;align-items:flex-start}.fq-ex small{display:block;color:#7c968c;font-weight:700}
 .fq-say{border:0;background:#fff;border-radius:50%;width:34px;height:34px;box-shadow:0 2px 0 #b5dfc7;flex:0 0 auto}
 .fq-trap{background:#fff7e5;border:1px solid #f3daab;border-radius:14px;padding:10px 14px;font-weight:800;color:#8a5a2b;margin-top:12px}
-.fq-cardtitle{font-weight:900;color:#a48b6d;font-size:14px}.fq-dots{display:flex;gap:6px;margin:8px 0 14px}.fq-dots i{width:22px;height:7px;border-radius:5px;background:#f0e0d2}.fq-dots i.on{background:#ffab75}.fq-dots i.done{background:#b6e9d4}
+.fq-cardtitle{font-weight:900;color:#633d24;font-size:clamp(22px,4vw,30px);background:#ffe3c9;border-left:8px solid #ffab75;border-radius:16px;padding:12px 18px;margin:4px 0 6px;line-height:1.35}.fq-cardtitle small{display:block;font-size:13px;color:#a0663c;font-weight:900;letter-spacing:1px}.fq-dots{display:flex;gap:6px;margin:8px 0 14px}.fq-dots i{width:22px;height:7px;border-radius:5px;background:#f0e0d2}.fq-dots i.on{background:#ffab75}.fq-dots i.done{background:#b6e9d4}
 .fq-step{display:flex;gap:16px;align-items:center}.fq-icon{font-size:56px;line-height:1;background:#fff4e8;border-radius:22px;padding:12px;flex:0 0 auto}.fq-num{font-size:13px;font-weight:900;color:#c0703a}.fq-step h2{margin:2px 0 4px;color:#63493f;font-size:clamp(22px,4vw,28px)}.fq-text{margin:0;font-size:17px;color:#6b574b;font-weight:700;line-height:1.6}
 .fq-forms{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}.fq-form{border:2px solid #e2c7aa;border-bottom:4px solid #d6a97b;border-radius:14px;background:#fff9e9;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;color:#6b4f38}.fq-form small{font-size:12px;font-weight:800;color:#a48b6d}.fq-form b{font-size:19px}.fq-form i{font-style:normal;font-size:14px}.fq-form.all{background:#f2faf7;border-color:#b5dfc7;border-bottom-color:#81bfa6}.fq-form.all b{font-size:15px}
 .fq-sumrow{border-top:2px dashed #f2e1d2;padding-top:10px;margin-top:10px}.fq-sumlabel{font-weight:900;color:#63493f;font-size:17px;display:flex;gap:8px;align-items:center}.fq-sumlabel span{font-size:26px}.fq-sumrow .fq-forms{margin:8px 0 4px}.fq-phrase{margin:8px 0 2px;padding:6px 12px}.fq-phrase p{align-items:center}
@@ -39,7 +39,7 @@
  function card(p) {
    const b = loadBest()[p.id];
    return `<div class="homecard"><h2>🎯 ${esc(p.title)}</h2><p>${esc(p.subtitle || '')}</p>
-     <p class="smallnote">每組三步：先作答 → 看重點卡 → 同類型再一題。第二題答錯的概念，最後會再練一次。${b ? `<br>最佳成績：${b.score} / ${b.n}` : ''}</p>
+     <p class="smallnote">每組三步：先作答 → 看重點卡 → 練習 5 題。練習有答錯的概念，最後會再練一次。${b ? `<br>最佳成績：${b.score} / ${b.n}` : ''}</p>
      <div class="actions" style="margin-top:8px"><button class="btn ${b ? 'secondary' : 'primary'}" data-focus="${esc(p.id)}">${b ? '🔁 再闖一次' : '開始闖關 →'}</button></div>
      <p class="smallnote">闖關成績只記在這台裝置上，不影響闖關積分。</p></div>`;
  }
@@ -47,8 +47,9 @@
    run = {pack, at: 0, step: 'q1', right1: 0, right2: 0, missed: [], retry: false, list: pack.sets, pick: null};
    show();
  }
+ const prac = s => s.practice || [s.q2];
  function steps() {
-   const names = run.retry ? ['重點卡', '再練一題'] : ['第一題', '重點卡', '同類型再一題'];
+   const names = run.retry ? ['重點卡', '再練一題'] : ['第一題', '重點卡', `練習 ${prac(run.list[run.at]).length} 題`];
    const cur = run.retry ? {card: 0, q3: 1}[run.step] : {q1: 0, card: 1, q2: 2}[run.step];
    return `<div class="fq-steps">${names.map((n, i) => `<span class="${i < cur ? 'done' : i === cur ? 'on' : ''}">${i < cur ? '✓ ' : ''}${esc(n)}</span>`).join('')}</div>`;
  }
@@ -64,8 +65,8 @@
    window.scrollTo({top: 0});
  }
  function question(key) {
-   const s = run.list[run.at], q = s[key], order = shuffleArr(q.choices.map((_, i) => i));
-   const label = key === 'q1' ? '選出最正確的答案' : key === 'q2' ? '同類型再一題：剛剛的重點用得上嗎？' : '再練一題';
+   const s = run.list[run.at], list = prac(s), q = key === 'q2' ? list[run.pi || 0] : s[key], order = shuffleArr(q.choices.map((_, i) => i));
+   const label = key === 'q1' ? '選出最正確的答案' : key === 'q2' ? `練習 ${(run.pi || 0) + 1} / ${list.length}：剛剛的重點用得上嗎？` : '再練一題';
    $('app').innerHTML = `${top()}<div class="prompt grammar-prompt"><small>${label}</small><h2>${esc(q.q)}</h2></div>
      <div class="grammar-options">${order.map(i => `<button class="grammar-option" data-choice="${i}">${esc(q.choices[i])}</button>`).join('')}</div>
      <div id="fq-after"></div>
@@ -82,14 +83,14 @@
        $('fq-next').onclick = () => { run.step = 'card'; run.cardAt = 0; show(); };
        return;
      }
-     if (key === 'q2') { if (good) run.right2++; else run.missed.push(s); }
+     if (key === 'q2') { if (good) run.right2++; else if (!run.missed.includes(s)) run.missed.push(s); }
      if (key === 'q3' && !good) run.missed.push(s);
-     const last = run.at + 1 >= run.list.length;
+     const more = key === 'q2' && (run.pi || 0) + 1 < list.length, last = !more && run.at + 1 >= run.list.length;
      $('fq-after').innerHTML = `<div class="feedback ${good ? 'good' : ''}"><h3>${good ? '🐱🎉 答對了！' : '🐾 正確答案是「' + esc(q.choices[q.answer]) + '」'}</h3>
        <div class="answer">${esc(filled(q))}</div><p class="muted">${esc(q.explain || '')}</p>
-       <div class="actions">${speakBtn(filled(q))}<button class="btn mint" id="fq-next">${last ? '看成績 →' : '下一組 →'}</button></div></div>`;
+       <div class="actions">${speakBtn(filled(q))}<button class="btn mint" id="fq-next">${more ? '下一題 →' : last ? '看成績 →' : '下一組 →'}</button></div></div>`;
      bindSpeak($('fq-after'));
-     $('fq-next').onclick = () => { if (last) finish(); else { run.at++; run.step = run.retry ? 'card' : 'q1'; run.cardAt = 0; show(); } };
+     $('fq-next').onclick = () => { if (more) { run.pi++; show(); } else if (last) finish(); else { run.at++; run.step = run.retry ? 'card' : 'q1'; run.cardAt = 0; show(); } };
    });
    $('fq-exit').onclick = () => { if (confirm('確定結束這次闖關嗎？')) { stop(); run = null; home(); } };
  }
@@ -114,7 +115,7 @@
    else if (run.retry) mine = `<div class="fq-mine bad">🐾 這個重點上次沒過關，再看一次，等一下換一題練習。</div>`;
    else if (run.pick === q.answer) mine = `<div class="fq-mine good"><small>你剛剛答對了：${esc(filled(q))}</small>✅ 為什麼對：${esc(q.notes[q.answer])}</div>`;
    else mine = `<div class="fq-mine bad"><small>你剛剛選了「${esc(q.choices[run.pick])}」，正確是「${esc(q.choices[q.answer])}」：${esc(filled(q))}</small>❌ 你選的錯在哪：${esc(q.notes[run.pick])}<br>✅ 正確的理由：${esc(q.notes[q.answer])}</div>`;
-   const toQuestion = () => { run.step = run.retry ? 'q3' : 'q2'; show(); };
+   const toQuestion = () => { run.step = run.retry ? 'q3' : 'q2'; run.pi = 0; show(); };
    const exit = () => { if (run.browse || confirm('確定結束這次闖關嗎？')) { stop(); run = null; home(); } };
    if (!c.steps) {
      // 舊格式：一頁列完所有重點
@@ -140,7 +141,7 @@
        ${sm.rows.map(r => `<div class="fq-sumrow"><div class="fq-sumlabel"><span>${esc(r.icon || '')}</span>${esc(r.label)}</div>${formsHtml(r.forms)}${r.say ? `<div class="fq-ex fq-phrase"><p><button class="fq-say" type="button" data-say="${esc(r.say)}" title="聽發音">🔊</button><button class="fq-say" type="button" data-say="${esc(r.say)}" data-slow="1" title="慢速">🐢</button><span>${esc(r.say)}</span></p></div>` : ''}</div>`).join('')}
        ${c.trap ? `<div class="fq-trap">⚠️ 小陷阱：${esc(c.trap)}</div>` : ''}`;
    }
-   $('app').innerHTML = `${top()}${at === 0 ? mine : ''}<div class="fq-card"><div class="fq-cardtitle">📖 ${esc(c.title)}</div>${dots}${body}</div>
+   $('app').innerHTML = `${top()}${at === 0 ? mine : ''}<div class="fq-card"><div class="fq-cardtitle"><small>本組主題</small>📖 ${esc(c.title)}</div>${dots}${body}</div>
      <div class="actions">${at > 0 ? '<button class="btn secondary" id="fq-back">← 上一步</button>' : ''}<button class="btn primary" id="fq-go" disabled></button><button class="btn secondary" id="fq-exit">${run.browse ? '🏠 回首頁' : '🏠 結束闖關'}</button></div>`;
    bindSpeak($('app'));
    if ($('fq-back')) $('fq-back').onclick = () => { stop(); run.cardAt = at - 1; showCard(); };
@@ -151,13 +152,13 @@
  }
  function finish() {
    stop(); stage = 'focus-end'; header();
-   const {pack, missed, retry} = run, n = pack.sets.length;
+   const {pack, missed, retry} = run, n = pack.sets.length, np = pack.sets.reduce((t, x) => t + prac(x).length, 0);
    let body;
    if (!retry) {
      const score = run.right1 + run.right2;
-     saveBest(pack.id, score, n * 2);
-     if (score >= n * 2 * 0.8) party();
-     body = `<div class="scoreboard"><div class="scorebox"><b>${run.right1} / ${n}</b><small>第一題答對</small></div><div class="scorebox"><b>${run.right2} / ${n}</b><small>看完重點後答對</small></div><div class="scorebox"><b>${missed.length}</b><small>需要再練的概念</small></div></div>
+     saveBest(pack.id, score, n + np);
+     if (score >= (n + np) * 0.8) party();
+     body = `<div class="scoreboard"><div class="scorebox"><b>${run.right1} / ${n}</b><small>第一題答對</small></div><div class="scorebox"><b>${run.right2} / ${np}</b><small>看完重點後練習答對</small></div><div class="scorebox"><b>${missed.length}</b><small>需要再練的概念</small></div></div>
        ${missed.length ? `<div class="quiz-info" style="text-align:left"><strong>還不熟的重點</strong>${missed.map(s => `<p>• ${esc(s.card.title)}</p>`).join('')}</div>` : '<p class="quiz-info">看完重點後全部答對，太厲害了！</p>'}`;
    } else {
      body = missed.length

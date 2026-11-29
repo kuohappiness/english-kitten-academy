@@ -130,8 +130,10 @@ if (fs.existsSync(focusDir)) {
       const sw = `${file} 第 ${si + 1} 組（${s.id || '?'}）`;
       if (!/^[a-z0-9-]+$/.test(s.id || '') || ids.has(s.id)) err(sw, 'id 缺少、重複，或不是小寫英文／數字／減號'); ids.add(s.id);
       if (!s.title) err(sw, '缺少 title');
-      for (const k of ['q1', 'q2', 'q3']) {
-        const q = s[k], qw = `${sw} ${k}`;
+      if (!s.q2 && !(Array.isArray(s.practice) && s.practice.length)) err(sw, '需要練習題 practice（或舊格式 q2）');
+      const qs = [['q1', s.q1], ['q3', s.q3], ...(s.q2 ? [['q2', s.q2]] : []), ...(s.practice || []).map((x, i) => [`練習 ${i + 1}`, x])];
+      for (const [k, q] of qs) {
+        const qw = `${sw} ${k}`;
         if (!q || !q.q) { err(qw, '缺少題目'); continue; }
         if (q.q.split('____').length !== 2) err(qw, '題目要剛好一個 ____');
         if (!Array.isArray(q.choices) || q.choices.length !== 4 || new Set(q.choices).size !== 4) { err(qw, 'choices 必須是 4 個不重複的選項'); continue; }
