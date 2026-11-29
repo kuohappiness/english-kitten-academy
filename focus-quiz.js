@@ -3,7 +3,7 @@
 // 練習有答錯的概念，最後進入「再練一次」：再看一次重點卡，再做第三題。
 // 成績只存在這台裝置（localStorage），不影響闖關積分與排行榜。
 (function(){
- const FILES = ['focus/unit01.json', 'focus/unit02.json', 'focus/unit03.json', 'focus/unit10.json'];
+ const FILES = ['focus/unit01.json', 'focus/unit02.json', 'focus/unit03.json', 'focus/unit04.json', 'focus/unit08.json', 'focus/unit10.json'];
  const WAIT = 3; // 重點卡停留秒數
  const SEL_KEY = 'kitten-academy-focus-unit'; // 單元按鈕列上目前選的是不是闖關單元
  let packs = null, run = null, timer = null;
@@ -219,6 +219,7 @@
          b.onclick = () => { try { localStorage.setItem(SEL_KEY, p.id); } catch (_) {} const chip = $('unit-chip'); if (chip) chip.textContent = `📗 ${p.unitTitle || p.title}${p.pages ? ' · ' + p.pages : ''}`; start(p); };
          const num = el => { const m = /Unit\s*(\d+)/i.exec(el.textContent || ''); return m ? +m[1] : 0; };
          const mine = num(b), after = [...row.children].find(x => num(x) > mine);
+         row.querySelectorAll('button[disabled]').forEach(x => { if (num(x) === mine) x.remove(); }); // 拼句還沒上架（準備中）的單元，由闖關格式取代
          if (after) row.insertBefore(b, after); else row.appendChild(b);
        });
        if (chosen) row.querySelectorAll('[data-unit]').forEach(b => { b.classList.remove('primary'); b.classList.add('secondary'); });

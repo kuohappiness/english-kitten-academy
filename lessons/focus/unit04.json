@@ -1,0 +1,441 @@
+{
+  "id": "focus-unit04",
+  "unit": "unit04",
+  "title": "Unit 04 文法語意闖關",
+  "unitTitle": "Unit 04",
+  "pages": "課本 p.30–37",
+  "subtitle": "課本 p.30–37 · 10 組易混淆重點，每組練習 5 題，約 15–20 分鐘",
+  "sets": [
+    {
+      "id": "come",
+      "title": "come 的片語",
+      "q1": {
+        "q": "Harold came ____ a good idea for his school essay.",
+        "zh": "哈洛德想出一個好點子來寫學校的作文。",
+        "choices": ["up with", "across", "back", "from"],
+        "answer": 0,
+        "notes": [
+          "come up with＝想出（計畫、點子），後面接 a good idea 剛好。",
+          "come across＝偶遇、偶然發現，不是「想出」。",
+          "come back＝回來，後面不接 a good idea。",
+          "come from＝來自某地。"
+        ]
+      },
+      "card": {
+        "title": "come 的片語",
+        "steps": [
+          {"icon": "🚶", "title": "come – came – come", "text": "come 的過去分詞跟原形一樣。", "forms": ["come", "came", "come", "coming"], "example": {"en": "Aria came to the party and brought some cake.", "zh": "艾瑞亞來參加派對，也帶了些蛋糕。"}},
+          {"icon": "🏡", "title": "come from＝來自", "text": "說出身地，用現在式 come from。", "example": {"en": "Helen comes from a small town in the south of France.", "zh": "海倫來自南法的一個小鎮。"}},
+          {"icon": "👗", "title": "come across＝偶遇、偶然發現", "text": "沒有計畫，碰巧遇到人或東西。", "example": {"en": "Monica came across a pretty dress while she was shopping.", "zh": "莫妮卡逛街時偶然發現一件漂亮的洋裝。"}},
+          {"icon": "💡", "title": "come up with＝想出", "text": "想出點子、計畫、辦法。", "example": {"en": "Harold came up with a good idea for his school essay.", "zh": "哈洛德想出一個好點子來寫學校的作文。"}},
+          {"icon": "🔁", "title": "come back＝回來", "text": "再回到某個地方。", "example": {"en": "Dennis liked the restaurant so much that he came back many times.", "zh": "丹尼斯很喜歡這間餐廳，所以他再訪好幾次了。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🚶", "label": "三態", "forms": ["come", "came", "come", "coming"]},
+            {"icon": "🏡", "label": "來自", "say": "come from"},
+            {"icon": "👗", "label": "偶遇", "say": "come across"},
+            {"icon": "💡", "label": "想出", "say": "come up with"},
+            {"icon": "🔁", "label": "回來", "say": "come back"}
+          ]
+        },
+        "trap": "come up 少了 with ✗ → come up with an idea ○；Helen is come from ✗ → Helen comes from ○。"
+      },
+      "practice": [
+        {"q": "Where do you come ____?", "choices": ["from", "across", "up", "with"], "answer": 0, "explain": "come from＝來自。"},
+        {"q": "I came ____ an old photo while cleaning my room.", "choices": ["across", "up with", "from", "back"], "answer": 0, "explain": "打掃時「偶然發現」舊照片 → come across。"},
+        {"q": "We need to come up ____ a plan before Friday.", "choices": ["with", "across", "from", "to"], "answer": 0, "explain": "come up with＝想出計畫。"},
+        {"q": "Mom went to the store. She'll come ____ soon.", "choices": ["back", "across", "from", "up"], "answer": 0, "explain": "come back＝回來。"},
+        {"q": "Terry's friend came ____ him to his home after school.", "choices": ["with", "from", "across", "up"], "answer": 0, "explain": "come with sb＝和某人一起來。"}
+      ],
+      "q3": {"q": "Who came ____ the idea of a class trip?", "choices": ["up with", "across", "back", "from"], "answer": 0, "explain": "come up with the idea＝想出這個點子。"}
+    },
+    {
+      "id": "hundred",
+      "title": "hundred 和 thousand 加不加 s",
+      "q1": {
+        "q": "About two ____ people came to the concert.",
+        "zh": "大約兩百人來參加音樂會。",
+        "choices": ["hundred", "hundreds", "hundreds of", "hundred of"],
+        "answer": 0,
+        "notes": [
+          "數字＋hundred 時，不管前面數字多少，hundred 都不加 s。",
+          "前面有數字 two 時，hundred 不加 s。",
+          "hundreds of＝好幾百的，前面不能再放數字 two。",
+          "有數字時不加 of：two hundred people。"
+        ]
+      },
+      "card": {
+        "title": "hundred 和 thousand 加不加 s",
+        "steps": [
+          {"icon": "💯", "title": "數字＋hundred（不加 s）", "text": "one / two / three hundred，hundred 一律不加 s，也不加 of。", "example": {"en": "More than a hundred people attended the event.", "zh": "超過 1 百人參加這場活動。"}},
+          {"icon": "👥", "title": "hundreds of＝好幾百的", "text": "沒有確切數字、表示「很多」時，才加 s 和 of。", "example": {"en": "Nancy has hundreds of friends on Facebook.", "zh": "南希的臉書好友有上百位。"}},
+          {"icon": "✈️", "title": "數字＋thousand（不加 s）", "text": "thousand 也一樣：two thousand、five thousand。", "example": {"en": "On his trip, Carl flew over one thousand kilometers.", "zh": "卡爾的旅途飛了 1 千多公里。"}},
+          {"icon": "🏊", "title": "thousands of＝好幾千的", "text": "表示「很多很多」。", "example": {"en": "Craig has gone swimming thousands of times.", "zh": "克雷格去游泳好多次了。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "💯", "label": "有數字：不加 s、不加 of", "say": "two hundred people, three thousand dollars"},
+            {"icon": "👥", "label": "沒數字：加 s＋of", "say": "hundreds of people, thousands of times"}
+          ]
+        },
+        "trap": "two hundreds people ✗ → two hundred people ○；hundreds people ✗ → hundreds of people ○。"
+      },
+      "practice": [
+        {"q": "This bike costs three ____ dollars.", "choices": ["thousand", "thousands", "thousands of", "thousand of"], "answer": 0, "explain": "數字＋thousand，不加 s、不加 of。"},
+        {"q": "____ of birds fly south every winter.", "choices": ["Thousands", "Thousand", "Two thousands", "A thousands"], "answer": 0, "explain": "沒有確切數字的「好幾千」→ thousands of。"},
+        {"q": "Our school has about five ____ students.", "choices": ["hundred", "hundreds", "hundreds of", "hundred of"], "answer": 0, "explain": "數字＋hundred，不加 s、不加 of。"},
+        {"q": "I've heard this song hundreds ____ times.", "choices": ["of", "for", "in", "with"], "answer": 0, "explain": "hundreds of＋複數名詞＝好幾百的。"},
+        {"q": "The building is one ____ years old.", "choices": ["hundred", "hundreds", "hundreds of", "of hundred"], "answer": 0, "explain": "one hundred years old，hundred 不加 s。"}
+      ],
+      "q3": {"q": "There were ____ people at the night market.", "choices": ["thousands of", "thousand of", "thousands", "two thousands"], "answer": 0, "explain": "沒有確切數字的「好幾千人」→ thousands of people。"}
+    },
+    {
+      "id": "teach",
+      "title": "teach 的用法",
+      "q1": {
+        "q": "Carleen's father ____ her how to drive a car.",
+        "zh": "卡琳的爸爸教她如何開車。",
+        "choices": ["taught", "teached", "thought", "teaches to"],
+        "answer": 0,
+        "notes": [
+          "teach 的過去式是不規則的 taught。",
+          "teach 是不規則動詞，沒有 teached。",
+          "thought 是 think 的過去式，和 taught 長得很像，要小心。",
+          "teach 後面直接接人，不加 to。"
+        ]
+      },
+      "card": {
+        "title": "teach 的用法",
+        "steps": [
+          {"icon": "👨‍🏫", "title": "teach – taught – taught", "text": "小心 taught（教）和 thought（想）很像。", "forms": ["teach", "taught", "taught", "teaching"], "example": {"en": "Grant teaches his students about science.", "zh": "葛蘭特教他的學生自然科學。"}},
+          {"icon": "🚗", "title": "teach sb how to V＝教某人如何做", "text": "人直接放在 teach 後面，再接 how to V 或 to V。", "example": {"en": "Carleen's father taught her how to drive a car.", "zh": "卡琳的爸爸教她如何開車。"}},
+          {"icon": "🔬", "title": "teach sb about sth＝教某人某事物", "text": "教的主題前面可以加 about。", "example": {"en": "Grant teaches his students about science.", "zh": "葛蘭特教他的學生自然科學。"}},
+          {"icon": "👩‍🏫", "title": "teacher＝老師；work as＝擔任", "text": "work as a teacher＝當老師。", "example": {"en": "Mrs. Simpson works as a math teacher.", "zh": "辛普森女士的工作是一名數學老師。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "👨‍🏫", "label": "三態", "forms": ["teach", "taught", "taught", "teaching"]},
+            {"icon": "🚗", "label": "教某人做", "say": "teach sb how to do"},
+            {"icon": "🔬", "label": "教某人某事", "say": "teach sb about sth"}
+          ]
+        },
+        "trap": "teached ✗ → taught ○；thought 是「想」，不是「教」。"
+      },
+      "practice": [
+        {"q": "Ms. Wang ____ us English last year.", "choices": ["taught", "teached", "thought", "teach"], "answer": 0, "explain": "last year 用過去式 → taught。"},
+        {"q": "Can you teach me ____ to make dumplings?", "choices": ["how", "what", "that", "about"], "answer": 0, "explain": "teach sb how to V＝教某人如何做。"},
+        {"q": "Grandpa teaches the kids ____ old Taiwanese songs.", "choices": ["about", "with", "for", "at"], "answer": 0, "explain": "teach sb about sth＝教某人某事物。"},
+        {"q": "Emma works ____ an English teacher in Tainan.", "choices": ["as", "for", "like", "to"], "answer": 0, "explain": "work as＋職業＝擔任……。"},
+        {"q": "Who ____ you to swim?", "choices": ["taught", "thought", "teached", "teaching"], "answer": 0, "explain": "teach sb to V；過去式是 taught。"}
+      ],
+      "q3": {"q": "My sister has ____ me how to play the guitar.", "choices": ["taught", "teached", "thought", "teach"], "answer": 0, "explain": "has＋過去分詞 → has taught。"}
+    },
+    {
+      "id": "else",
+      "title": "else 和 or else",
+      "q1": {
+        "q": "Rita said she didn't want anything ____ to eat.",
+        "zh": "瑞塔說她不想吃其他任何東西。",
+        "choices": ["else", "other", "another", "others"],
+        "answer": 0,
+        "notes": [
+          "else 放在 anything、something、nobody 這類字的後面，表示「其他的」。",
+          "other 要放在名詞前面（other things），不放在 anything 後面。",
+          "another 是「另一個」，要放在單數名詞前面。",
+          "others 是代名詞「其他人／物」，不放在 anything 後面。"
+        ]
+      },
+      "card": {
+        "title": "else 和 or else",
+        "steps": [
+          {"icon": "🍽️", "title": "any- / some- / no- / every-＋else", "text": "else 放在這些字的「後面」：anything else、someone else。", "example": {"en": "Rita said she didn't want anything else to eat.", "zh": "瑞塔說她不想吃其他任何東西。"}},
+          {"icon": "❓", "title": "疑問詞＋else", "text": "What else? Who else? Where else? 但 which 後面不接 else。", "example": {"en": "Who else is coming to the party?", "zh": "還有誰要來派對？"}},
+          {"icon": "⚠️", "title": "or else＝否則，要不然", "text": "前面先說要做的事，後面說不做的後果。", "example": {"en": "Lily knew she should study or else she would fail the test.", "zh": "莉莉知道她該讀書，要不然可能會考不及格。"}},
+          {"icon": "🗺️", "title": "elsewhere＝在別處", "text": "副詞，等於 somewhere else。", "example": {"en": "This shop is closed. Let's eat elsewhere.", "zh": "這家店關了。我們去別處吃吧。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🍽️", "label": "放在 any- / some- 後", "say": "anything else, someone else"},
+            {"icon": "❓", "label": "放在疑問詞後", "say": "What else? Who else?"},
+            {"icon": "⚠️", "label": "否則", "say": "or else"},
+            {"icon": "🗺️", "label": "在別處", "say": "elsewhere"}
+          ]
+        },
+        "trap": "else anything ✗ → anything else ○；which else ✗。"
+      },
+      "practice": [
+        {"q": "Is there anything ____ I can do for you?", "choices": ["else", "other", "another", "others"], "answer": 0, "explain": "anything else＝其他任何事。"},
+        {"q": "Hurry up, ____ you'll miss the bus.", "choices": ["or else", "or other", "and else", "else or"], "answer": 0, "explain": "or else＝否則、要不然。"},
+        {"q": "What ____ did you buy at the market?", "choices": ["else", "other", "others", "another"], "answer": 0, "explain": "疑問詞＋else → What else。"},
+        {"q": "This seat is taken. Please sit ____.", "choices": ["elsewhere", "else", "other", "anywhere else of"], "answer": 0, "explain": "elsewhere＝在別處（副詞）。"},
+        {"q": "Ken didn't come, so someone ____ took his place.", "choices": ["else", "other", "another", "others"], "answer": 0, "explain": "someone else＝別人。"}
+      ],
+      "q3": {"q": "Does anyone ____ want some cake?", "choices": ["else", "other", "another", "others"], "answer": 0, "explain": "anyone else＝其他任何人。"}
+    },
+    {
+      "id": "time",
+      "title": "o'clock、for two hours、a minute",
+      "q1": {
+        "q": "At six ____, Peter finished his job and went home.",
+        "zh": "彼得在 6 點時做完工作回家。",
+        "choices": ["o'clock", "o'clocks", "hours", "clock"],
+        "answer": 0,
+        "notes": [
+          "數字＋o'clock＝幾點整，o'clock 不加 s。",
+          "o'clock 永遠不加 s。",
+          "six hours 是「6 個小時」（一段時間），不是「6 點」。",
+          "clock 是「時鐘」，說幾點要用 o'clock。"
+        ]
+      },
+      "card": {
+        "title": "o'clock、for two hours、a minute",
+        "steps": [
+          {"icon": "🕕", "title": "數字＋o'clock＝幾點整", "text": "只用在整點，o'clock 不加 s。", "example": {"en": "At six o'clock, Peter finished his job and went home.", "zh": "彼得在 6 點時做完工作回家。"}},
+          {"icon": "🎾", "title": "for＋一段時間＝持續多久", "text": "for two hours（2 小時）、for 50 minutes（50 分鐘）。", "example": {"en": "Mike and Judy played tennis for two hours.", "zh": "麥克和茱蒂打了 2 小時的網球。"}},
+          {"icon": "⏳", "title": "wait a minute＝等一下", "text": "＝hold on a minute。", "example": {"en": "Please wait a minute. I'll take your order soon.", "zh": "請稍等一下。我晚點會來幫您點餐。"}},
+          {"icon": "🏪", "title": "around the clock＝全天地", "text": "24 小時不停。", "example": {"en": "The convenience store is open around the clock.", "zh": "這間便利商店全天都有營業。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🕕", "label": "幾點整（時間點）", "say": "at six o'clock"},
+            {"icon": "🎾", "label": "持續多久（一段時間）", "say": "for two hours"},
+            {"icon": "⏳", "label": "等一下", "say": "wait a minute"},
+            {"icon": "🏪", "label": "全天", "say": "around the clock"}
+          ]
+        },
+        "trap": "six o'clocks ✗ → six o'clock ○；an hour（h 不發音，用 an）。"
+      },
+      "practice": [
+        {"q": "School starts at eight ____.", "choices": ["o'clock", "o'clocks", "hours", "clock"], "answer": 0, "explain": "幾點整 → 數字＋o'clock。"},
+        {"q": "We waited ____ two hours, but the bus never came.", "choices": ["for", "at", "in", "on"], "answer": 0, "explain": "for＋一段時間＝持續多久。"},
+        {"q": "Hold on a ____. I'll be right back.", "choices": ["minute", "minutes", "clock", "o'clock"], "answer": 0, "explain": "hold on a minute＝wait a minute＝等一下。"},
+        {"q": "The hospital is open ____ the clock.", "choices": ["around", "about", "over", "on"], "answer": 0, "explain": "around the clock＝全天地。"},
+        {"q": "It takes ____ hour to get to Taichung by train.", "choices": ["an", "a", "the", "one of"], "answer": 0, "explain": "hour 的 h 不發音，開頭是母音 → an hour。"}
+      ],
+      "q3": {"q": "The movie starts at nine ____ tonight.", "choices": ["o'clock", "o'clocks", "hours", "clock"], "answer": 0, "explain": "幾點整 → nine o'clock。"}
+    },
+    {
+      "id": "place",
+      "title": "place 的用法",
+      "q1": {
+        "q": "The meeting will take ____ on Thursday afternoon.",
+        "zh": "這場會議會在週四下午舉辦。",
+        "choices": ["place", "part", "care", "time"],
+        "answer": 0,
+        "notes": [
+          "take place＝（活動）發生、舉辦。",
+          "take part＝參加，要說 take part in，而且主詞是人。",
+          "take care＝小心、照顧，意思不對。",
+          "take time＝花時間，意思不對。"
+        ]
+      },
+      "card": {
+        "title": "place 的用法",
+        "steps": [
+          {"icon": "📆", "title": "take place＝發生、舉辦", "text": "主詞是活動，不用被動語態。", "example": {"en": "The meeting will take place on Thursday afternoon.", "zh": "這場會議會在週四下午舉辦。"}},
+          {"icon": "🥈", "title": "first / second place＝第一／二名", "text": "come in second place＝得到第二名。", "example": {"en": "David didn't win, but he came in second place.", "zh": "大衛沒有獲勝，但他拿了第二名。"}},
+          {"icon": "🏠", "title": "sb's place＝某人的家", "text": "口語常用，例如 Jim's place。", "example": {"en": "Ted went to Jim's place to play games.", "zh": "泰德去吉姆的家玩遊戲。"}},
+          {"icon": "🍔", "title": "place（動詞）＝放置；下訂", "text": "place an order for sth＝下訂某物。", "forms": ["place", "placed", "placed", "placing"], "example": {"en": "Wayne placed an order for a hamburger at the counter.", "zh": "韋恩在櫃臺點了一份漢堡。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "📆", "label": "舉辦", "say": "take place"},
+            {"icon": "🥈", "label": "名次", "say": "in second place"},
+            {"icon": "🏠", "label": "某人的家", "say": "Jim's place"},
+            {"icon": "🍔", "label": "下訂", "say": "place an order"}
+          ]
+        },
+        "trap": "The concert will be taken place ✗ → will take place ○（take place 不用被動）。"
+      },
+      "practice": [
+        {"q": "The school sports day will ____ place next Friday.", "choices": ["take", "be taken", "make", "have"], "answer": 0, "explain": "take place＝舉辦，不用被動。"},
+        {"q": "Our class came in first ____ in the singing contest.", "choices": ["place", "time", "class", "point"], "answer": 0, "explain": "first place＝第一名。"},
+        {"q": "Let's have dinner at my ____ tonight.", "choices": ["place", "room's", "places", "placed"], "answer": 0, "explain": "my place＝我家（口語）。"},
+        {"q": "I ____ an order for a new phone online.", "choices": ["placed", "took", "made place", "did"], "answer": 0, "explain": "place an order＝下訂。"},
+        {"q": "Rodney ____ his elbows on the table.", "choices": ["placed", "took place", "placing", "place on"], "answer": 0, "explain": "place 當動詞＝放置；過去式 placed。"}
+      ],
+      "q3": {"q": "When did the accident take ____?", "choices": ["place", "part", "care", "time"], "answer": 0, "explain": "take place＝發生。"}
+    },
+    {
+      "id": "again",
+      "title": "again 的片語",
+      "q1": {
+        "q": "Millie's mother told her again ____ again to clean her room.",
+        "zh": "米莉的媽媽再三叫她清理自己的房間。",
+        "choices": ["and", "or", "to", "by"],
+        "answer": 0,
+        "notes": [
+          "again and again＝一再、再三。",
+          "again or again 不是英文說法。",
+          "again to again 不是英文說法。",
+          "again by again 不是英文說法。"
+        ]
+      },
+      "card": {
+        "title": "again 的片語",
+        "steps": [
+          {"icon": "🔂", "title": "again＝又，再", "text": "通常放在句尾。", "example": {"en": "Julie said it was nice to see me again.", "zh": "茱麗說能再見到我真好。"}},
+          {"icon": "😩", "title": "once again＝再次", "text": "常放在句首，帶有「又來了」的感覺。", "example": {"en": "Once again, Rick's team was beaten by the stronger team.", "zh": "瑞克的隊伍又再次被那個較強勁的隊伍打敗了。"}},
+          {"icon": "🗣️", "title": "again and again＝一再，再三", "text": "一次又一次。", "example": {"en": "Millie's mother told her again and again to clean her room.", "zh": "米莉的媽媽再三叫她清理自己的房間。"}},
+          {"icon": "📝", "title": "all over again＝從頭再來", "text": "全部重新做一次。", "example": {"en": "Harry had to do his assignment all over again.", "zh": "哈利得重新再做他的功課。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🔂", "label": "又，再", "say": "see you again"},
+            {"icon": "😩", "label": "再次", "say": "once again"},
+            {"icon": "🗣️", "label": "一再", "say": "again and again"},
+            {"icon": "📝", "label": "從頭再來", "say": "all over again"}
+          ]
+        },
+        "trap": "again and again 中間用 and；all over again 不能說 all again over。"
+      },
+      "practice": [
+        {"q": "I lost my homework, so I had to write it all ____ again.", "choices": ["over", "and", "once", "for"], "answer": 0, "explain": "all over again＝從頭再來。"},
+        {"q": "____ again, Tom forgot his keys.", "choices": ["Once", "All", "And", "Over"], "answer": 0, "explain": "once again＝再次（又來了）。"},
+        {"q": "The baby watched the video again and ____.", "choices": ["again", "once", "over", "more"], "answer": 0, "explain": "again and again＝一再。"},
+        {"q": "It was great to see you. I hope we meet ____.", "choices": ["again", "once", "over", "all"], "answer": 0, "explain": "again＝再（一次）。"},
+        {"q": "My computer crashed, so I had to start all over ____.", "choices": ["again", "once", "twice", "more"], "answer": 0, "explain": "all over again＝從頭再來。"}
+      ],
+      "q3": {"q": "Dad told me again ____ again not to play with fire.", "choices": ["and", "or", "to", "by"], "answer": 0, "explain": "again and again＝一再、再三。"}
+    },
+    {
+      "id": "money-food",
+      "title": "money 和 food 不可數",
+      "q1": {
+        "q": "Erica's house cost a lot of ____ to buy.",
+        "zh": "艾瑞卡的家花了很多錢買。",
+        "choices": ["money", "moneys", "many money", "a money"],
+        "answer": 0,
+        "notes": [
+          "money 是不可數名詞，a lot of money。",
+          "money 不加 s。",
+          "many 修飾可數名詞；不可數要說 much money 或 a lot of money。",
+          "不可數名詞前面不加 a。"
+        ]
+      },
+      "card": {
+        "title": "money 和 food 不可數",
+        "steps": [
+          {"icon": "💰", "title": "money 不可數", "text": "much money、a lot of money、some money，不加 s、不加 a。", "example": {"en": "Erica's house cost a lot of money to buy.", "zh": "艾瑞卡的家花了很多錢買。"}},
+          {"icon": "🐷", "title": "save / make money＝存錢／賺錢", "text": "save money 也可以是「省錢」。", "example": {"en": "Ron saves money by riding a bike to school.", "zh": "榮恩騎腳踏車去上學來省錢。"}},
+          {"icon": "🌳", "title": "Money doesn't grow on trees.", "text": "錢得來不易。主詞 money 是單數 → doesn't。", "example": {"en": "Money doesn't grow on trees, so you should use it wisely.", "zh": "錢得來不易，你應該要明智用錢。"}},
+          {"icon": "🍔", "title": "food 一般也不可數", "text": "a lot of food；但指「不同種類的食物」時可以說 foods。", "example": {"en": "Jerry eats a lot of food, but he is still slim.", "zh": "傑瑞吃一大堆食物，但他還是很瘦。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "💰", "label": "不可數", "say": "much money, a lot of food"},
+            {"icon": "🐷", "label": "存錢／賺錢", "say": "save money, make money"},
+            {"icon": "🌳", "label": "錢得來不易", "say": "Money doesn't grow on trees."},
+            {"icon": "🤔", "label": "發人深省的事", "say": "food for thought"}
+          ]
+        },
+        "trap": "many money ✗ → much money ○；Money don't ✗ → Money doesn't ○。"
+      },
+      "practice": [
+        {"q": "How ____ money do you have?", "choices": ["much", "many", "a lot", "few"], "answer": 0, "explain": "money 不可數 → How much。"},
+        {"q": "Charlie made some ____ by investing.", "choices": ["money", "moneys", "a money", "many money"], "answer": 0, "explain": "money 不可數，不加 s、不加 a。"},
+        {"q": "Money ____ grow on trees.", "choices": ["doesn't", "don't", "isn't", "aren't"], "answer": 0, "explain": "money 不可數，當單數 → doesn't。"},
+        {"q": "There isn't ____ food left in the fridge.", "choices": ["much", "many", "a", "few"], "answer": 0, "explain": "food 一般不可數 → much。"},
+        {"q": "I want to ____ money to buy a new bike.", "choices": ["save", "keep up", "spend on", "take"], "answer": 0, "explain": "save money＝存錢。"}
+      ],
+      "q3": {"q": "We don't have ____ money, so let's cook at home.", "choices": ["much", "many", "a", "few"], "answer": 0, "explain": "money 不可數 → much。"}
+    },
+    {
+      "id": "street",
+      "title": "across、cross、along",
+      "q1": {
+        "q": "Ellen ____ the street to go to the supermarket.",
+        "zh": "艾倫穿越街道去超市。",
+        "choices": ["crossed", "across", "acrossed", "crossing"],
+        "answer": 0,
+        "notes": [
+          "cross 是動詞「穿越」，過去式 crossed。",
+          "across 是介系詞，不能當句子的動詞。",
+          "across 不是動詞，沒有 acrossed。",
+          "crossing 不能單獨當句子的動詞。"
+        ]
+      },
+      "card": {
+        "title": "across、cross、along",
+        "steps": [
+          {"icon": "🚸", "title": "cross（動詞）＝穿越", "text": "cross the street＝過馬路。", "forms": ["cross", "crossed", "crossed", "crossing"], "example": {"en": "Ellen crossed the street to go to the supermarket.", "zh": "艾倫穿越街道去超市。"}},
+          {"icon": "🏛️", "title": "across（介系詞）＝在對面；橫越", "text": "across the street from…＝在……的對街。", "example": {"en": "Ronald lives across the street from a big museum.", "zh": "羅納德住在一間大博物館的對街。"}},
+          {"icon": "🛣️", "title": "along＝沿著", "text": "along the road＝沿著路。", "example": {"en": "Larry was traveling fast along the road before the accident.", "zh": "車禍前，賴瑞沿路飛快行駛。"}},
+          {"icon": "🎒", "title": "hit the road＝出發", "text": "口語片語。", "example": {"en": "Miranda said it was time to hit the road.", "zh": "米蘭達說是時候出發了。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🚸", "label": "動詞：穿越", "say": "cross the street"},
+            {"icon": "🏛️", "label": "介系詞：在對面", "say": "across the street"},
+            {"icon": "🛣️", "label": "沿著", "say": "along the road"},
+            {"icon": "🎒", "label": "出發", "say": "hit the road"}
+          ]
+        },
+        "trap": "I across the street ✗ → I cross the street ○ / walk across the street ○。"
+      },
+      "practice": [
+        {"q": "Look both ways before you ____ the road.", "choices": ["cross", "across", "along", "crossing"], "answer": 0, "explain": "需要動詞「穿越」→ cross。"},
+        {"q": "The bank is ____ the street from the school.", "choices": ["across", "cross", "crossed", "along"], "answer": 0, "explain": "across the street from＝在……對街。"},
+        {"q": "We walked ____ the river and enjoyed the view.", "choices": ["along", "cross", "crossed", "across from"], "answer": 0, "explain": "沿著河走 → along。"},
+        {"q": "The kids swam ____ the lake.", "choices": ["across", "cross", "crossed", "crossing"], "answer": 0, "explain": "swim across＝游過去，across 是介系詞。"},
+        {"q": "It's late. Let's hit the ____.", "choices": ["road", "street", "way", "car"], "answer": 0, "explain": "hit the road＝出發。"}
+      ],
+      "q3": {"q": "An old lady was ____ the street slowly.", "choices": ["crossing", "across", "acrossing", "cross"], "answer": 0, "explain": "was＋V-ing → crossing（cross 是動詞）。"}
+    },
+    {
+      "id": "colors",
+      "title": "顏色的片語",
+      "q1": {
+        "q": "When winter comes, some people easily feel ____ because of the gloomy weather.",
+        "zh": "冬天來臨時，有些人容易因為陰沉的天氣而感到憂鬱。",
+        "choices": ["blue", "red", "green", "yellow"],
+        "answer": 0,
+        "notes": [
+          "feel blue＝感到憂鬱。",
+          "turn red 才是「臉紅」，feel red 不是這個意思。",
+          "green 搭配 with envy＝嫉妒。",
+          "yellow 沒有「憂鬱」的意思。"
+        ]
+      },
+      "card": {
+        "title": "顏色的片語",
+        "steps": [
+          {"icon": "😢", "title": "feel blue＝感到憂鬱", "text": "blue 除了藍色，也是「憂鬱的」。", "example": {"en": "When winter comes, some people easily feel blue because of the gloomy weather.", "zh": "冬天來臨時，有些人容易因為陰沉的天氣而感到憂鬱。"}},
+          {"icon": "⚡", "title": "out of the blue＝突然地", "text": "出乎意料地出現。", "example": {"en": "We were having dinner when Peter appeared out of the blue.", "zh": "我們正在吃晚餐，此時彼得突然出現了。"}},
+          {"icon": "😳", "title": "turn / go red＝臉紅", "text": "因為尷尬或生氣而臉紅。", "example": {"en": "Phil turned red when the boss found his mistake.", "zh": "老闆發現菲爾出錯時，他的臉都紅了。"}},
+          {"icon": "😒", "title": "be green with envy＝嫉妒", "text": "green 也可以是「環保的」：green energy。", "example": {"en": "Because his friend is rich, Steve is green with envy.", "zh": "史蒂夫嫉妒他朋友很有錢。"}},
+          {"icon": "🧧", "title": "a red envelope＝紅包", "text": "過年最期待的東西。", "example": {"en": "Troy got a red envelope with some money in it.", "zh": "特洛伊拿到一個裝了點錢的紅包。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "😢", "label": "憂鬱", "say": "feel blue"},
+            {"icon": "⚡", "label": "突然地", "say": "out of the blue"},
+            {"icon": "😳", "label": "臉紅", "say": "turn red"},
+            {"icon": "😒", "label": "嫉妒", "say": "green with envy"},
+            {"icon": "🌱", "label": "綠能", "say": "green energy"}
+          ]
+        },
+        "trap": "feel red ✗（臉紅是 turn red）；green with envy 搭配 with。"
+      },
+      "practice": [
+        {"q": "Amy turned ____ when everyone looked at her.", "choices": ["red", "blue", "green", "yellow"], "answer": 0, "explain": "turn red＝臉紅。"},
+        {"q": "Out of the ____, it started to rain.", "choices": ["blue", "red", "green", "yellow"], "answer": 0, "explain": "out of the blue＝突然地。"},
+        {"q": "Jake got a new bike, and his brother was green ____ envy.", "choices": ["with", "of", "at", "for"], "answer": 0, "explain": "be green with envy＝嫉妒。"},
+        {"q": "Solar power is a kind of ____ energy.", "choices": ["green", "blue", "red", "yellow"], "answer": 0, "explain": "green energy＝綠色能源。"},
+        {"q": "During Chinese New Year, kids get red ____.", "choices": ["envelopes", "letters", "boxes", "bags"], "answer": 0, "explain": "red envelopes＝紅包。"}
+      ],
+      "q3": {"q": "Lucy has been feeling ____ since her best friend moved away.", "choices": ["blue", "red", "green", "white"], "answer": 0, "explain": "feel blue＝感到憂鬱。"}
+    }
+  ]
+}
