@@ -113,3 +113,19 @@ node tools/validate-lessons.js
 - 圈選題：在 `options` 放該編號的選項陣列，`answers` 填正確選項文字；`explain` 為交卷後顯示的說明；`chart` 可放圖表資料
 - 新增一課：放進 `lessons/letstalk/`，並在 `lets-talk.js` 最上面的 `FILES` 加上檔名。課的 `id` 上線後不要改（最佳成績用它記錄）
 - 重點提醒的熟悉度星星用「第幾頁」記錄：上線後不要調換或刪除投影片，要新增請加在最後面
+
+## 文法語意闖關（`lessons/focus/`）
+
+Unit 10 起的輕量版練習（取代逐句拼句），由 `focus-quiz.js` 讀取，首頁會出現「🎯 Unit XX 文法語意闖關」卡片。約 8–10 組、10 分鐘做完。
+
+- 每組三步：`q1` 第一題 → `card` 重點卡（獨立一頁，停留 3 秒後才出現「看懂了，下一題」）→ `practice` 練習 5 題（Kuo 指定，涵蓋重點卡的每個字義）
+- `practice` 有答錯的組別，最後進入「再練一次」：再看一次重點卡，再做 `q3`（第三題，只在再練時出現）
+- 檔案格式：`{"id","unit","title","subtitle","sets":[{"id","title","q1","card","practice":[5 題],"q3"}]}`
+- 每題：`q`（剛好一個 `____`）、`choices`（4 個，正確答案放第一個）、`answer: 0`
+  - `q1` 另加 `zh`（課本例句中譯）和 `notes`：4 則，對應每個選項「為什麼對／錯在哪」。重點卡最上方會依學生選的選項顯示
+  - `practice` 每題和 `q3` 另加 `explain`（作答後顯示）
+- `card`（Kuo 指定的格式，一步一頁）：`title`、`steps`（每步 `icon` 小圖示、`title`、`text` 一句說明、可選 `forms` 動詞三態〔原形、過去式、過去分詞、V-ing，每個都能點播發音〕、`example` 一句例句 `en`/`zh`）、`summary`（最後統整：`rows` 每列 `icon`、`label`，加 `forms` 或 `say` 片語）、`trap`（小陷阱）。每步 2 秒、統整 3 秒後才能按下一步
+- 舊格式 `points`＋`examples`（一頁列完）仍可用，但新單元請用 `steps`
+- 首頁搜尋也會搜重點卡內容（單字、三態、例句、說明），點「看重點卡」可直接翻閱
+- `q1` 盡量用課本例句；`practice`、`q3` 自編新情境，考同一組概念，`q3` 不要和 `practice` 重複
+- 新增一份：放進 `lessons/focus/`，並在 `focus-quiz.js` 最上面的 `FILES` 加上檔名。檔案 `id` 上線後不要改（最佳成績用它記錄）
