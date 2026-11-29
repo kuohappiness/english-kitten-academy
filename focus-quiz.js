@@ -3,7 +3,7 @@
 // 練習有答錯的概念，最後進入「再練一次」：再看一次重點卡，再做第三題。
 // 成績只存在這台裝置（localStorage），不影響闖關積分與排行榜。
 (function(){
- const FILES = ['focus/unit01.json', 'focus/unit02.json', 'focus/unit03.json', 'focus/unit10.json'];
+ const FILES = ['focus/unit01.json', 'focus/unit02.json', 'focus/unit03.json', 'focus/unit04.json', 'focus/unit10.json'];
  const WAIT = 3; // 重點卡停留秒數
  const SEL_KEY = 'kitten-academy-focus-unit'; // 單元按鈕列上目前選的是不是闖關單元
  let packs = null, run = null, timer = null;
