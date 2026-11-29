@@ -1,0 +1,439 @@
+{
+  "id": "focus-unit08",
+  "unit": "unit08",
+  "title": "Unit 08 文法語意闖關",
+  "unitTitle": "Unit 08",
+  "pages": "課本 p.69–77",
+  "subtitle": "課本 p.69–77 · 10 組易混淆重點（含老師勾選的考題例句），每組練習 5 題，約 15–20 分鐘",
+  "sets": [
+    {
+      "id": "win",
+      "title": "win、beat、lose",
+      "q1": {
+        "q": "Who do you think will ____?",
+        "zh": "你認為誰會贏？",
+        "choices": ["win", "beat", "defeat", "lose to"],
+        "answer": 0,
+        "notes": [
+          "win 可以單獨使用，或接「比賽、獎品」；這裡後面沒有受詞，用 win。",
+          "beat 要接「人或隊伍」當受詞，不能單獨放句尾。",
+          "defeat 和 beat 一樣，後面要接人或隊伍。",
+          "lose to 後面要接對手，而且意思是「輸給」。"
+        ]
+      },
+      "card": {
+        "title": "win、beat、lose",
+        "steps": [
+          {"icon": "🏆", "title": "win – won – won＝贏", "text": "win 後面接「比賽、獎品」，或不接受詞。", "forms": ["win", "won", "won", "winning"], "example": {"en": "Who do you think will win?", "zh": "你認為誰會贏？"}},
+          {"icon": "🤔", "title": "疑問詞＋do you think＋動詞", "text": "do you think 插在疑問詞後面，後面直接接原本的句子，不再倒裝。", "example": {"en": "Who do you think will win?", "zh": "你認為誰會贏？"}},
+          {"icon": "🥊", "title": "beat / defeat＋人或隊伍", "text": "打敗某人用 beat 或 defeat，不用 win。", "forms": ["beat", "beat", "beaten", "beating"], "example": {"en": "Our team beat the Tigers last night.", "zh": "我們隊昨晚打敗了老虎隊。"}},
+          {"icon": "😞", "title": "lose – lost – lost＝輸；遺失", "text": "lose the game＝輸了比賽；lose one's temper＝發脾氣。", "forms": ["lose", "lost", "lost", "losing"], "example": {"en": "The team played well but still lost the game.", "zh": "這隊打得很好，卻還是輸了那場比賽。"}},
+          {"icon": "🔢", "title": "win by＋分數", "text": "以幾分之差獲勝。", "example": {"en": "We won the game by two points.", "zh": "我們以 2 分之差贏得比賽。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🏆", "label": "贏（比賽、獎品）", "say": "win the game, win a prize"},
+            {"icon": "🥊", "label": "打敗（人、隊伍）", "say": "beat the Tigers"},
+            {"icon": "😞", "label": "輸", "say": "lose the game"},
+            {"icon": "🤔", "label": "你認為誰……", "say": "Who do you think will win?"}
+          ]
+        },
+        "trap": "win the Tigers ✗ → beat the Tigers ○；Who do you think will win? 不說 Who do you think will he win。"
+      },
+      "practice": [
+        {"q": "Our class ____ the singing contest last year.", "choices": ["won", "beat", "winned", "wins"], "answer": 0, "explain": "贏得比賽 → win the contest；過去式 won。"},
+        {"q": "Taiwan ____ Japan 3 to 1 in the final.", "choices": ["beat", "won", "win", "lost"], "answer": 0, "explain": "打敗某隊伍 → beat＋隊伍。"},
+        {"q": "Who ____ will be our next class leader?", "choices": ["do you think", "you think", "think you", "do you think that he"], "answer": 0, "explain": "疑問詞＋do you think＋動詞 → Who do you think will be…?"},
+        {"q": "We ____ the game by one point. So close!", "choices": ["lost", "lose", "losed", "loss"], "answer": 0, "explain": "lose 的過去式是 lost。"},
+        {"q": "Stay calm. Don't lose your ____.", "choices": ["temper", "mood", "head off", "game"], "answer": 0, "explain": "lose one's temper＝發脾氣。"}
+      ],
+      "q3": {"q": "Which team do you think will ____ the game?", "choices": ["win", "beat", "defeat", "lose to"], "answer": 0, "explain": "後面接「比賽」the game → win。"}
+    },
+    {
+      "id": "moment",
+      "title": "at the moment 和 in a moment",
+      "q1": {
+        "q": "What are you doing ____ the moment?",
+        "zh": "此刻你正在做什麼？",
+        "choices": ["at", "in", "on", "for"],
+        "answer": 0,
+        "notes": [
+          "at the moment＝現在，此刻，常和現在進行式一起用。",
+          "in a moment 是「很快，一會兒」，而且冠詞是 a，不是 the。",
+          "on the moment 不是英文說法。",
+          "for the moment 是「暫時」，意思不同。"
+        ]
+      },
+      "card": {
+        "title": "at the moment 和 in a moment",
+        "steps": [
+          {"icon": "👀", "title": "at the moment＝現在，此刻", "text": "＝now、at present，常搭配現在進行式。", "example": {"en": "What are you doing at the moment?", "zh": "此刻你正在做什麼？"}},
+          {"icon": "⏱️", "title": "in a moment＝很快，一會兒", "text": "表示「等一下就……」，常搭配未來式。", "example": {"en": "I believe we'll get the truth in a moment.", "zh": "我相信我們很快就會知道真相。"}},
+          {"icon": "🎬", "title": "現在進行式：be＋V-ing", "text": "說「此刻正在做」用 am / is / are＋V-ing。", "example": {"en": "Mom is cooking dinner at the moment.", "zh": "媽媽此刻正在煮晚餐。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "👀", "label": "此刻（進行式）", "say": "at the moment"},
+            {"icon": "⏱️", "label": "很快（未來式）", "say": "in a moment"}
+          ]
+        },
+        "trap": "at a moment ✗ → at the moment ○；in the moment ✗（很快）→ in a moment ○。"
+      },
+      "practice": [
+        {"q": "Mr. Chen is busy ____ the moment. Please call back later.", "choices": ["at", "in", "on", "by"], "answer": 0, "explain": "at the moment＝現在。"},
+        {"q": "Wait here. I'll be back in a ____.", "choices": ["moment", "moments", "time", "minute's"], "answer": 0, "explain": "in a moment＝很快，一會兒。"},
+        {"q": "What ____ you doing at the moment?", "choices": ["are", "do", "did", "have"], "answer": 0, "explain": "at the moment 搭配現在進行式 → are you doing。"},
+        {"q": "Lisa ____ a book at the moment.", "choices": ["is reading", "reads", "read", "has read"], "answer": 0, "explain": "「此刻正在讀」→ 現在進行式 is reading。"},
+        {"q": "The movie will start ____ a moment.", "choices": ["in", "at", "on", "by"], "answer": 0, "explain": "in a moment＝很快就……。"}
+      ],
+      "q3": {"q": "I can't talk ____ the moment. I'm driving.", "choices": ["at", "in", "on", "for a"], "answer": 0, "explain": "at the moment＝此刻。"}
+    },
+    {
+      "id": "age",
+      "title": "age 的用法",
+      "q1": {
+        "q": "Aiden is ____ fast because of his busy work.",
+        "zh": "艾登因為工作繁忙而老化得很快。",
+        "choices": ["aging", "ages", "age", "old"],
+        "answer": 0,
+        "notes": [
+          "age 當動詞是「變老」，is＋V-ing → is aging（老化中）。",
+          "is 後面不能再接第三人稱動詞 ages。",
+          "is 後面不接原形動詞 age。",
+          "old 是形容詞，is old fast 不通，fast 要修飾動作。"
+        ]
+      },
+      "card": {
+        "title": "age 的用法",
+        "steps": [
+          {"icon": "👴", "title": "age（動詞）＝變老", "text": "age 也可以當動詞，現在分詞是 aging。", "forms": ["age", "aged", "aged", "aging"], "example": {"en": "Aiden is aging fast because of his busy work.", "zh": "艾登因為工作繁忙而老化得很快。"}},
+          {"icon": "🎂", "title": "at the age of＋數字＝在……歲時", "text": "＝when sb was＋數字。", "example": {"en": "Steven left home at the age of 25.", "zh": "史蒂芬在 25 歲時離家。"}},
+          {"icon": "⌛", "title": "for ages＝很久", "text": "＝for a long time，常搭配現在完成式。", "example": {"en": "I haven't seen Sam for ages.", "zh": "我好久都沒見到山姆了。"}},
+          {"icon": "🏰", "title": "the Middle Ages＝中世紀", "text": "age 也可以是「時代」：a computer age＝電腦時代。", "example": {"en": "We are living in a computer age.", "zh": "我們生活在電腦時代裡。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "👴", "label": "變老", "forms": ["age", "aged", "aged", "aging"]},
+            {"icon": "🎂", "label": "在……歲時", "say": "at the age of 25"},
+            {"icon": "⌛", "label": "很久", "say": "for ages"},
+            {"icon": "🏰", "label": "時代", "say": "a computer age, the Middle Ages"}
+          ]
+        },
+        "trap": "at the age 25 ✗ → at the age of 25 ○；in the age of 25 ✗。"
+      },
+      "practice": [
+        {"q": "Mozart wrote music at the age ____ five.", "choices": ["of", "in", "for", "at"], "answer": 0, "explain": "at the age of＋數字＝在……歲時。"},
+        {"q": "I haven't seen my cousin ____ ages.", "choices": ["for", "since", "in the", "at"], "answer": 0, "explain": "for ages＝很久。"},
+        {"q": "My grandpa is ____, but he still walks every day.", "choices": ["aging", "ages", "age", "aged of"], "answer": 0, "explain": "is＋V-ing → is aging（正在變老）。"},
+        {"q": "She started playing the piano ____ the age of six.", "choices": ["at", "in", "on", "by"], "answer": 0, "explain": "at the age of＋數字。"},
+        {"q": "We are living in a computer ____.", "choices": ["age", "aging", "old", "year"], "answer": 0, "explain": "age 當名詞也可以是「時代」。"}
+      ],
+      "q3": {"q": "Stress can make people ____ faster.", "choices": ["age", "aging", "to age", "aged"], "answer": 0, "explain": "make＋人＋原形動詞 → make people age（讓人老得更快）。"}
+    },
+    {
+      "id": "center",
+      "title": "center 的用法",
+      "q1": {
+        "q": "You should ____ the photo on the document.",
+        "zh": "你應該把文件上的照片置中擺放。",
+        "choices": ["center", "central", "middle", "centered"],
+        "answer": 0,
+        "notes": [
+          "center 當動詞是「使置中」，should 後面接原形動詞。",
+          "central 是形容詞「中央的」，不能當動詞。",
+          "middle 是名詞「中間」，不能當動詞。",
+          "should 後面要接原形，不接過去分詞 centered。"
+        ]
+      },
+      "card": {
+        "title": "center 的用法",
+        "steps": [
+          {"icon": "🖼️", "title": "center（動詞）＝使置中", "text": "center sth on…＝把某物放在……的中間。", "forms": ["center", "centered", "centered", "centering"], "example": {"en": "You should center the photo on the document.", "zh": "你應該把文件上的照片置中擺放。"}},
+          {"icon": "🎯", "title": "center on＝focus on＝集中於", "text": "（討論、注意力）集中在某件事上。", "example": {"en": "Much of the debate centered on privacy issues.", "zh": "大部分的辯論都集中於隱私權議題。"}},
+          {"icon": "🏙️", "title": "the center of＝……的中心", "text": "名詞用法。", "example": {"en": "Wall Street has become the center of business in New York City.", "zh": "華爾街已成為紐約市的商業中心。"}},
+          {"icon": "🛍️", "title": "a shopping center＝購物中心", "text": "center 也可以是「（設施）中心」。", "example": {"en": "The shopping center is going to open next month.", "zh": "這個購物中心將於下個月開幕。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🖼️", "label": "使置中（動詞）", "say": "center the photo"},
+            {"icon": "🎯", "label": "集中於", "say": "center on, focus on"},
+            {"icon": "🏙️", "label": "中心（名詞）", "say": "the center of the city"},
+            {"icon": "📍", "label": "中央的（形容詞）", "say": "central"}
+          ]
+        },
+        "trap": "center 可以當動詞；central 是形容詞，不能說 central the photo。"
+      },
+      "practice": [
+        {"q": "Please ____ the title at the top of the page.", "choices": ["center", "central", "middle", "centers"], "answer": 0, "explain": "祈使句用原形動詞 → center（置中）。"},
+        {"q": "Today's talk will center ____ how to save energy.", "choices": ["on", "at", "in", "with"], "answer": 0, "explain": "center on＝集中於。"},
+        {"q": "Our school is in the ____ of the city.", "choices": ["center", "central", "centered", "centering"], "answer": 0, "explain": "the center of＝……的中心（名詞）。"},
+        {"q": "Taipei Main Station is in ____ Taipei.", "choices": ["central", "center", "centering", "centers"], "answer": 0, "explain": "名詞前面要用形容詞 central（中央的）。"},
+        {"q": "The class discussion ____ on the new school rules.", "choices": ["centered", "central", "center", "middle"], "answer": 0, "explain": "center on 的過去式 → centered on。"}
+      ],
+      "q3": {"q": "Can you ____ the picture on the wall?", "choices": ["center", "central", "middle", "centered"], "answer": 0, "explain": "can 後面接原形動詞 center（置中）。"}
+    },
+    {
+      "id": "die",
+      "title": "die、dead、death",
+      "q1": {
+        "q": "The poor young man ____ of lung cancer.",
+        "zh": "這個可憐的年輕人死於肺癌。",
+        "choices": ["died", "dead", "death", "dying"],
+        "answer": 0,
+        "notes": [
+          "die of＋疾病＝死於……，這裡需要動詞過去式 died。",
+          "dead 是形容詞「死的」，要說 was dead，不能直接接 of。",
+          "death 是名詞「死亡」，不能當動詞。",
+          "dying 前面要有 be 動詞（was dying），而且意思是「快死了」。"
+        ]
+      },
+      "card": {
+        "title": "die、dead、death",
+        "steps": [
+          {"icon": "🕯️", "title": "die（動詞）＝死", "text": "die – died – died，現在分詞是 dying（去 ie 改 y）。", "forms": ["die", "died", "died", "dying"], "example": {"en": "The poor young man died of lung cancer.", "zh": "這個可憐的年輕人死於肺癌。"}},
+          {"icon": "🚑", "title": "die of / die from＝死於", "text": "die of 多接疾病；die from 多接受傷、意外。", "example": {"en": "The girl died from head injuries.", "zh": "這女孩死於腦部創傷。"}},
+          {"icon": "🪦", "title": "dead（形容詞）＝死的", "text": "be dead for＋一段時間＝已經死了多久。也可以是「（電池）沒電了」。", "example": {"en": "My grandfather has been dead for over ten years.", "zh": "我爺爺過世 10 多年了。"}},
+          {"icon": "🖤", "title": "death（名詞）＝死亡", "text": "sb's death＝某人的過世。", "example": {"en": "The mayor's death made all the citizens sad.", "zh": "市長的離世讓所有市民都感到很難過。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🕯️", "label": "動詞", "forms": ["die", "died", "died", "dying"]},
+            {"icon": "🚑", "label": "死於", "say": "die of cancer, die from injuries"},
+            {"icon": "🪦", "label": "形容詞", "say": "be dead"},
+            {"icon": "🖤", "label": "名詞", "say": "his death"}
+          ]
+        },
+        "trap": "He has died for ten years ✗ → He has been dead for ten years ○；dieing ✗ → dying ○。"
+      },
+      "practice": [
+        {"q": "Many people ____ of cancer every year.", "choices": ["die", "dead", "death", "dies"], "answer": 0, "explain": "主詞 many people 是複數，需要動詞 → die of。"},
+        {"q": "My cat has been ____ for two years.", "choices": ["dead", "died", "death", "dying"], "answer": 0, "explain": "has been＋形容詞 dead＋for 一段時間。"},
+        {"q": "Everyone was sad about his ____.", "choices": ["death", "dead", "die", "died"], "answer": 0, "explain": "所有格 his 後面接名詞 death。"},
+        {"q": "The flowers are ____ because nobody watered them.", "choices": ["dying", "dieing", "dead of", "death"], "answer": 0, "explain": "are＋V-ing，die 的 V-ing 是 dying（快死了）。"},
+        {"q": "I couldn't call you because my phone was ____.", "choices": ["dead", "died", "death", "die"], "answer": 0, "explain": "dead 也可以是「（電話）沒電了」。"}
+      ],
+      "q3": {"q": "The old man ____ of a heart attack last night.", "choices": ["died", "dead", "death", "dying"], "answer": 0, "explain": "die of＋疾病，last night 用過去式 died。"}
+    },
+    {
+      "id": "history",
+      "title": "make history 和 by V-ing",
+      "q1": {
+        "q": "Neil Armstrong made ____ by walking on the moon.",
+        "zh": "尼爾．阿姆斯壯在月球上漫步創造了歷史。",
+        "choices": ["history", "historic", "historical", "histories"],
+        "answer": 0,
+        "notes": [
+          "make history＝創造歷史，history 是名詞。",
+          "historic 是形容詞「歷史上著名的」，made 後面要名詞。",
+          "historical 是形容詞「有關歷史的」。",
+          "make history 是固定說法，history 不加複數。"
+        ]
+      },
+      "card": {
+        "title": "make history 和 by V-ing",
+        "steps": [
+          {"icon": "🌕", "title": "make history＝創造歷史", "text": "做了一件會被歷史記住的事。", "example": {"en": "Neil Armstrong made history by walking on the moon.", "zh": "尼爾．阿姆斯壯在月球上漫步創造了歷史。"}},
+          {"icon": "🚶", "title": "by＋V-ing＝藉由……", "text": "介系詞 by 後面接動名詞，說明「用什麼方法」。", "example": {"en": "Ron saves money by riding a bike to school.", "zh": "榮恩藉由騎腳踏車上學來省錢。"}},
+          {"icon": "📜", "title": "historic＝歷史上著名的", "text": "a historic day＝歷史性的一天。", "example": {"en": "Today is a historic day for our country.", "zh": "今天是我們國家歷史性的一天。"}},
+          {"icon": "📚", "title": "historical＝有關歷史的", "text": "a historical novel＝歷史小說。", "example": {"en": "Mark likes reading historical novels.", "zh": "馬克喜歡讀歷史小說。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🌕", "label": "創造歷史", "say": "make history"},
+            {"icon": "🚶", "label": "藉由……（方法）", "say": "by walking, by riding"},
+            {"icon": "📜", "label": "歷史上著名的", "say": "a historic day"},
+            {"icon": "📚", "label": "有關歷史的", "say": "a historical novel"}
+          ]
+        },
+        "trap": "by walk ✗ → by walking ○（介系詞後接 V-ing）。"
+      },
+      "practice": [
+        {"q": "Neil Armstrong made history by ____ on the moon.", "choices": ["walking", "walk", "walked", "to walk"], "answer": 0, "explain": "介系詞 by 後面接 V-ing → by walking。"},
+        {"q": "She made ____ as the first woman president of the country.", "choices": ["history", "historic", "historical", "historian"], "answer": 0, "explain": "make history＝創造歷史。"},
+        {"q": "You can improve your English by ____ English songs.", "choices": ["listening to", "listen to", "listened to", "to listen to"], "answer": 0, "explain": "by＋V-ing＝藉由……的方法。"},
+        {"q": "The day the war ended was a ____ day.", "choices": ["historic", "history", "historian", "histories"], "answer": 0, "explain": "名詞 day 前面要形容詞；歷史上重要的 → historic。"},
+        {"q": "My father teaches ____ in that school.", "choices": ["history", "historic", "historical", "historian"], "answer": 0, "explain": "教的科目 → 名詞 history。"}
+      ],
+      "q3": {"q": "The team made history ____ winning ten games in a row.", "choices": ["by", "with", "for", "to"], "answer": 0, "explain": "by＋V-ing＝藉由……（方法）。"}
+    },
+    {
+      "id": "across",
+      "title": "across 和 cross",
+      "q1": {
+        "q": "We have to swim ____. There is no other way.",
+        "zh": "我們得游泳橫渡過去，沒別的方法了。",
+        "choices": ["across", "cross", "crossing", "crossed"],
+        "answer": 0,
+        "notes": [
+          "across 可以當副詞「橫越過去」，放在 swim 後面，句尾不必再接名詞。",
+          "cross 是動詞，swim 已經是動詞了，不能再接 cross。",
+          "swim crossing 不是正確說法。",
+          "have to 後面的 swim 是原形，不能再接過去式 crossed。"
+        ]
+      },
+      "card": {
+        "title": "across 和 cross",
+        "steps": [
+          {"icon": "🏊", "title": "across（副詞）＝橫越過去", "text": "放在動詞後面，後面可以不接名詞。", "example": {"en": "We have to swim across. There is no other way.", "zh": "我們得游泳橫渡過去，沒別的方法了。"}},
+          {"icon": "🚶", "title": "across（介系詞）＋地方", "text": "walk across the street＝走過馬路。", "example": {"en": "Be careful when you walk across the street.", "zh": "你過街時要小心。"}},
+          {"icon": "🏤", "title": "across from＝在……對面", "text": "across from the post office＝在郵局對面。", "example": {"en": "I live in a building across from the post office.", "zh": "我住在郵局對面的一棟大樓裡。"}},
+          {"icon": "🚦", "title": "cross（動詞）＝穿越", "text": "cross the street＝go across the street。", "forms": ["cross", "crossed", "crossed", "crossing"], "example": {"en": "Look both ways before you cross the street.", "zh": "過馬路前注意兩側。"}},
+          {"icon": "❌", "title": "cross（名詞）＝叉號；十字架", "text": "mark…with a cross＝打叉。", "example": {"en": "Mrs. Reynolds marked the wrong answers with a cross.", "zh": "雷諾斯老師在錯的答案上以叉號標記。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🏊", "label": "副詞：橫越過去", "say": "swim across"},
+            {"icon": "🏤", "label": "在……對面", "say": "across from"},
+            {"icon": "🚦", "label": "動詞：穿越", "say": "cross the street"},
+            {"icon": "❌", "label": "名詞：叉號", "say": "mark with a cross"}
+          ]
+        },
+        "trap": "swim cross ✗ → swim across ○；I across the road ✗ → I cross the road ○。"
+      },
+      "practice": [
+        {"q": "The river isn't deep. We can walk ____.", "choices": ["across", "cross", "crossed", "crossing"], "answer": 0, "explain": "walk across＝走過去，across 當副詞。"},
+        {"q": "Look both ways before you ____ the street.", "choices": ["cross", "across", "crossing", "crossed"], "answer": 0, "explain": "you 後面需要動詞 → cross。"},
+        {"q": "The bakery is across ____ the bank.", "choices": ["from", "to", "of", "with"], "answer": 0, "explain": "across from＝在……對面。"},
+        {"q": "The teacher marked the wrong answers with a ____.", "choices": ["cross", "across", "crossing", "crossed"], "answer": 0, "explain": "a 後面接名詞 cross（叉號）。"},
+        {"q": "The bridge is broken, so we have to swim ____.", "choices": ["across", "cross", "crossed", "crossing"], "answer": 0, "explain": "swim across＝游泳橫渡過去。"}
+      ],
+      "q3": {"q": "There's no bridge. We have to swim ____.", "choices": ["across", "cross", "crossing", "crossed"], "answer": 0, "explain": "swim across，across 當副詞放句尾。"}
+    },
+    {
+      "id": "real",
+      "title": "real 和 really",
+      "q1": {
+        "q": "I've just won the lottery! For ____!",
+        "zh": "我剛中樂透了！是真的！",
+        "choices": ["real", "really", "reality", "true"],
+        "answer": 0,
+        "notes": [
+          "for real＝真的，固定說法。",
+          "really 是副詞，不放在 for 後面。",
+          "reality 是名詞「現實」，for reality 不是英文說法。",
+          "true 是「真的」，但不說 for true。"
+        ]
+      },
+      "card": {
+        "title": "real 和 really",
+        "steps": [
+          {"icon": "🎰", "title": "for real＝真的，真實的", "text": "口語，強調不是在開玩笑。", "example": {"en": "I've just won the lottery! For real!", "zh": "我剛中樂透了！是真的！"}},
+          {"icon": "✅", "title": "have just＋過去分詞＝剛剛……", "text": "現在完成式表示「剛完成」：I've just won…。", "example": {"en": "I've just finished my homework.", "zh": "我剛寫完功課。"}},
+          {"icon": "🤝", "title": "real（形容詞）＋名詞", "text": "a real friend＝真正的朋友。", "example": {"en": "A real friend will give you a hand when you are down.", "zh": "真正的朋友會在你失意時伸出援手。"}},
+          {"icon": "💯", "title": "really（副詞）＝實際上；非常", "text": "修飾動詞或形容詞要用 really。", "example": {"en": "The problem is really difficult to solve.", "zh": "這個問題非常難解決。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🎰", "label": "真的（片語）", "say": "For real!"},
+            {"icon": "🤝", "label": "形容詞＋名詞", "say": "a real friend"},
+            {"icon": "💯", "label": "副詞＋形容詞", "say": "really difficult"},
+            {"icon": "✅", "label": "剛剛……", "say": "I've just won."}
+          ]
+        },
+        "trap": "a really friend ✗ → a real friend ○；real difficult ✗（口語）→ really difficult ○。"
+      },
+      "practice": [
+        {"q": "Is this diamond ____ or fake?", "choices": ["real", "really", "reality", "realize"], "answer": 0, "explain": "be 動詞後面接形容詞 real（真的）。"},
+        {"q": "This test is ____ hard.", "choices": ["really", "real", "reality", "realize"], "answer": 0, "explain": "修飾形容詞 hard 要用副詞 really。"},
+        {"q": "Tom is a ____ friend. He always helps me.", "choices": ["real", "really", "reality", "realistic"], "answer": 0, "explain": "名詞 friend 前面用形容詞 real。"},
+        {"q": "I've ____ won first prize! For real!", "choices": ["just", "yet", "ever", "already not"], "answer": 0, "explain": "have just＋過去分詞＝剛剛……。"},
+        {"q": "Are you serious? Is that for ____?", "choices": ["real", "really", "reality", "true"], "answer": 0, "explain": "for real＝真的。"}
+      ],
+      "q3": {"q": "We're moving to Japan next month. For ____!", "choices": ["real", "really", "reality", "true"], "answer": 0, "explain": "for real＝真的，固定說法。"}
+    },
+    {
+      "id": "pass",
+      "title": "pass 的用法",
+      "q1": {
+        "q": "My grandma passed ____ ten years ago.",
+        "zh": "我的奶奶 10 年前過世。",
+        "choices": ["away", "out", "by", "through"],
+        "answer": 0,
+        "notes": [
+          "pass away＝去世，是 die 比較委婉的說法。",
+          "pass out 是「昏倒」，不是去世。",
+          "pass by 是「經過」。",
+          "pass through 是「穿過、經過（某地）」。"
+        ]
+      },
+      "card": {
+        "title": "pass 的用法",
+        "steps": [
+          {"icon": "⛪", "title": "pass＝經過；傳遞", "text": "pass the church＝經過教堂；Pass me the salt.＝把鹽遞給我。", "forms": ["pass", "passed", "passed", "passing"], "example": {"en": "Pass me the salt, please.", "zh": "請把鹽遞過來給我。"}},
+          {"icon": "🚗", "title": "pass the test＝通過考試", "text": "pass 也是「通過」。", "example": {"en": "My daughter just passed the driving test.", "zh": "我女兒剛剛通過駕照考試。"}},
+          {"icon": "😵", "title": "pass out＝昏倒", "text": "失去意識。", "example": {"en": "Sally passed out when she saw the big rat.", "zh": "莎莉看到那隻大老鼠時昏倒了。"}},
+          {"icon": "🕊️", "title": "pass away＝去世", "text": "die 的委婉說法。", "example": {"en": "My grandma passed away ten years ago.", "zh": "我的奶奶 10 年前過世。"}},
+          {"icon": "⏳", "title": "（時間）pass＝流逝", "text": "時間當主詞時，pass 是「過去了」。", "example": {"en": "Two years have passed without any word from him.", "zh": "2 年過去了，沒收到他的隻字片語。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "⛪", "label": "經過／傳遞", "say": "pass the church, pass me the salt"},
+            {"icon": "🚗", "label": "通過考試", "say": "pass the test"},
+            {"icon": "😵", "label": "昏倒", "say": "pass out"},
+            {"icon": "🕊️", "label": "去世", "say": "pass away"},
+            {"icon": "⏳", "label": "時間流逝", "say": "Two years have passed."}
+          ]
+        },
+        "trap": "pass out 是昏倒，pass away 是去世，別搞混；時間過去了說 passed，不是 past。"
+      },
+      "practice": [
+        {"q": "It was so hot that a runner passed ____.", "choices": ["out", "away", "by", "on"], "answer": 0, "explain": "太熱 → 昏倒 → pass out。"},
+        {"q": "Could you ____ me the bread, please?", "choices": ["pass", "past", "passing", "passed"], "answer": 0, "explain": "pass sb sth＝把某物遞給某人。"},
+        {"q": "Three weeks have ____ since I last saw him.", "choices": ["passed", "past", "passing", "pass"], "answer": 0, "explain": "have＋過去分詞 passed；past 不是動詞。"},
+        {"q": "Kevin studied hard and ____ the exam.", "choices": ["passed", "past", "passed out", "passed away"], "answer": 0, "explain": "通過考試 → passed the exam。"},
+        {"q": "I ____ the park on my way to school every day.", "choices": ["pass", "past", "pass away", "pass out"], "answer": 0, "explain": "每天「經過」公園 → pass。"}
+      ],
+      "q3": {"q": "His grandfather passed ____ last winter.", "choices": ["away", "out", "by", "over"], "answer": 0, "explain": "pass away＝去世。"}
+    },
+    {
+      "id": "happen",
+      "title": "happen 的用法",
+      "q1": {
+        "q": "What ____ to your left eye?",
+        "zh": "你的左眼發生了什麼事？",
+        "choices": ["happened", "was happened", "did happen to", "happens it"],
+        "answer": 0,
+        "notes": [
+          "What happened to…?＝……發生了什麼事？happen 是不及物動詞，直接用過去式。",
+          "happen 沒有被動語態，不能說 was happened。",
+          "What 已經是主詞了，不需要 did，後面也不能再多一個 to。",
+          "happens it 的順序錯了，而且多了 it。"
+        ]
+      },
+      "card": {
+        "title": "happen 的用法",
+        "steps": [
+          {"icon": "👁️", "title": "happen to sb / sth＝發生在……", "text": "What happened to…?＝What's the matter with…?", "forms": ["happen", "happened", "happened", "happening"], "example": {"en": "What happened to your left eye?", "zh": "你的左眼發生了什麼事？"}},
+          {"icon": "🌙", "title": "happen 不用被動", "text": "事情「發生」本來就不需要被動：The accident happened… ○，was happened ✗。", "example": {"en": "The accident happened at midnight last night.", "zh": "這起意外事故發生在昨晚午夜。"}},
+          {"icon": "💵", "title": "happen to V＝碰巧……", "text": "主詞是人，表示「剛好、碰巧」。", "example": {"en": "I happen to have $100 with me.", "zh": "我碰巧身上有 100 元。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "👁️", "label": "發生在……", "say": "What happened to you?"},
+            {"icon": "🌙", "label": "不用被動", "say": "It happened yesterday."},
+            {"icon": "💵", "label": "碰巧", "say": "happen to have"}
+          ]
+        },
+        "trap": "was happened ✗ → happened ○；What did happen? 一般說 What happened? ○。"
+      },
+      "practice": [
+        {"q": "The fire ____ late last night.", "choices": ["happened", "was happened", "happens", "has been happened"], "answer": 0, "explain": "happen 不用被動；last night 用過去式。"},
+        {"q": "What happened ____ your bike? It's broken.", "choices": ["to", "with", "for", "at"], "answer": 0, "explain": "What happened to sth?＝某物發生了什麼事？"},
+        {"q": "I happened ____ my teacher at the mall.", "choices": ["to see", "seeing", "see", "saw"], "answer": 0, "explain": "happen to V＝碰巧做……。"},
+        {"q": "Do you happen ____ where the library is?", "choices": ["to know", "knowing", "know", "knew"], "answer": 0, "explain": "happen to V＝碰巧；問句裡常用來客氣地詢問。"},
+        {"q": "Nobody knows what ____ to the old house.", "choices": ["happened", "was happened", "did happen", "happening"], "answer": 0, "explain": "what 當主詞，直接接 happened。"}
+      ],
+      "q3": {"q": "When did the accident ____?", "choices": ["happen", "happened", "be happened", "happening"], "answer": 0, "explain": "did 後面接原形動詞 happen。"}
+    }
+  ]
+}
