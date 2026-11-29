@@ -207,7 +207,7 @@
    load().then(list => {
      const search = $('search-wrap');
      if (!search || stage !== 'home' || $('focus-box') || !list.length) return;
-     // 單元按鈕列：依單元編號插入闖關格式的單元（Unit 01–03 排在 Unit 05 前、Unit 10 排在 Unit 09 後），選了就把下方主題列表換成闖關卡片
+     // 單元按鈕列：點闖關單元直接進入闖關；依單元編號插入闖關格式的單元（Unit 01–03 排在 Unit 05 前、Unit 10 排在 Unit 09 後），選了就把下方主題列表換成闖關卡片
      const row = document.querySelector('#app .searchbox .unit-buttons');
      let sel = null; try { sel = localStorage.getItem(SEL_KEY); } catch (_) {}
      const chosen = list.find(p => p.id === sel);
@@ -216,7 +216,7 @@
        list.forEach(p => {
          const b = document.createElement('button');
          b.className = 'btn ' + (p === chosen ? 'primary' : 'secondary'); b.dataset.focusUnit = p.id; b.textContent = p.unitTitle || p.title;
-         b.onclick = () => { try { localStorage.setItem(SEL_KEY, p.id); } catch (_) {} home(); };
+         b.onclick = () => { try { localStorage.setItem(SEL_KEY, p.id); } catch (_) {} const chip = $('unit-chip'); if (chip) chip.textContent = `📗 ${p.unitTitle || p.title}${p.pages ? ' · ' + p.pages : ''}`; start(p); };
          const num = el => { const m = /Unit\s*(\d+)/i.exec(el.textContent || ''); return m ? +m[1] : 0; };
          const mine = num(b), after = [...row.children].find(x => num(x) > mine);
          if (after) row.insertBefore(b, after); else row.appendChild(b);
@@ -226,7 +226,10 @@
      const box = document.createElement('div'); box.id = 'focus-box';
      if (chosen) {
        box.innerHTML = card(chosen);
-       const lessons = $('lesson-list'); if (lessons) lessons.replaceWith(box); else search.parentNode.insertBefore(box, search.nextSibling);
+       // 闖關卡片放在單元列正下方（考前速測、總複習之前），點了單元就看得到
+       const lessons = $('lesson-list'); if (lessons) lessons.remove();
+       const picker = row && row.closest('.searchbox');
+       if (picker) picker.parentNode.insertBefore(box, picker.nextSibling); else search.parentNode.insertBefore(box, search.nextSibling);
        const chip = $('unit-chip'); if (chip) chip.textContent = `📗 ${chosen.unitTitle || chosen.title}${chosen.pages ? ' · ' + chosen.pages : ''}`;
        const b = loadBest()[chosen.id], boxes = document.querySelectorAll('#app .scoreboard .scorebox');
        if (boxes[1]) boxes[1].innerHTML = `<b>${b ? b.score + ' / ' + b.n : '—'}</b><small>本單元最佳成績</small>`;
