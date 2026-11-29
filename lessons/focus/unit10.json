@@ -170,26 +170,82 @@
    },
    "card": {
     "title": "rise（自己升）vs. raise（把東西舉起）",
-    "points": [
-     "rise vi. 不接受詞：rise – rose – risen（太陽升起、價格上漲）",
-     "raise vt. 一定接受詞：raise – raised – raised（舉手、調漲租金、撫養小孩、募款）",
-     "判斷法：動詞後面有沒有「被舉起／被提高的東西」？有 → raise；沒有 → rise"
-    ],
-    "examples": [
+    "steps": [
      {
-      "en": "The sun rises in the east.",
-      "zh": "太陽從東方升起。"
+      "icon": "🌅",
+      "title": "rise＝升起",
+      "text": "不及物動詞：自己升上去，後面不接受詞。",
+      "forms": [
+       "rise",
+       "rose",
+       "risen",
+       "rising"
+      ],
+      "example": {
+       "en": "The sun rises in the east.",
+       "zh": "太陽從東方升起。"
+      }
      },
      {
-      "en": "The landlord raised the rent by 5%.",
-      "zh": "房東將租金調漲了 5%。"
+      "icon": "📈",
+      "title": "rise＝上漲",
+      "text": "也能當名詞：be on the rise＝上升中。",
+      "example": {
+       "en": "Oil prices are on the rise.",
+       "zh": "油價上漲中。"
+      }
      },
      {
-      "en": "Irene was raised by her grandfather.",
-      "zh": "艾琳是由她爺爺撫養長大的。"
+      "icon": "🙋",
+      "title": "raise＝舉起",
+      "text": "及物動詞：後面一定要接「被舉起的東西」。",
+      "forms": [
+       "raise",
+       "raised",
+       "raised",
+       "raising"
+      ],
+      "example": {
+       "en": "Raise your hand if you know the answer.",
+       "zh": "如果知道答案，請舉手。"
+      }
+     },
+     {
+      "icon": "👵",
+      "title": "raise＝撫養／調漲／募款",
+      "text": "一樣要接受詞：raise a child、raise the rent、raise money。",
+      "example": {
+       "en": "Irene was raised by her grandfather.",
+       "zh": "艾琳是由她爺爺撫養長大的。"
+      }
      }
     ],
-    "trap": "be on the rise（上升中）的 rise 是名詞；a pay raise（加薪）的 raise 也是名詞。沒有 rised 這個字。"
+    "summary": {
+     "title": "一次比較",
+     "rows": [
+      {
+       "icon": "🌅",
+       "label": "自己升起 rise",
+       "forms": [
+        "rise",
+        "rose",
+        "risen",
+        "rising"
+       ]
+      },
+      {
+       "icon": "🙋",
+       "label": "把東西舉起 raise",
+       "forms": [
+        "raise",
+        "raised",
+        "raised",
+        "raising"
+       ]
+      }
+     ]
+    },
+    "trap": "沒有 rised 這個字！動詞後面有接東西 → raise；沒有 → rise。"
    },
    "q2": {
     "q": "Prices ____ a lot last year.",
@@ -236,23 +292,68 @@
    },
    "card": {
     "title": "allow sb to V（≠ let sb V）",
-    "points": [
-     "allow + 人 + to V：允許某人做某事",
-     "let + 人 + 原形 V：意思一樣，但 let 後面不加 to",
-     "被動：人 + be allowed to V（被允許做……）；事情 + be (not) allowed（某事不被允許）",
-     "allow 後面直接接「事情」時用 V-ing：They don't allow smoking here."
-    ],
-    "examples": [
+    "steps": [
      {
-      "en": "My parents wouldn't allow me to go out alone.",
-      "zh": "我爸媽不允許我一個人出門。"
+      "icon": "✅",
+      "title": "allow＋人＋to V",
+      "text": "允許某人做某事，allow 後面記得要有 to。",
+      "forms": [
+       "allow",
+       "allowed",
+       "allowed",
+       "allowing"
+      ],
+      "example": {
+       "en": "My parents wouldn't allow me to go out alone.",
+       "zh": "我爸媽不允許我一個人出門。"
+      }
      },
      {
-      "en": "Talking is not allowed during the test.",
-      "zh": "考試期間不得交談。"
+      "icon": "🚫",
+      "title": "be (not) allowed",
+      "text": "被動：事情 be not allowed＝不被允許；人 be allowed to V＝被允許做……。",
+      "example": {
+       "en": "Talking is not allowed during the test.",
+       "zh": "考試期間不得交談。"
+      }
+     },
+     {
+      "icon": "🔑",
+      "title": "let＋人＋原形 V",
+      "text": "意思和 allow 一樣，但 let 後面不加 to。",
+      "forms": [
+       "let",
+       "let",
+       "let",
+       "letting"
+      ],
+      "example": {
+       "en": "My parents wouldn't let me go out alone.",
+       "zh": "我爸媽不讓我一個人出門。"
+      }
      }
     ],
-    "trap": "同一句換成 let 就不加 to：My parents wouldn't let me go out alone."
+    "summary": {
+     "title": "一次比較",
+     "rows": [
+      {
+       "icon": "✅",
+       "label": "allow 人 to V",
+       "say": "allow me to go"
+      },
+      {
+       "icon": "🔑",
+       "label": "let 人 V（沒有 to）",
+       "say": "let me go"
+      },
+      {
+       "icon": "🚫",
+       "label": "be allowed to V",
+       "say": "I am allowed to go."
+      }
+     ]
+    },
+    "trap": "let me go ✓、let me to go ✗；allow me to go ✓、allow me go ✗。"
    },
    "q2": {
     "q": "My mom lets me use her laptop, but she doesn't allow me ____ games on it.",
@@ -299,27 +400,65 @@
    },
    "card": {
     "title": "sure 後面接什麼？",
-    "points": [
-     "be sure (that) + 句子：確信……",
-     "be sure of / about + 名詞：確信某事",
-     "be sure to V：一定要……（提醒、叮嚀）",
-     "make sure (that) + 句子：確定／確保……"
-    ],
-    "examples": [
+    "steps": [
      {
-      "en": "I am sure that Taylor will succeed.",
-      "zh": "我確信泰勒會成功。"
+      "icon": "💭",
+      "title": "be sure (that)＋句子",
+      "text": "確信……，that 後面是完整的句子（主詞＋動詞）。",
+      "example": {
+       "en": "I am sure that Taylor will succeed.",
+       "zh": "我確信泰勒會成功。"
+      }
      },
      {
-      "en": "I am sure of Taylor's success.",
-      "zh": "我確信泰勒會成功。"
+      "icon": "🎯",
+      "title": "be sure of / about＋名詞",
+      "text": "確信某事，後面只接名詞。",
+      "example": {
+       "en": "I am sure of Taylor's success.",
+       "zh": "我確信泰勒會成功。"
+      }
      },
      {
-      "en": "You'd better make sure all the answers are correct.",
-      "zh": "你最好確認所有答案都是正確的。"
+      "icon": "📌",
+      "title": "be sure to V",
+      "text": "一定要……，用來提醒、叮嚀。",
+      "example": {
+       "en": "When traveling to Paris, be sure to visit the Eiffel Tower.",
+       "zh": "到巴黎旅遊時，一定要去看看艾菲爾鐵塔。"
+      }
+     },
+     {
+      "icon": "🔍",
+      "title": "make sure (that)＋句子",
+      "text": "確定／確保……。",
+      "example": {
+       "en": "You'd better make sure all the answers are correct.",
+       "zh": "你最好確認所有答案都是正確的。"
+      }
      }
     ],
-    "trap": "先看空格後面是什麼：是「句子」→ that；是「名詞」→ of / about；是「動詞」→ to。"
+    "summary": {
+     "title": "看空格後面是什麼",
+     "rows": [
+      {
+       "icon": "💭",
+       "label": "後面是句子 → that",
+       "say": "I'm sure that he will come."
+      },
+      {
+       "icon": "🎯",
+       "label": "後面是名詞 → of / about",
+       "say": "I'm sure of his success."
+      },
+      {
+       "icon": "📌",
+       "label": "後面是動詞 → to",
+       "say": "Be sure to visit the tower."
+      }
+     ]
+    },
+    "trap": "be sure of 後面不能接原形動詞；be sure that 後面一定要有主詞。"
    },
    "q2": {
     "q": "Are you sure ____ the answer? Please check it again.",
@@ -366,21 +505,64 @@
    },
    "card": {
     "title": "either 的常考用法",
-    "points": [
-     "否定句的「也不」：not … either（肯定句用 too）",
-     "neither 本身就是否定：Neither can I. = I can't either.",
-     "either A or B：不是 A 就是 B；當主詞時，動詞跟著「比較靠近的 B」變化"
-    ],
-    "examples": [
+    "steps": [
      {
-      "en": "Josh can't sing, and he can't dance either.",
-      "zh": "喬許不會唱歌，也不會跳舞。"
+      "icon": "🙅",
+      "title": "not … either＝也不",
+      "text": "否定句的「也」用 either，放句尾；肯定句才用 too。",
+      "example": {
+       "en": "Josh can't sing, and he can't dance either.",
+       "zh": "喬許不會唱歌，也不會跳舞。"
+      }
      },
      {
-      "en": "I'll have either the steak or the salmon.",
-      "zh": "我要麼點牛排，要麼點鮭魚。"
+      "icon": "🙅‍♀️",
+      "title": "neither 自己就是否定",
+      "text": "Neither can I.＝I can't either. 前面不要再加 not。",
+      "example": {
+       "en": "Mia can't swim, and neither can I.",
+       "zh": "米雅不會游泳，我也不會。"
+      }
+     },
+     {
+      "icon": "🔀",
+      "title": "either A or B",
+      "text": "不是 A 就是 B。",
+      "example": {
+       "en": "I'll have either the steak or the salmon.",
+       "zh": "我要麼點牛排，要麼點鮭魚。"
+      }
+     },
+     {
+      "icon": "👉",
+      "title": "either A or B 當主詞",
+      "text": "動詞跟著「比較靠近的 B」變化。",
+      "example": {
+       "en": "Either you or your sister has to wash the dishes.",
+       "zh": "不是你就是你妹妹要洗碗。"
+      }
      }
     ],
+    "summary": {
+     "title": "一次比較",
+     "rows": [
+      {
+       "icon": "✅",
+       "label": "肯定句的也 → too",
+       "say": "I can sing too."
+      },
+      {
+       "icon": "🙅",
+       "label": "否定句的也 → either",
+       "say": "I can't sing either."
+      },
+      {
+       "icon": "👉",
+       "label": "either A or B → 動詞看 B",
+       "say": "Either you or he is right."
+      }
+     ]
+    },
     "trap": "Either you or he ___ → 看 he → is；Either he or you ___ → 看 you → are。"
    },
    "q2": {
@@ -428,22 +610,55 @@
    },
    "card": {
     "title": "except（排除）vs. besides（加上）",
-    "points": [
-     "except＝除了……以外（不包含它）：Everyone except Lisa will stay home. → Lisa 不待在家",
-     "besides＝除了……還有（包含它）：Besides Lisa, Tom will stay home too. → Lisa 也待在家",
-     "except 常和 all / every- / any- / no- 開頭的字一起用",
-     "except 也能當連接詞接句子，意思是「只不過，要不是」"
-    ],
-    "examples": [
+    "steps": [
      {
-      "en": "Everyone except Lisa will stay home.",
-      "zh": "除了麗莎外，大家都會待在家裡。"
+      "icon": "✂️",
+      "title": "except＝排除",
+      "text": "除了……以外（不包含它），常和 all / every- / any- / no- 一起用。",
+      "example": {
+       "en": "Everyone except Lisa will stay home.",
+       "zh": "除了麗莎外，大家都會待在家裡。"
+      }
      },
      {
-      "en": "I'd buy the laptop, except it's too expensive.",
-      "zh": "要不是太貴，我會買那臺筆電。"
+      "icon": "➕",
+      "title": "besides＝加上",
+      "text": "除了……還有（包含它）。",
+      "example": {
+       "en": "Besides Lisa, Tom will stay home too.",
+       "zh": "除了麗莎，湯姆也會待在家。"
+      }
+     },
+     {
+      "icon": "🔗",
+      "title": "except＋句子",
+      "text": "except 也能當連接詞，意思是「只不過，要不是」。",
+      "example": {
+       "en": "I'd buy the laptop, except it's too expensive.",
+       "zh": "要不是太貴，我會買那臺筆電。"
+      }
      }
     ],
+    "summary": {
+     "title": "一次比較",
+     "rows": [
+      {
+       "icon": "✂️",
+       "label": "except 排除（Lisa 不在家）",
+       "say": "everyone except Lisa"
+      },
+      {
+       "icon": "➕",
+       "label": "besides 加上（Lisa 也在家）",
+       "say": "besides Lisa"
+      },
+      {
+       "icon": "🪑",
+       "label": "beside 在旁邊",
+       "say": "beside Lisa"
+      }
+     ]
+    },
     "trap": "beside（在旁邊）≠ besides（除了……還有），差一個 s 意思完全不同。"
    },
    "q2": {
@@ -490,23 +705,77 @@
     ]
    },
    "card": {
-    "title": "stay + 形容詞（連綴動詞）",
-    "points": [
-     "stay＝保持（某種狀態），和 be、keep、remain、become 一樣是連綴動詞",
-     "連綴動詞後面接形容詞，描述主詞的狀態：stay healthy / stay calm / stay awake",
-     "不要因為前面是動詞就用副詞（-ly）"
-    ],
-    "examples": [
+    "title": "stay 的用法",
+    "steps": [
      {
-      "en": "To stay healthy, you should exercise regularly.",
-      "zh": "要保持健康，你就應規律運動。"
+      "icon": "🧘",
+      "title": "stay＋形容詞＝保持",
+      "text": "stay 是連綴動詞（像 be、keep），後面接形容詞，不接副詞。",
+      "forms": [
+       "stay",
+       "stayed",
+       "stayed",
+       "staying"
+      ],
+      "example": {
+       "en": "To stay healthy, you should exercise regularly.",
+       "zh": "要保持健康，你就應規律運動。"
+      }
      },
      {
-      "en": "Where did you stay while you were in Paris?",
-      "zh": "你在巴黎時住哪？"
+      "icon": "🏨",
+      "title": "stay＋地點＝停留、住",
+      "text": "這時後面接地點。",
+      "example": {
+       "en": "Where did you stay while you were in Paris?",
+       "zh": "你在巴黎時住哪？"
+      }
+     },
+     {
+      "icon": "🌙",
+      "title": "stay up＝熬夜",
+      "text": "片語，固定搭配。",
+      "example": {
+       "en": "Last night, I stayed up until one.",
+       "zh": "我昨晚熬夜到 1 點。"
+      }
+     },
+     {
+      "icon": "🏃",
+      "title": "stay away from＝遠離",
+      "text": "片語，固定搭配。",
+      "example": {
+       "en": "Stay away from Owen. He's a bad guy.",
+       "zh": "離歐文遠一點，他不是善類。"
+      }
      }
     ],
-    "trap": "stay 當「停留、住」時後面接地點（stay in Paris），當「保持」時才接形容詞。stay up（熬夜）、stay away from（遠離）是片語。"
+    "summary": {
+     "title": "一次比較",
+     "rows": [
+      {
+       "icon": "🧘",
+       "label": "保持＋形容詞",
+       "say": "stay healthy, stay calm"
+      },
+      {
+       "icon": "🏨",
+       "label": "停留＋地點",
+       "say": "stay in Paris"
+      },
+      {
+       "icon": "🌙",
+       "label": "熬夜",
+       "say": "stay up"
+      },
+      {
+       "icon": "🏃",
+       "label": "遠離",
+       "say": "stay away from"
+      }
+     ]
+    },
+    "trap": "stay healthily ✗、stay quietly ✗ → 保持什麼狀態要用形容詞。"
    },
    "q2": {
     "q": "Please stay ____ while the baby is sleeping.",
@@ -553,22 +822,55 @@
    },
    "card": {
     "title": "be covered with / be filled with / be full of",
-    "points": [
-     "be covered with…：被……覆蓋",
-     "be filled with…：充滿……",
-     "be full of…：充滿……（= be filled with）",
-     "口訣：過去分詞 covered、filled 配 with；形容詞 full 配 of"
-    ],
-    "examples": [
+    "steps": [
      {
-      "en": "In winter, the mountain is covered with snow.",
-      "zh": "冬天時，整座山被白雪覆蓋。"
+      "icon": "❄️",
+      "title": "be covered with",
+      "text": "被……覆蓋。",
+      "example": {
+       "en": "In winter, the mountain is covered with snow.",
+       "zh": "冬天時，整座山被白雪覆蓋。"
+      }
      },
      {
-      "en": "My heart was filled with joy when I saw my old friend again.",
-      "zh": "再次見到老友時，我的內心充滿喜悅。"
+      "icon": "😊",
+      "title": "be filled with",
+      "text": "充滿……。",
+      "example": {
+       "en": "My heart was filled with joy when I saw my old friend again.",
+       "zh": "再次見到老友時，我的內心充滿喜悅。"
+      }
+     },
+     {
+      "icon": "🚌",
+      "title": "be full of",
+      "text": "也是充滿……，意思等於 be filled with，但介系詞是 of。",
+      "example": {
+       "en": "The bus was full of students.",
+       "zh": "公車上擠滿了學生。"
+      }
      }
     ],
+    "summary": {
+     "title": "口訣",
+     "rows": [
+      {
+       "icon": "❄️",
+       "label": "covered 配 with",
+       "say": "covered with snow"
+      },
+      {
+       "icon": "😊",
+       "label": "filled 配 with",
+       "say": "filled with joy"
+      },
+      {
+       "icon": "🚌",
+       "label": "full 配 of",
+       "say": "full of students"
+      }
+     ]
+    },
     "trap": "filled of ✗、full with ✗ 是最常見的混搭錯誤。"
    },
    "q2": {
@@ -616,23 +918,65 @@
    },
    "card": {
     "title": "a piece of + 不可數名詞",
-    "points": [
-     "不可數名詞不能加 a / an，也不能加 -s：advice、furniture、paper、land、information、news",
-     "要數的時候，用 a piece of…：a piece of advice / furniture / paper / land",
-     "兩個以上：把 piece 變複數 → two pieces of paper（paper 不變）",
-     "修飾不可數名詞用 much / a lot of，不用 many"
-    ],
-    "examples": [
+    "steps": [
      {
-      "en": "Dad bought a piece of land near my school.",
-      "zh": "爸爸在我學校附近買了一塊地。"
+      "icon": "🚫",
+      "title": "不可數名詞",
+      "text": "advice、furniture、paper、land、news 不能加 a，也不能加 -s。",
+      "example": {
+       "en": "Can you give me some advice?",
+       "zh": "你可以給我一些建議嗎？"
+      }
      },
      {
-      "en": "This wonderful piano piece is popular with many people.",
-      "zh": "這首美妙的鋼琴曲受很多人歡迎。"
+      "icon": "🧩",
+      "title": "a piece of＋不可數名詞",
+      "text": "要「數」的時候，用 a piece of 來數。",
+      "example": {
+       "en": "Dad bought a piece of land near my school.",
+       "zh": "爸爸在我學校附近買了一塊地。"
+      }
+     },
+     {
+      "icon": "🍰",
+      "title": "兩個以上",
+      "text": "把 piece 變複數，後面的名詞不變。",
+      "example": {
+       "en": "She ate three pieces of cake.",
+       "zh": "她吃了三塊蛋糕。"
+      }
+     },
+     {
+      "icon": "🎹",
+      "title": "piece＝作品",
+      "text": "piece 自己也能當名詞「（藝術、文學）作品」。",
+      "example": {
+       "en": "This wonderful piano piece is popular with many people.",
+       "zh": "這首美妙的鋼琴曲受很多人歡迎。"
+      }
      }
     ],
-    "trap": "piece 自己也能當名詞「作品」：a piano piece（一首鋼琴曲）。"
+    "summary": {
+     "title": "一次比較",
+     "rows": [
+      {
+       "icon": "🚫",
+       "label": "不能說",
+       "say": "an advice, furnitures"
+      },
+      {
+       "icon": "🧩",
+       "label": "一個",
+       "say": "a piece of advice"
+      },
+      {
+       "icon": "🍰",
+       "label": "兩個以上",
+       "say": "two pieces of furniture"
+      }
+     ]
+    },
+    "trap": "修飾不可數名詞用 much / a lot of，不用 many。"
    },
    "q2": {
     "q": "Our new apartment doesn't have much ____ yet.",
@@ -679,26 +1023,81 @@
    },
    "card": {
     "title": "watch 還是 see？",
-    "points": [
-     "see：看見（不需要刻意）；也可以是「明白」I see.、「看醫生」see a doctor、「交往」",
-     "watch：專心看一段時間（電視、比賽、表演）；也可以是「看顧」watch my bag、「小心」watch out",
-     "look (at)：把視線轉過去看",
-     "判斷：能不能看見、懂不懂 → see；盯著看、幫忙顧 → watch"
-    ],
-    "examples": [
+    "steps": [
      {
-      "en": "I could see what Debra meant.",
-      "zh": "我能明白黛珀拉的意思。"
+      "icon": "👀",
+      "title": "see＝看見",
+      "text": "不用刻意，眼睛自然看到。",
+      "forms": [
+       "see",
+       "saw",
+       "seen",
+       "seeing"
+      ],
+      "example": {
+       "en": "I could see you from across the street.",
+       "zh": "我可以從對街看到你。"
+      }
      },
      {
-      "en": "Could you please watch my bag for a minute?",
-      "zh": "你可以幫我看著包包一會兒嗎？"
+      "icon": "💡",
+      "title": "see＝明白",
+      "text": "I see.＝我懂了；也可以是看醫生 see a doctor。",
+      "example": {
+       "en": "I could see what Debra meant.",
+       "zh": "我能明白黛珀拉的意思。"
+      }
      },
      {
-      "en": "Henry saw the doctor this morning.",
-      "zh": "亨利今早去看醫生。"
+      "icon": "📺",
+      "title": "watch＝專心看",
+      "text": "盯著看一段時間：電視、比賽、表演。",
+      "forms": [
+       "watch",
+       "watched",
+       "watched",
+       "watching"
+      ],
+      "example": {
+       "en": "Lily watched an interesting movie this afternoon.",
+       "zh": "莉莉今天下午看了一部有趣的電影。"
+      }
+     },
+     {
+      "icon": "🎒",
+      "title": "watch＝看顧／小心",
+      "text": "幫忙顧東西或人；watch out＝小心。",
+      "example": {
+       "en": "Could you please watch my bag for a minute?",
+       "zh": "你可以幫我看著包包一會兒嗎？"
+      }
      }
     ],
+    "summary": {
+     "title": "一次比較",
+     "rows": [
+      {
+       "icon": "👀",
+       "label": "看見、明白 → see",
+       "forms": [
+        "see",
+        "saw",
+        "seen",
+        "seeing"
+       ]
+      },
+      {
+       "icon": "📺",
+       "label": "盯著看、顧著 → watch",
+       "forms": [
+        "watch",
+        "watched",
+        "watched",
+        "watching"
+       ]
+      }
+     ]
+    },
     "trap": "看電影兩種都可以：watch a movie（看的過程）、see a movie（去看了一部電影）。"
    },
    "q2": {

@@ -124,6 +124,8 @@ Unit 10 起的輕量版練習（取代逐句拼句），由 `focus-quiz.js` 讀�
 - 每題：`q`（剛好一個 `____`）、`choices`（4 個，正確答案放第一個）、`answer: 0`
   - `q1` 另加 `zh`（課本例句中譯）和 `notes`：4 則，對應每個選項「為什麼對／錯在哪」。重點卡最上方會依學生選的選項顯示
   - `q2`、`q3` 另加 `explain`（作答後顯示）
-- `card`：`title`、`points`（條列）、可選 `examples`（`en`/`zh`，可點播發音）、`trap`（小陷阱）
+- `card`（Kuo 指定的格式，一步一頁）：`title`、`steps`（每步 `icon` 小圖示、`title`、`text` 一句說明、可選 `forms` 動詞三態〔原形、過去式、過去分詞、V-ing，每個都能點播發音〕、`example` 一句例句 `en`/`zh`）、`summary`（最後統整：`rows` 每列 `icon`、`label`，加 `forms` 或 `say` 片語）、`trap`（小陷阱）。每步 2 秒、統整 3 秒後才能按下一步
+- 舊格式 `points`＋`examples`（一頁列完）仍可用，但新單元請用 `steps`
+- 首頁搜尋也會搜重點卡內容（單字、三態、例句、說明），點「看重點卡」可直接翻閱
 - `q1` 盡量用課本例句；`q2`、`q3` 自編新情境，考同一個概念
 - 新增一份：放進 `lessons/focus/`，並在 `focus-quiz.js` 最上面的 `FILES` 加上檔名。檔案 `id` 上線後不要改（最佳成績用它記錄）

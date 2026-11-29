@@ -17,7 +17,7 @@
 .fq-cardtitle{font-weight:900;color:#a48b6d;font-size:14px}.fq-dots{display:flex;gap:6px;margin:8px 0 14px}.fq-dots i{width:22px;height:7px;border-radius:5px;background:#f0e0d2}.fq-dots i.on{background:#ffab75}.fq-dots i.done{background:#b6e9d4}
 .fq-step{display:flex;gap:16px;align-items:center}.fq-icon{font-size:56px;line-height:1;background:#fff4e8;border-radius:22px;padding:12px;flex:0 0 auto}.fq-num{font-size:13px;font-weight:900;color:#c0703a}.fq-step h2{margin:2px 0 4px;color:#63493f;font-size:clamp(22px,4vw,28px)}.fq-text{margin:0;font-size:17px;color:#6b574b;font-weight:700;line-height:1.6}
 .fq-forms{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}.fq-form{border:2px solid #e2c7aa;border-bottom:4px solid #d6a97b;border-radius:14px;background:#fff9e9;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;color:#6b4f38}.fq-form small{font-size:12px;font-weight:800;color:#a48b6d}.fq-form b{font-size:19px}.fq-form i{font-style:normal;font-size:14px}.fq-form.all{background:#f2faf7;border-color:#b5dfc7;border-bottom-color:#81bfa6}.fq-form.all b{font-size:15px}
-.fq-sumrow{border-top:2px dashed #f2e1d2;padding-top:10px;margin-top:10px}.fq-sumlabel{font-weight:900;color:#63493f;font-size:17px;display:flex;gap:8px;align-items:center}.fq-sumlabel span{font-size:26px}.fq-sumrow .fq-forms{margin:8px 0 4px}
+.fq-sumrow{border-top:2px dashed #f2e1d2;padding-top:10px;margin-top:10px}.fq-sumlabel{font-weight:900;color:#63493f;font-size:17px;display:flex;gap:8px;align-items:center}.fq-sumlabel span{font-size:26px}.fq-sumrow .fq-forms{margin:8px 0 4px}.fq-phrase{margin:8px 0 2px;padding:6px 12px}.fq-phrase p{align-items:center}
 @media(max-width:550px){.fq-forms{grid-template-columns:repeat(2,minmax(0,1fr))}.fq-form.all{grid-column:span 2}.fq-icon{font-size:40px;padding:9px}}`;
  document.head.appendChild(css);
 
@@ -54,6 +54,7 @@
  }
  function top() {
    const s = run.list[run.at], n = run.list.length;
+   if (run.browse) return `<div class="statline"><strong>📖 重點卡翻閱</strong><span>${esc(run.pack.title)}</span></div>`;
    return `<div class="statline"><strong>🎯 ${esc(run.pack.title)}${run.retry ? '（再練一次）' : ''}</strong><span>第 ${run.at + 1} / ${n} 組 · ${esc(s.title)}</span></div>
      <div class="progress"><div style="width:${run.at / n * 100}%"></div></div>${steps()}`;
  }
@@ -108,12 +109,13 @@
  }
  function showCard() {
    const s = run.list[run.at], c = s.card, q = s.q1;
-   let mine;
-   if (run.retry) mine = `<div class="fq-mine bad">🐾 這個重點上次沒過關，再看一次，等一下換一題練習。</div>`;
+   let mine = '';
+   if (run.browse) mine = '';
+   else if (run.retry) mine = `<div class="fq-mine bad">🐾 這個重點上次沒過關，再看一次，等一下換一題練習。</div>`;
    else if (run.pick === q.answer) mine = `<div class="fq-mine good"><small>你剛剛答對了：${esc(filled(q))}</small>✅ 為什麼對：${esc(q.notes[q.answer])}</div>`;
    else mine = `<div class="fq-mine bad"><small>你剛剛選了「${esc(q.choices[run.pick])}」，正確是「${esc(q.choices[q.answer])}」：${esc(filled(q))}</small>❌ 你選的錯在哪：${esc(q.notes[run.pick])}<br>✅ 正確的理由：${esc(q.notes[q.answer])}</div>`;
    const toQuestion = () => { run.step = run.retry ? 'q3' : 'q2'; show(); };
-   const exit = () => { if (confirm('確定結束這次闖關嗎？')) { stop(); run = null; home(); } };
+   const exit = () => { if (run.browse || confirm('確定結束這次闖關嗎？')) { stop(); run = null; home(); } };
    if (!c.steps) {
      // 舊格式：一頁列完所有重點
      $('app').innerHTML = `${top()}${mine}<div class="fq-card"><h2>📖 ${esc(c.title)}</h2>
@@ -135,14 +137,16 @@
    } else {
      const sm = c.summary;
      body = `<div class="fq-step"><div class="fq-icon">🧩</div><div><div class="fq-num">統整</div><h2>${esc(sm.title || '一次比較')}</h2></div></div>
-       ${sm.rows.map(r => `<div class="fq-sumrow"><div class="fq-sumlabel"><span>${esc(r.icon || '')}</span>${esc(r.label)}</div>${formsHtml(r.forms)}</div>`).join('')}
+       ${sm.rows.map(r => `<div class="fq-sumrow"><div class="fq-sumlabel"><span>${esc(r.icon || '')}</span>${esc(r.label)}</div>${formsHtml(r.forms)}${r.say ? `<div class="fq-ex fq-phrase"><p><button class="fq-say" type="button" data-say="${esc(r.say)}" title="聽發音">🔊</button><button class="fq-say" type="button" data-say="${esc(r.say)}" data-slow="1" title="慢速">🐢</button><span>${esc(r.say)}</span></p></div>` : ''}</div>`).join('')}
        ${c.trap ? `<div class="fq-trap">⚠️ 小陷阱：${esc(c.trap)}</div>` : ''}`;
    }
    $('app').innerHTML = `${top()}${at === 0 ? mine : ''}<div class="fq-card"><div class="fq-cardtitle">📖 ${esc(c.title)}</div>${dots}${body}</div>
-     <div class="actions">${at > 0 ? '<button class="btn secondary" id="fq-back">← 上一步</button>' : ''}<button class="btn primary" id="fq-go" disabled></button><button class="btn secondary" id="fq-exit">🏠 結束闖關</button></div>`;
+     <div class="actions">${at > 0 ? '<button class="btn secondary" id="fq-back">← 上一步</button>' : ''}<button class="btn primary" id="fq-go" disabled></button><button class="btn secondary" id="fq-exit">${run.browse ? '🏠 回首頁' : '🏠 結束闖關'}</button></div>`;
    bindSpeak($('app'));
    if ($('fq-back')) $('fq-back').onclick = () => { stop(); run.cardAt = at - 1; showCard(); };
-   countdown(last ? WAIT : 2, last ? '看懂了，下一題 →' : '下一步 →', last ? toQuestion : () => { stop(); run.cardAt = at + 1; showCard(); window.scrollTo({top: 0}); });
+   const nextStep = () => { stop(); run.cardAt = at + 1; showCard(); window.scrollTo({top: 0}); };
+   if (run.browse) { const go = $('fq-go'); go.disabled = false; go.textContent = last ? '✅ 看完了，回首頁' : '下一步 →'; go.onclick = last ? () => { run = null; home(); } : nextStep; }
+   else countdown(last ? WAIT : 2, last ? '看懂了，下一題 →' : '下一步 →', last ? toQuestion : nextStep);
    $('fq-exit').onclick = exit;
  }
  function finish() {
@@ -167,6 +171,23 @@
    $('fq-again').onclick = () => start(pack);
    $('fq-home').onclick = () => { run = null; home(); };
  }
+ // 首頁搜尋：也找重點卡（單字、三態、例句、說明），點了直接翻閱，不用作答
+ const cardText = st => [st.title, st.card.title, st.card.trap, ...(st.card.points || []), ...(st.card.steps || []).flatMap(x => [x.title, x.text, ...(x.forms || []), x.example && x.example.en, x.example && x.example.zh]), ...((st.card.summary || {}).rows || []).flatMap(r => [r.label, r.say, ...(r.forms || [])])].filter(Boolean).join(' ').toLowerCase();
+ function bindSearch(list) {
+   const input = $('searchword');
+   if (!input || $('focus-hits')) return;
+   const hits = document.createElement('div'); hits.id = 'focus-hits';
+   $('search-wrap').appendChild(hits);
+   input.addEventListener('input', () => {
+     const q = input.value.trim().toLowerCase();
+     const found = q ? list.flatMap(p => p.sets.filter(st => cardText(st).includes(q)).map(st => ({p, st}))) : [];
+     hits.innerHTML = found.length ? `<div class="sectionlabel">📖 重點卡（${found.length}）</div>${found.map(({p, st}) => `<div class="lesson-card"><div><strong>${esc(st.card.steps && st.card.steps[0] ? st.card.steps[0].icon + ' ' : '')}${esc(st.card.title)}</strong><small>${esc(p.title)}</small></div><button class="btn mint" data-browse="${esc(p.id)}" data-set="${esc(st.id)}">📖 看重點卡</button></div>`).join('')}` : '';
+     hits.querySelectorAll('[data-browse]').forEach(b => b.onclick = () => {
+       const pack = list.find(p => p.id === b.dataset.browse), st = pack.sets.find(x => x.id === b.dataset.set);
+       run = {pack, list: [st], at: 0, step: 'card', cardAt: 0, browse: true}; show();
+     });
+   });
+ }
  const previous = window.onHomeRendered;
  window.onHomeRendered = function() {
    if (previous) previous();
@@ -178,6 +199,7 @@
      box.innerHTML = list.map(card).join('');
      search.parentNode.insertBefore(box, search);
      box.querySelectorAll('[data-focus]').forEach(b => b.onclick = () => start(list.find(p => p.id === b.dataset.focus)));
+     bindSearch(list);
    });
  };
 })();
