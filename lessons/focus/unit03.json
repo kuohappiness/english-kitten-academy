@@ -1,0 +1,441 @@
+{
+  "id": "focus-unit03",
+  "unit": "unit03",
+  "title": "Unit 03 文法語意闖關",
+  "unitTitle": "Unit 03",
+  "pages": "課本 p.21–29",
+  "subtitle": "課本 p.21–29 · 10 組易混淆重點，每組練習 5 題，約 15–20 分鐘",
+  "sets": [
+    {
+      "id": "as-as",
+      "title": "as…as 和 big",
+      "q1": {
+        "q": "John's room is not as ____ as his older brother's.",
+        "zh": "約翰的房間不如他哥哥的房間大。",
+        "choices": ["big", "bigger", "biggest", "bigly"],
+        "answer": 0,
+        "notes": [
+          "as＋形容詞原級＋as，not as big as＝不如……大。",
+          "as…as 中間要用原級，不用比較級。",
+          "as…as 中間不用最高級。",
+          "bigly 不是正確的英文字，這裡要用形容詞原級。"
+        ]
+      },
+      "card": {
+        "title": "as…as 和 big",
+        "steps": [
+          {"icon": "⚖️", "title": "as＋原級＋as＝和……一樣", "text": "中間放形容詞或副詞的原級。", "example": {"en": "Lily is as tall as her mother.", "zh": "莉莉和她媽媽一樣高。"}},
+          {"icon": "🏠", "title": "not as＋原級＋as＝不如……", "text": "前面加 not，意思變成「沒有那麼……」。", "example": {"en": "John's room is not as big as his older brother's.", "zh": "約翰的房間不如他哥哥的房間大。"}},
+          {"icon": "👧", "title": "big sister＝姊姊", "text": "big 也可以是「年長的」：big sister＝older sister。", "example": {"en": "Ashley is chatting with her big sister.", "zh": "艾希莉在和她姊姊聊天。"}},
+          {"icon": "💍", "title": "a big decision＝重要的決定", "text": "big 還可以是「重要的」：a big day、a big decision。", "example": {"en": "Buying a home and getting married are big decisions.", "zh": "買房子和結婚是重要的決定。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "⚖️", "label": "一樣……", "say": "as tall as"},
+            {"icon": "🏠", "label": "不如……", "say": "not as big as"},
+            {"icon": "👧", "label": "年長的", "say": "a big sister"},
+            {"icon": "💍", "label": "重要的", "say": "a big decision"}
+          ]
+        },
+        "trap": "as bigger as ✗ → as big as ○；as…as 中間一定用原級。"
+      },
+      "practice": [
+        {"q": "My bag is not as heavy ____ yours.", "choices": ["as", "than", "so", "like"], "answer": 0, "explain": "not as＋原級＋as → as heavy as。than 要搭配比較級。"},
+        {"q": "Tom runs as ____ as a horse.", "choices": ["fast", "faster", "fastest", "fastly"], "answer": 0, "explain": "as…as 中間用原級 fast。fast 的副詞就是 fast。"},
+        {"q": "This box is ____ big as that one.", "choices": ["as", "more", "than", "very"], "answer": 0, "explain": "as＋原級＋as＝一樣……。"},
+        {"q": "Choosing a college is a ____ decision.", "choices": ["big", "large", "tall", "wide"], "answer": 0, "explain": "a big decision＝重要的決定，固定搭配。"},
+        {"q": "My room is not as ____ as my sister's.", "choices": ["clean", "cleaner", "cleanest", "cleanly"], "answer": 0, "explain": "as…as 中間用形容詞原級 clean。"}
+      ],
+      "q3": {"q": "Your phone is as ____ as mine.", "choices": ["new", "newer", "newest", "newly"], "answer": 0, "explain": "as＋原級＋as → as new as。"}
+    },
+    {
+      "id": "love",
+      "title": "love 的用法",
+      "q1": {
+        "q": "Jasper fell in love ____ Clara two years ago.",
+        "zh": "賈斯柏 2 年前與克萊拉相戀。",
+        "choices": ["with", "to", "for", "at"],
+        "answer": 0,
+        "notes": [
+          "fall in love with sb＝愛上某人，固定搭配 with。",
+          "fall in love 不搭配 to。",
+          "fall in love 不搭配 for（sb's love for… 才用 for）。",
+          "fall in love 不搭配 at。"
+        ]
+      },
+      "card": {
+        "title": "love 的用法",
+        "steps": [
+          {"icon": "💘", "title": "fall in love with＝愛上", "text": "fall 是不規則動詞：fall – fell – fallen。", "example": {"en": "Jasper fell in love with Clara two years ago.", "zh": "賈斯柏 2 年前與克萊拉相戀。"}},
+          {"icon": "📖", "title": "love to V＝love＋V-ing", "text": "喜愛做某事，兩種都對。", "forms": ["love", "loved", "loved", "loving"], "example": {"en": "Janice loves reading novels in bed before going to sleep.", "zh": "珍妮絲睡前很愛窩在床上看小說。"}},
+          {"icon": "💞", "title": "sb's love for＝某人對……的愛", "text": "love 當名詞時，搭配 for。", "example": {"en": "Vicky's love for her husband grew over the years.", "zh": "多年來，薇琪對老公的愛越來越深。"}},
+          {"icon": "⚡", "title": "love at first sight＝一見鍾情", "text": "固定片語。", "example": {"en": "When Jack met Rose, it was love at first sight.", "zh": "傑克遇見蘿絲時，對她一見鍾情。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "💘", "label": "愛上某人", "say": "fall in love with"},
+            {"icon": "📖", "label": "喜愛做", "say": "love to read, love reading"},
+            {"icon": "💞", "label": "對……的愛", "say": "love for"},
+            {"icon": "⚡", "label": "一見鍾情", "say": "love at first sight"}
+          ]
+        },
+        "trap": "fall in love to ✗ → fall in love with ○；love read ✗ → love to read / love reading ○。"
+      },
+      "practice": [
+        {"q": "My grandma loves ____ in her garden.", "choices": ["working", "work", "worked", "works"], "answer": 0, "explain": "love＋V-ing（或 to V）→ loves working。"},
+        {"q": "Romeo fell in love ____ Juliet.", "choices": ["with", "to", "for", "at"], "answer": 0, "explain": "fall in love with＝愛上某人。"},
+        {"q": "A mother's love ____ her child is very strong.", "choices": ["for", "with", "at", "of"], "answer": 0, "explain": "love 當名詞：sb's love for sb。"},
+        {"q": "They met at a party, and it was love at first ____.", "choices": ["sight", "look", "eye", "see"], "answer": 0, "explain": "love at first sight＝一見鍾情。"},
+        {"q": "Kids love ____ in the rain.", "choices": ["to play", "play", "played", "plays"], "answer": 0, "explain": "love to V（或 V-ing）→ love to play。"}
+      ],
+      "q3": {"q": "Joe loves ____ to music while doing homework.", "choices": ["listening", "listen", "listened", "listens"], "answer": 0, "explain": "love＋V-ing（或 to V）→ loves listening。"}
+    },
+    {
+      "id": "say-tell",
+      "title": "say、tell、speak、talk",
+      "q1": {
+        "q": "Can you ____ me the way to the station?",
+        "zh": "你可以告訴我去車站的路嗎？",
+        "choices": ["tell", "say", "speak", "talk"],
+        "answer": 0,
+        "notes": [
+          "tell＋人＋事＝告訴某人某事。",
+          "say 後面直接接說的內容，不能直接接人：say me ✗。",
+          "speak 通常接語言，或 speak to sb。",
+          "talk 是「談話」，要說 talk to sb，不能直接接人和事。"
+        ]
+      },
+      "card": {
+        "title": "say、tell、speak、talk",
+        "steps": [
+          {"icon": "💬", "title": "say＋說的內容", "text": "say 重點在「說了什麼」，後面不能直接接人。", "forms": ["say", "said", "said", "saying"], "example": {"en": "Gordon finds it difficult to say how he feels.", "zh": "高登覺得很難把他的感受說出來。"}},
+          {"icon": "👂", "title": "tell＋人＋事", "text": "告訴某人某事；tell a story、tell a lie 也用 tell。", "forms": ["tell", "told", "told", "telling"], "example": {"en": "Every night, Jim tells his son a story.", "zh": "吉姆每晚都唸故事給兒子聽。"}},
+          {"icon": "🌏", "title": "speak＋語言", "text": "說某種語言用 speak。", "forms": ["speak", "spoke", "spoken", "speaking"], "example": {"en": "Can you speak Japanese?", "zh": "你會說日文嗎？"}},
+          {"icon": "🗨️", "title": "talk to / with＋人", "text": "和某人談話、聊天。", "example": {"en": "Gavin stopped to talk to me.", "zh": "蓋文停下來跟我說話。"}},
+          {"icon": "📰", "title": "It is said that…＝據說", "text": "固定句型，用 say 的過去分詞 said。", "example": {"en": "It is said that dogs are more loyal than cats.", "zh": "據說狗狗比貓咪更忠心。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "💬", "label": "說內容", "say": "say hello, say goodbye"},
+            {"icon": "👂", "label": "告訴某人", "say": "tell me a story"},
+            {"icon": "🌏", "label": "說語言", "say": "speak English"},
+            {"icon": "🗨️", "label": "和人談話", "say": "talk to sb"},
+            {"icon": "📰", "label": "據說", "say": "It is said that"}
+          ]
+        },
+        "trap": "say me ✗ → tell me ○；say English ✗ → speak English ○。"
+      },
+      "practice": [
+        {"q": "My grandpa can ____ three languages.", "choices": ["speak", "say", "tell", "talk"], "answer": 0, "explain": "說某種語言 → speak。"},
+        {"q": "Please ____ me a story.", "choices": ["tell", "say", "speak", "talk"], "answer": 0, "explain": "tell＋人＋事 → tell me a story。"},
+        {"q": "It is ____ that the old house is haunted.", "choices": ["said", "told", "spoken", "talked"], "answer": 0, "explain": "It is said that…＝據說。"},
+        {"q": "Sam ____ us that he was moving to Tainan.", "choices": ["told", "said", "spoke", "talked"], "answer": 0, "explain": "後面直接接人 us → tell sb that…。said 不能直接接人。"},
+        {"q": "I need to ____ to my teacher about my grade.", "choices": ["talk", "say", "tell", "said"], "answer": 0, "explain": "和某人談話 → talk to sb。"}
+      ],
+      "q3": {"q": "She ____ goodbye and left.", "choices": ["said", "told", "spoke", "talked"], "answer": 0, "explain": "say goodbye＝說再見，say 後面接說的內容。"}
+    },
+    {
+      "id": "only",
+      "title": "only 的用法",
+      "q1": {
+        "q": "Peter was the ____ student in the class that knew the answer.",
+        "zh": "彼得是班上唯一一個知道答案的學生。",
+        "choices": ["only", "alone", "lonely", "once"],
+        "answer": 0,
+        "notes": [
+          "the only＋名詞＝唯一的……。",
+          "alone 是「獨自」，不能放在名詞前面。",
+          "lonely 是「寂寞的」，意思不對。",
+          "once 是「一次；曾經」，不能修飾名詞。"
+        ]
+      },
+      "card": {
+        "title": "only 的用法",
+        "steps": [
+          {"icon": "☝️", "title": "only（副詞）＝只，僅", "text": "放在要強調的字前面。", "example": {"en": "Only 10 people came to the party, but 50 were invited.", "zh": "來參加派對的人只有 10 個，但邀請了 50 個人。"}},
+          {"icon": "🥇", "title": "the only＋名詞＝唯一的", "text": "only 當形容詞時，前面常加 the。", "example": {"en": "The only student in the class that knew the answer was Peter.", "zh": "彼得是班上唯一一個知道答案的學生。"}},
+          {"icon": "👶", "title": "an only child＝獨生子女", "text": "only 開頭是母音，所以用 an。", "example": {"en": "I'm an only child, so I have no brothers or sisters.", "zh": "我是獨生子女，所以沒有兄弟姊妹。"}},
+          {"icon": "🔀", "title": "only（連接詞）＝可是，但是", "text": "only＝but，連接兩個句子。", "example": {"en": "Randy wanted to ask Sally out, only he was too shy.", "zh": "藍迪想要約莎莉出去，但他太害羞了。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "☝️", "label": "只", "say": "only 10 people"},
+            {"icon": "🥇", "label": "唯一的", "say": "the only student"},
+            {"icon": "👶", "label": "獨生子女", "say": "an only child"},
+            {"icon": "🔀", "label": "可是", "say": "only he was too shy"}
+          ]
+        },
+        "trap": "alone＝獨自，lonely＝寂寞的，都不能當「唯一的」：the alone student ✗。"
+      },
+      "practice": [
+        {"q": "Amy is an ____ child. She has no brothers or sisters.", "choices": ["only", "alone", "lonely", "one"], "answer": 0, "explain": "an only child＝獨生子女。"},
+        {"q": "____ five students passed the test.", "choices": ["Only", "Alone", "Lonely", "Once"], "answer": 0, "explain": "only＝只，放在數字前面強調。"},
+        {"q": "This is the ____ way to get there.", "choices": ["only", "alone", "lonely", "once"], "answer": 0, "explain": "the only＋名詞＝唯一的……。"},
+        {"q": "I'd love to come, ____ I have too much homework.", "choices": ["only", "alone", "also", "too"], "answer": 0, "explain": "only 當連接詞＝but（可是）。"},
+        {"q": "The old man lives ____ and often feels lonely.", "choices": ["alone", "only", "lonely", "once"], "answer": 0, "explain": "「獨自」住 → alone。比較：only＝唯一的；lonely＝寂寞的。"}
+      ],
+      "q3": {"q": "Ken is the ____ one who knows the password.", "choices": ["only", "alone", "lonely", "once"], "answer": 0, "explain": "the only one＝唯一的人。"}
+    },
+    {
+      "id": "get-in-on",
+      "title": "上下車：get in 還是 get on",
+      "q1": {
+        "q": "Anderson got ____ the car and drove home.",
+        "zh": "安德森上車後開車回家。",
+        "choices": ["in", "on", "up", "off"],
+        "answer": 0,
+        "notes": [
+          "小汽車要彎腰坐進去 → get in / into a car。",
+          "get on 用在公車、火車、飛機、腳踏車等。",
+          "get up 是「起床、站起來」。",
+          "get off 是「下（公車、火車）」，意思相反。"
+        ]
+      },
+      "card": {
+        "title": "上下車：get in 還是 get on",
+        "steps": [
+          {"icon": "🚗", "title": "get in / into a car＝上車", "text": "小汽車、計程車要彎腰坐進去 → in。", "example": {"en": "Anderson got in the car and drove home.", "zh": "安德森上車後開車回家。"}},
+          {"icon": "🚪", "title": "get out of a car＝下車", "text": "從小車子裡出來 → out of。", "example": {"en": "Jenny got out of the car and closed the door.", "zh": "珍妮下了車，把車門關上。"}},
+          {"icon": "🚌", "title": "get on / off a bus＝上／下公車", "text": "公車、火車、捷運、飛機、腳踏車用 on / off。", "example": {"en": "Bert got off the bus and walked to school.", "zh": "伯特下公車後走到學校。"}},
+          {"icon": "🚲", "title": "by car / by bus / by bicycle", "text": "說交通方式用 by，不加 a / the。", "example": {"en": "Stephen goes to school by bicycle every day.", "zh": "史蒂芬每天騎腳踏車去上課。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🚗", "label": "小車：上／下", "say": "get in a car, get out of a car"},
+            {"icon": "🚌", "label": "大車：上／下", "say": "get on a bus, get off a bus"},
+            {"icon": "🚲", "label": "交通方式", "say": "by car, by bus, by bicycle"}
+          ]
+        },
+        "trap": "get off the car ✗ → get out of the car ○；get in the bus 少用 → get on the bus ○。"
+      },
+      "practice": [
+        {"q": "Get ____ the taxi, and I'll take you home.", "choices": ["in", "on", "up", "off"], "answer": 0, "explain": "計程車是小車 → get in。"},
+        {"q": "We need to get ____ the train at the next station.", "choices": ["off", "out", "down", "away"], "answer": 0, "explain": "下火車 → get off。"},
+        {"q": "Helena got ____ the bus but couldn't find a seat.", "choices": ["on", "in", "up", "out"], "answer": 0, "explain": "上公車 → get on。"},
+        {"q": "My dad goes to work ____ car.", "choices": ["by", "in", "on", "with"], "answer": 0, "explain": "交通方式 → by car（不加 a）。"},
+        {"q": "Jenny got ____ of the car and closed the door.", "choices": ["out", "off", "down", "away"], "answer": 0, "explain": "下小車 → get out of the car。"}
+      ],
+      "q3": {"q": "Let's get ____ the MRT at Taipei Main Station.", "choices": ["off", "out", "down", "away"], "answer": 0, "explain": "下捷運 → get off。"}
+    },
+    {
+      "id": "next",
+      "title": "next 的用法",
+      "q1": {
+        "q": "The students will go on a school trip ____ Friday.",
+        "zh": "學生下週五會去校外教學。",
+        "choices": ["next", "on next", "in next", "at next"],
+        "answer": 0,
+        "notes": [
+          "next＋時間（next Friday、next week）前面不加介系詞。",
+          "有 next 時，前面不加 on。",
+          "有 next 時，前面不加 in。",
+          "有 next 時，前面不加 at。"
+        ]
+      },
+      "card": {
+        "title": "next 的用法",
+        "steps": [
+          {"icon": "📅", "title": "next＋時間＝下一個……", "text": "next Friday、next week，前面不加 on / in / the。", "example": {"en": "The students will go on a school trip next Friday.", "zh": "學生下週五會去校外教學。"}},
+          {"icon": "🌄", "title": "the next day＝隔天", "text": "說過去的事「第二天」時，常用 the next day。", "example": {"en": "We arrived on Monday and left the next day.", "zh": "我們星期一到，隔天就離開了。"}},
+          {"icon": "📍", "title": "next to＝在……旁邊", "text": "next to 後面接地點或人。", "example": {"en": "Roberta's high school is next to a museum.", "zh": "蘿貝塔的高中就在一間博物館旁邊。"}},
+          {"icon": "❓", "title": "next（副詞）＝接下來", "text": "what to do next＝接下來要做什麼。", "example": {"en": "Gary didn't know what to do next, so he asked his boss.", "zh": "蓋瑞不知道接下來要做什麼，所以他請教了老闆。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "📅", "label": "下一個（不加介系詞）", "say": "next Friday, next week"},
+            {"icon": "🌄", "label": "隔天", "say": "the next day"},
+            {"icon": "📍", "label": "在旁邊", "say": "next to"},
+            {"icon": "❓", "label": "接下來", "say": "what to do next"}
+          ]
+        },
+        "trap": "on next Monday ✗ → next Monday ○；next the bank ✗ → next to the bank ○。"
+      },
+      "practice": [
+        {"q": "I'll see you ____ week.", "choices": ["next", "on next", "in next", "at next"], "answer": 0, "explain": "next week 前面不加介系詞。"},
+        {"q": "The bank is next ____ the post office.", "choices": ["to", "of", "by", "with"], "answer": 0, "explain": "next to＝在……旁邊。"},
+        {"q": "We visited Grandma on Sunday and came back ____.", "choices": ["the next day", "on next day", "in next day", "next to day"], "answer": 0, "explain": "隔天 → the next day。"},
+        {"q": "What should we do ____?", "choices": ["next", "nextly", "next to", "the next to"], "answer": 0, "explain": "next 當副詞＝接下來。沒有 nextly 這個字。"},
+        {"q": "Come and sit ____ me.", "choices": ["next to", "next", "the next", "nearly"], "answer": 0, "explain": "next to＝在……旁邊。"}
+      ],
+      "q3": {"q": "My birthday is ____ Tuesday.", "choices": ["next", "on next", "in next", "at next"], "answer": 0, "explain": "next＋星期幾，前面不加 on。"}
+    },
+    {
+      "id": "years-old",
+      "title": "21 years old 和 a two-year-old",
+      "q1": {
+        "q": "In two weeks, Rita will be 21 ____.",
+        "zh": "瑞塔再過 2 週就滿 21 歲了。",
+        "choices": ["years old", "year old", "years-old", "old years"],
+        "answer": 0,
+        "notes": [
+          "be＋數字＋years old＝……歲，21 大於 1，year 要加 s。",
+          "21 歲是複數，要用 years。",
+          "放在 be 動詞後面時不加連字號。",
+          "順序錯了，要說 years old。"
+        ]
+      },
+      "card": {
+        "title": "21 years old 和 a two-year-old",
+        "steps": [
+          {"icon": "🎂", "title": "be＋數字＋years old", "text": "放在 be 動詞後面，year 要加 s，不加連字號。", "example": {"en": "In two weeks, Rita will be 21 years old.", "zh": "瑞塔再過 2 週就滿 21 歲了。"}},
+          {"icon": "👧", "title": "a＋數字-year-old＋名詞", "text": "當形容詞放名詞前面時，用連字號連起來，year 不加 s。", "example": {"en": "Tina has a two-year-old daughter.", "zh": "蒂娜有一個 2 歲的女兒。"}},
+          {"icon": "🏢", "title": "a ten-story building", "text": "同樣的道理：連字號的形容詞，名詞不加 s。", "example": {"en": "It is a ten-story building.", "zh": "那是棟 10 層樓高的建築物。"}},
+          {"icon": "👴", "title": "the young / the old＝年輕人／老人", "text": "the＋形容詞＝那一群人。", "example": {"en": "Dancing is not only for the young; older people can do it, too.", "zh": "跳舞不只是年輕人的活動，年長者也能跳舞。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🎂", "label": "be 動詞後", "say": "She is two years old."},
+            {"icon": "👧", "label": "名詞前", "say": "a two-year-old girl"},
+            {"icon": "🏢", "label": "名詞前", "say": "a ten-story building"},
+            {"icon": "👴", "label": "那一群人", "say": "the young, the old"}
+          ]
+        },
+        "trap": "a ten-years-old boy ✗ → a ten-year-old boy ○；He is ten year old ✗ → ten years old ○。"
+      },
+      "practice": [
+        {"q": "My cousin is a five-____ boy.", "choices": ["year-old", "years-old", "year old", "years old"], "answer": 0, "explain": "放名詞前 → five-year-old，year 不加 s。"},
+        {"q": "Leo is twelve ____.", "choices": ["years old", "year old", "years-old", "year-olds"], "answer": 0, "explain": "放 be 動詞後 → twelve years old。"},
+        {"q": "They live in a twenty-____ building.", "choices": ["story", "stories", "storys", "storied"], "answer": 0, "explain": "連字號形容詞，名詞不加 s → a twenty-story building。"},
+        {"q": "We should give our seats to ____ on the bus.", "choices": ["the old", "old", "an old", "olds"], "answer": 0, "explain": "the＋形容詞＝那一群人 → the old（老人們）。"},
+        {"q": "I have a ____ sister.", "choices": ["three-year-old", "three-years-old", "three years old", "three year olds"], "answer": 0, "explain": "放名詞前 → a three-year-old sister。"}
+      ],
+      "q3": {"q": "Ben is a ____ student.", "choices": ["15-year-old", "15-years-old", "15 years old", "15 year olds"], "answer": 0, "explain": "放名詞前 → a 15-year-old student。"}
+    },
+    {
+      "id": "busy",
+      "title": "busy 的用法",
+      "q1": {
+        "q": "Tammy was busy ____ her homework in her room.",
+        "zh": "譚美在她房間忙著寫功課。",
+        "choices": ["doing", "to do", "do", "with doing"],
+        "answer": 0,
+        "notes": [
+          "be busy＋V-ing＝忙著做某事。",
+          "busy 後面不接 to V（too busy to V 才接 to V）。",
+          "busy 後面不接原形動詞。",
+          "busy with 後面接名詞；接動作時直接用 V-ing，不加 with。"
+        ]
+      },
+      "card": {
+        "title": "busy 的用法",
+        "steps": [
+          {"icon": "💼", "title": "be busy with＋名詞", "text": "忙於某件事情。", "example": {"en": "Paul is busy with his work at the office.", "zh": "保羅在辦公室忙於他的工作。"}},
+          {"icon": "✍️", "title": "be busy＋V-ing", "text": "忙著做某事，直接接 V-ing。", "example": {"en": "Tammy was busy doing her homework in her room.", "zh": "譚美在她房間忙著寫功課。"}},
+          {"icon": "⏰", "title": "too busy to V＝忙到無法……", "text": "too…to V＝太……而不能。", "example": {"en": "George is too busy to talk to anyone now.", "zh": "喬治現在很忙，沒有辦法跟其他人講話。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "💼", "label": "忙於（＋名詞）", "say": "busy with work"},
+            {"icon": "✍️", "label": "忙著做（＋V-ing）", "say": "busy doing homework"},
+            {"icon": "⏰", "label": "忙到無法", "say": "too busy to talk"}
+          ]
+        },
+        "trap": "busy to do homework ✗ → busy doing homework ○。"
+      },
+      "practice": [
+        {"q": "Mom is busy ____ dinner in the kitchen.", "choices": ["cooking", "to cook", "cook", "cooked"], "answer": 0, "explain": "be busy＋V-ing → busy cooking。"},
+        {"q": "Dad is busy ____ his new project.", "choices": ["with", "at", "for", "in"], "answer": 0, "explain": "be busy with＋名詞。"},
+        {"q": "I'm too busy ____ out with you today.", "choices": ["to go", "going", "go", "went"], "answer": 0, "explain": "too busy to V＝忙到無法……。"},
+        {"q": "The students are busy ____ for the exam.", "choices": ["preparing", "prepare", "to prepare", "prepared"], "answer": 0, "explain": "be busy＋V-ing → busy preparing。"},
+        {"q": "Sorry, I'm busy ____ my homework.", "choices": ["with", "for", "at", "to"], "answer": 0, "explain": "be busy with＋名詞 → busy with my homework。"}
+      ],
+      "q3": {"q": "Grandpa was busy ____ the garden all morning.", "choices": ["watering", "to water", "water", "watered"], "answer": 0, "explain": "be busy＋V-ing → busy watering。"}
+    },
+    {
+      "id": "now",
+      "title": "right now、by now、from now on",
+      "q1": {
+        "q": "____ now on, I will get up early every day.",
+        "zh": "從現在開始，我每天都要早起。",
+        "choices": ["From", "By", "At", "In"],
+        "answer": 0,
+        "notes": [
+          "from now on＝從現在開始，固定片語。",
+          "by now 是「到現在為止」，而且後面不接 on。",
+          "at now 不是英文說法；「目前」要說 at present 或 at the moment。",
+          "in now 不是英文說法。"
+        ]
+      },
+      "card": {
+        "title": "right now、by now、from now on",
+        "steps": [
+          {"icon": "⏩", "title": "right now＝馬上", "text": "right now＝right away，也可以是「此刻」。", "example": {"en": "Hal knew that he had to go to school right now.", "zh": "海爾知道他得馬上去上學。"}},
+          {"icon": "🧭", "title": "by now＝到現在為止", "text": "常搭配 should：到現在應該已經……。", "example": {"en": "By now, Debbie should know how to read, but she doesn't.", "zh": "黛比到現在應該要知道如何閱讀，但她並不知道。"}},
+          {"icon": "🆕", "title": "from now on＝從現在開始", "text": "on 不能省略。", "example": {"en": "Julie said that from now on she would study harder.", "zh": "茱麗說從此刻起她會用功念書。"}},
+          {"icon": "📱", "title": "nowadays / at the moment", "text": "nowadays＝現今（這個時代）；at the moment＝at present＝目前。", "example": {"en": "Nowadays, most people have smartphones.", "zh": "現今大部分的人都有智慧型手機。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "⏩", "label": "馬上", "say": "right now, right away"},
+            {"icon": "🧭", "label": "到現在為止", "say": "by now"},
+            {"icon": "🆕", "label": "從現在開始", "say": "from now on"},
+            {"icon": "📱", "label": "現今／目前", "say": "nowadays, at the moment"}
+          ]
+        },
+        "trap": "from now ✗（少了 on）→ from now on ○；at now ✗ → at the moment ○。"
+      },
+      "practice": [
+        {"q": "From now ____, I'll be more careful.", "choices": ["on", "in", "at", "by"], "answer": 0, "explain": "from now on＝從現在開始。"},
+        {"q": "Call the doctor right ____!", "choices": ["now", "nowadays", "present", "moment"], "answer": 0, "explain": "right now＝馬上。"},
+        {"q": "It's 10 p.m. ____ now, the kids should be asleep.", "choices": ["By", "From", "At", "In"], "answer": 0, "explain": "by now＝到現在為止（應該已經……）。"},
+        {"q": "____, many kids learn English at a young age.", "choices": ["Nowadays", "Right away", "From now on", "Now on"], "answer": 0, "explain": "說「這個時代」的普遍情況 → nowadays（現今）。"},
+        {"q": "Mr. Lin is in a meeting at the ____.", "choices": ["moment", "now", "nowadays", "right"], "answer": 0, "explain": "at the moment＝目前。"}
+      ],
+      "q3": {"q": "I'm busy at ____. Can I call you back?", "choices": ["the moment", "now", "nowadays", "right now"], "answer": 0, "explain": "at the moment＝目前。at 後面不接 now。"}
+    },
+    {
+      "id": "get",
+      "title": "get 的用法",
+      "q1": {
+        "q": "After walking for 45 minutes, Jack got a bit ____.",
+        "zh": "走了 45 分鐘後，傑克變得有點累了。",
+        "choices": ["tired", "tiredly", "tire", "tiredness"],
+        "answer": 0,
+        "notes": [
+          "get＋形容詞＝變得……，tired 是形容詞。",
+          "tiredly 是副詞，get 表「變得」時要接形容詞。",
+          "tire 是動詞或名詞「輪胎」。",
+          "tiredness 是名詞，get 表「變得」時要接形容詞。"
+        ]
+      },
+      "card": {
+        "title": "get 的用法",
+        "steps": [
+          {"icon": "🎁", "title": "get＝收到，得到", "text": "過去分詞美式常用 gotten。", "forms": ["get", "got", "gotten", "getting"], "example": {"en": "Nancy got a lot of great gifts for her birthday.", "zh": "南希收到一大堆很棒的生日禮物。"}},
+          {"icon": "☕", "title": "get sb sth＝get sth for sb", "text": "買／拿某物給某人；東西在前時用 for。", "example": {"en": "Wendy got her friend a cup of tea.", "zh": "溫蒂拿了一杯茶給她朋友。"}},
+          {"icon": "😫", "title": "get＋形容詞＝變得", "text": "get 像 become，後面接形容詞。", "example": {"en": "After walking for 45 minutes, Jack got a bit tired.", "zh": "走了 45 分鐘後，傑克變得有點累了。"}},
+          {"icon": "🏠", "title": "get home / get to＋地方＝到達", "text": "home 前面不加 to。", "example": {"en": "Melvin gets home from the office at 7:30 p.m. every day.", "zh": "梅爾文每天晚上 7 點半下班到家。"}},
+          {"icon": "🤔", "title": "get it＝聽懂（不用進行式）", "text": "get 表「理解」時，不用現在進行式。", "example": {"en": "Mickey told a joke, but no one got it.", "zh": "米奇講了一則笑話，但沒有人聽得懂。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🎁", "label": "收到", "forms": ["get", "got", "gotten", "getting"]},
+            {"icon": "☕", "label": "拿給某人", "say": "get sb sth, get sth for sb"},
+            {"icon": "😫", "label": "變得", "say": "get tired, get dark"},
+            {"icon": "🏠", "label": "到達", "say": "get home, get to school"},
+            {"icon": "🤔", "label": "聽懂", "say": "I get it."}
+          ]
+        },
+        "trap": "get to home ✗ → get home ○；I'm getting it ✗（理解）→ I get it ○。"
+      },
+      "practice": [
+        {"q": "It's getting ____. Let's go home.", "choices": ["dark", "darkly", "darkness", "darken"], "answer": 0, "explain": "get＋形容詞＝變得 → getting dark（天色變暗）。"},
+        {"q": "What time did you get ____ last night?", "choices": ["home", "to home", "at home", "in home"], "answer": 0, "explain": "get home＝到家，home 前不加 to。"},
+        {"q": "Can you get a glass of water ____ me?", "choices": ["for", "to", "with", "at"], "answer": 0, "explain": "get sth for sb＝拿某物給某人。"},
+        {"q": "How do I get ____ the train station?", "choices": ["to", "at", "in", "for"], "answer": 0, "explain": "get to＋地方＝到達。"},
+        {"q": "Sorry, I don't ____ it. Can you explain again?", "choices": ["get", "getting", "gets", "got to"], "answer": 0, "explain": "get it＝聽懂；don't 後面接原形 get。"}
+      ],
+      "q3": {"q": "When winter comes, the days get ____.", "choices": ["shorter", "shortly", "shortness", "shorten"], "answer": 0, "explain": "get＋形容詞（比較級）→ get shorter（變得更短）。"}
+    }
+  ]
+}

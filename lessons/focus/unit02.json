@@ -1,0 +1,441 @@
+{
+  "id": "focus-unit02",
+  "unit": "unit02",
+  "title": "Unit 02 文法語意闖關",
+  "unitTitle": "Unit 02",
+  "pages": "課本 p.11–20",
+  "subtitle": "課本 p.11–20 · 10 組易混淆重點，每組練習 5 題，約 15–20 分鐘",
+  "sets": [
+    {
+      "id": "hand",
+      "title": "hand 的用法",
+      "q1": {
+        "q": "Please hand ____ the folder that's on the desk.",
+        "zh": "請把桌上的文件夾遞給我。",
+        "choices": ["me", "to me", "for me", "my"],
+        "answer": 0,
+        "notes": [
+          "hand＋人＋東西＝把東西遞給某人，人在前、東西在後。",
+          "to me 要放在東西後面：hand the folder to me。",
+          "hand 不搭配 for。",
+          "my 是所有格，後面要接名詞，my the folder 不通。"
+        ]
+      },
+      "card": {
+        "title": "hand 的用法",
+        "steps": [
+          {"icon": "🤝", "title": "give sb a hand＝幫忙", "text": "hand 當名詞是「手」，give sb a hand 是「幫某人一把」。", "example": {"en": "Give me a hand with this box, please.", "zh": "請幫我抬這個箱子。"}},
+          {"icon": "📁", "title": "hand sb sth＝hand sth to sb", "text": "hand 當動詞是「遞給」。東西放前面時要加 to。", "forms": ["hand", "handed", "handed", "handing"], "example": {"en": "Please hand the folder that's on the desk to me.", "zh": "請把桌上的文件夾遞給我。"}},
+          {"icon": "📝", "title": "hand in＝交出", "text": "hand in＝turn in，交作業、報告。", "example": {"en": "Hand in your paper after class.", "zh": "下課後把報告交出來。"}},
+          {"icon": "💍", "title": "hand down＝傳承下來", "text": "一代傳一代。", "example": {"en": "The gold necklace has been handed down in my family for generations.", "zh": "這條金項鍊已經在我家傳了好幾代。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🤝", "label": "幫忙", "say": "give sb a hand"},
+            {"icon": "📁", "label": "遞給", "say": "hand sb sth, hand sth to sb"},
+            {"icon": "📝", "label": "交出", "say": "hand in, turn in"},
+            {"icon": "💍", "label": "傳承", "say": "hand down"}
+          ]
+        },
+        "trap": "hand sth for sb ✗ → hand sth to sb ○。"
+      },
+      "practice": [
+        {"q": "Could you hand the salt ____ me?", "choices": ["to", "for", "with", "at"], "answer": 0, "explain": "hand sth to sb＝把東西遞給某人。"},
+        {"q": "Please hand ____ your homework before Friday.", "choices": ["in", "down", "up", "off"], "answer": 0, "explain": "hand in＝交出（作業、報告）。"},
+        {"q": "This ring was handed ____ from my grandmother.", "choices": ["down", "in", "out", "up"], "answer": 0, "explain": "hand down＝傳承下來。hand out 是「分發」。"},
+        {"q": "This box is heavy. Can you give me a ____?", "choices": ["hand", "foot", "finger", "arm"], "answer": 0, "explain": "give sb a hand＝幫某人一把。"},
+        {"q": "The teacher handed ____ a piece of paper.", "choices": ["each student", "to each student", "for each student", "with each student"], "answer": 0, "explain": "hand＋人＋東西 → handed each student a piece of paper。"}
+      ],
+      "q3": {"q": "Remember to hand ____ your report tomorrow.", "choices": ["in", "down", "off", "at"], "answer": 0, "explain": "hand in＝交出。"}
+    },
+    {
+      "id": "stop",
+      "title": "stop＋V-ing 還是 to V",
+      "q1": {
+        "q": "Abby stopped ____ the guitar a long time ago.",
+        "zh": "艾比很久以前就不再彈吉他了。",
+        "choices": ["playing", "to play", "play", "played"],
+        "answer": 0,
+        "notes": [
+          "stop＋V-ing＝停止原本在做的事，「不再彈吉他」。",
+          "stop＋to V 是「停下來（原本的事）去做……」，意思變成停下來去彈吉他，不對。",
+          "stop 後面不接原形動詞。",
+          "stop 後面不接過去式。"
+        ]
+      },
+      "card": {
+        "title": "stop＋V-ing 還是 to V",
+        "steps": [
+          {"icon": "🛑", "title": "stop＋V-ing＝不再做", "text": "停止「正在做的那件事」。", "forms": ["stop", "stopped", "stopped", "stopping"], "example": {"en": "Abby stopped playing the guitar a long time ago.", "zh": "艾比很久以前就不再彈吉他了。"}},
+          {"icon": "🗣️", "title": "stop＋to V＝停下來去做", "text": "停下手邊的事，為了去做另一件事。", "example": {"en": "Gavin stopped to talk to me.", "zh": "蓋文停下來跟我說話。"}},
+          {"icon": "🌧️", "title": "stop sb from＋V-ing＝阻止", "text": "阻止某人做某事，from 後面接 V-ing。", "example": {"en": "The heavy rain stopped us from going camping.", "zh": "那場大雨使我們不能去露營。"}},
+          {"icon": "🏠", "title": "stop by＝順道拜訪", "text": "stop by＝stop in。", "example": {"en": "Stop by and see me when you have a chance.", "zh": "有機會時，順道來看看我。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🛑", "label": "不再做", "say": "stop doing"},
+            {"icon": "🗣️", "label": "停下來去做", "say": "stop to do"},
+            {"icon": "🌧️", "label": "阻止某人", "say": "stop sb from doing"},
+            {"icon": "🏠", "label": "順道拜訪", "say": "stop by"}
+          ]
+        },
+        "trap": "stoped ✗ → stopped ○（雙寫 p）；stop sb to do ✗ → stop sb from doing ○。"
+      },
+      "practice": [
+        {"q": "You should stop ____ so much junk food.", "choices": ["eating", "to eat", "eat", "ate"], "answer": 0, "explain": "「不要再吃」→ stop＋V-ing。"},
+        {"q": "I was tired, so I stopped ____ a rest.", "choices": ["to take", "taking", "take", "took"], "answer": 0, "explain": "停下來「去休息」→ stop＋to V。"},
+        {"q": "The noise stopped me ____ sleeping.", "choices": ["from", "to", "of", "with"], "answer": 0, "explain": "stop sb from＋V-ing＝阻止某人做某事。"},
+        {"q": "The bus came to a ____ because of the accident.", "choices": ["stop", "stopping", "stopped", "stops"], "answer": 0, "explain": "come to a stop＝停下來，這裡的 stop 是名詞。"},
+        {"q": "Why don't you stop ____ and see us this weekend?", "choices": ["by", "from", "to", "with"], "answer": 0, "explain": "stop by＝順道拜訪。"}
+      ],
+      "q3": {"q": "Mom told the kids to stop ____ and go to bed.", "choices": ["playing", "to play", "play", "played"], "answer": 0, "explain": "「不要再玩」→ stop＋V-ing。"}
+    },
+    {
+      "id": "want",
+      "title": "want 的用法",
+      "q1": {
+        "q": "Nelly wants her boyfriend ____ her a bouquet of flowers.",
+        "zh": "納莉想要她男友買一束花給她。",
+        "choices": ["to buy", "buy", "buying", "bought"],
+        "answer": 0,
+        "notes": [
+          "want＋人＋to V＝想要某人做某事。",
+          "want＋人 後面不接原形動詞（make、let 才接原形）。",
+          "want＋人 後面不接 V-ing。",
+          "want＋人 後面不接過去式。"
+        ]
+      },
+      "card": {
+        "title": "want 的用法",
+        "steps": [
+          {"icon": "🎯", "title": "want to V＝想要做", "text": "want 後面接 to＋原形動詞。", "forms": ["want", "wanted", "wanted", "wanting"], "example": {"en": "What do you want to do tomorrow?", "zh": "你明天要做什麼？"}},
+          {"icon": "💐", "title": "want sb to V＝想要某人做", "text": "人放中間，後面還是 to V。", "example": {"en": "Nelly wants her boyfriend to buy her a bouquet of flowers.", "zh": "納莉想要她男友買一束花給她。"}},
+          {"icon": "🧢", "title": "want 不用進行式", "text": "want 表示心裡的想法，不說 I am wanting。", "example": {"en": "I want this hat.", "zh": "我想要這頂帽子。"}},
+          {"icon": "🥀", "title": "for want of＝因為缺乏", "text": "want 當名詞時可以是「缺乏」。", "example": {"en": "This flower is dying for want of water.", "zh": "這朵花因為缺水快枯死了。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🎯", "label": "想要做", "say": "want to do"},
+            {"icon": "💐", "label": "想要某人做", "say": "want sb to do"},
+            {"icon": "🧢", "label": "不用進行式", "say": "I want this hat."},
+            {"icon": "🥀", "label": "因缺乏", "say": "for want of"}
+          ]
+        },
+        "trap": "I am wanting ✗ → I want ○；want sb do ✗ → want sb to do ○。"
+      },
+      "practice": [
+        {"q": "My parents want me ____ a doctor.", "choices": ["to become", "become", "becoming", "became"], "answer": 0, "explain": "want sb to V → want me to become。"},
+        {"q": "I ____ a new phone for my birthday.", "choices": ["want", "am wanting", "wanting", "wants"], "answer": 0, "explain": "want 不用進行式；主詞 I 用 want。"},
+        {"q": "Do you want ____ a movie tonight?", "choices": ["to see", "seeing", "see", "saw"], "answer": 0, "explain": "want to V＝想要做。"},
+        {"q": "The plants died for want ____ sunlight.", "choices": ["of", "for", "to", "with"], "answer": 0, "explain": "for want of＝因為缺乏。"},
+        {"q": "The teacher wants us ____ quiet in class.", "choices": ["to be", "be", "being", "are"], "answer": 0, "explain": "want sb to V → wants us to be quiet。"}
+      ],
+      "q3": {"q": "Ben ____ to go to Japan next summer.", "choices": ["wants", "is wanting", "want", "wanting"], "answer": 0, "explain": "want 不用進行式；主詞 Ben 是第三人稱單數 → wants。"}
+    },
+    {
+      "id": "high-tall",
+      "title": "high 和 tall",
+      "q1": {
+        "q": "My brother is very ____. He is 190 cm.",
+        "zh": "我哥哥很高，他有 190 公分。",
+        "choices": ["tall", "high", "long", "highly"],
+        "answer": 0,
+        "notes": [
+          "形容人的身高很高，要用 tall。",
+          "high 一般用在物體（大樓、山、價格），形容人的身高不用 high。",
+          "long 是「長的」，不形容身高。",
+          "highly 是副詞「非常」，不能放在 be 動詞後面形容人。"
+        ]
+      },
+      "card": {
+        "title": "high 和 tall",
+        "steps": [
+          {"icon": "🏢", "title": "high＝高的（物）", "text": "high 一般用在物體：high buildings、high prices。", "example": {"en": "New York City has many high buildings.", "zh": "紐約市有很多高樓。"}},
+          {"icon": "🧍", "title": "tall＝高的（人）", "text": "形容人的身高很高，一定用 tall。", "example": {"en": "Ben is the tallest boy in our class.", "zh": "班是我們班上最高的男生。"}},
+          {"icon": "🐦", "title": "high（副詞）＝高高地", "text": "飛得高、跳得高用 high，不用 highly。", "example": {"en": "A bird is flying high in the sky.", "zh": "有隻鳥在空中高飛。"}},
+          {"icon": "🍊", "title": "be high in＝含有大量……", "text": "be high in＝be rich in。", "example": {"en": "Guavas are high in Vitamin C.", "zh": "芭樂含有豐富的維生素 C。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🏢", "label": "物體高", "say": "a high building"},
+            {"icon": "🧍", "label": "人高", "say": "a tall boy"},
+            {"icon": "🐦", "label": "高高地", "say": "fly high"},
+            {"icon": "⭐", "label": "非常", "say": "highly important"}
+          ]
+        },
+        "trap": "a high boy ✗ → a tall boy ○；fly highly ✗ → fly high ○（highly 是「非常」）。"
+      },
+      "practice": [
+        {"q": "A bird is flying ____ in the sky.", "choices": ["high", "highly", "tall", "height"], "answer": 0, "explain": "飛得高 → 副詞 high。highly 是「非常」。"},
+        {"q": "Guavas are ____ in vitamin C.", "choices": ["high", "tall", "highly", "height"], "answer": 0, "explain": "be high in＝含有大量……。"},
+        {"q": "My sister is ____ than me now.", "choices": ["taller", "higher", "highlier", "more tall"], "answer": 0, "explain": "人的身高 → tall 的比較級 taller。"},
+        {"q": "The price of houses here is very ____.", "choices": ["high", "tall", "highly", "height"], "answer": 0, "explain": "價格高 → high。"},
+        {"q": "This is a ____ important meeting.", "choices": ["highly", "high", "tall", "height"], "answer": 0, "explain": "修飾形容詞 important 要用副詞 highly（非常）。"}
+      ],
+      "q3": {"q": "My uncle is two meters ____.", "choices": ["tall", "high", "highly", "height"], "answer": 0, "explain": "人的身高 → 數字＋tall。"}
+    },
+    {
+      "id": "make",
+      "title": "make 的用法",
+      "q1": {
+        "q": "Rick made Tori ____ by being late for their date.",
+        "zh": "瑞克約會遲到讓托莉很生氣。",
+        "choices": ["angry", "angrily", "anger", "to angry"],
+        "answer": 0,
+        "notes": [
+          "make＋人＋形容詞＝使某人變得……，angry 是形容詞。",
+          "angrily 是副詞，make 後面的補語要用形容詞。",
+          "anger 是名詞「怒氣」，make Tori anger 不通。",
+          "angry 是形容詞，前面不加 to。"
+        ]
+      },
+      "card": {
+        "title": "make 的用法",
+        "steps": [
+          {"icon": "🔨", "title": "make＝做，製作", "text": "make 是不規則動詞。", "forms": ["make", "made", "made", "making"], "example": {"en": "Jason made a coffee table out of wood.", "zh": "傑森用木頭做了一張咖啡桌。"}},
+          {"icon": "😠", "title": "make＋人＋形容詞＝使……", "text": "make 後面的補語用形容詞。", "example": {"en": "Rick made Tori angry by being late for their date.", "zh": "瑞克約會遲到讓托莉很生氣。"}},
+          {"icon": "🌬️", "title": "make＋受詞＋原形動詞", "text": "make 當使役動詞時，後面接原形動詞，不加 to。", "example": {"en": "The wind made the curtains move back and forth.", "zh": "風使得窗簾前後擺動。"}},
+          {"icon": "🧱", "title": "be made of / be made from", "text": "看得出原料用 of（塑膠包包），看不出原料用 from（紙是木頭做的）。", "example": {"en": "Everybody knows that paper is made from wood.", "zh": "每個人都知道紙是由木頭製成的。"}},
+          {"icon": "✈️", "title": "make it to＋地方＝及時趕到", "text": "it 不能省略。", "example": {"en": "Sam made it to the airport in time to catch his flight.", "zh": "山姆及時趕到機場搭上飛機。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "😠", "label": "使人……（形容詞）", "say": "make sb angry"},
+            {"icon": "🌬️", "label": "使人做（原形）", "say": "make sb cry"},
+            {"icon": "🧱", "label": "看得出／看不出原料", "say": "made of plastic, made from wood"},
+            {"icon": "✈️", "label": "及時趕到", "say": "make it to"}
+          ]
+        },
+        "trap": "make me to cry ✗ → make me cry ○；make me happily ✗ → make me happy ○。"
+      },
+      "practice": [
+        {"q": "Sad movies always make me ____.", "choices": ["cry", "to cry", "crying", "cried"], "answer": 0, "explain": "make＋受詞＋原形動詞 → make me cry。"},
+        {"q": "The good news made everyone ____.", "choices": ["happy", "happily", "happiness", "to happy"], "answer": 0, "explain": "make＋人＋形容詞 → made everyone happy。"},
+        {"q": "Paper is made ____ wood.", "choices": ["from", "of", "by", "with"], "answer": 0, "explain": "紙裡看不出木頭的原樣 → be made from。"},
+        {"q": "We ran fast and made ____ to the station on time.", "choices": ["it", "that", "this", "them"], "answer": 0, "explain": "make it to＋地方＝及時趕到。"},
+        {"q": "Mom made me ____ my room before dinner.", "choices": ["clean", "to clean", "cleaning", "cleaned"], "answer": 0, "explain": "make＋受詞＋原形動詞 → made me clean。"}
+      ],
+      "q3": {"q": "The joke made all of us ____.", "choices": ["laugh", "to laugh", "laughing", "laughed"], "answer": 0, "explain": "make＋受詞＋原形動詞 → made us laugh。"}
+    },
+    {
+      "id": "hard",
+      "title": "hard 和 hardly",
+      "q1": {
+        "q": "John studied ____ and passed the test.",
+        "zh": "約翰用功讀書，通過了考試。",
+        "choices": ["hard", "hardly", "hardness", "very hardly"],
+        "answer": 0,
+        "notes": [
+          "hard 當副詞是「努力地」，studied hard＝用功讀書。",
+          "hardly 是「幾乎不」，studied hardly 就變成幾乎沒讀書，意思相反。",
+          "hardness 是名詞「硬度」。",
+          "hardly 是「幾乎不」，加 very 也不對。"
+        ]
+      },
+      "card": {
+        "title": "hard 和 hardly",
+        "steps": [
+          {"icon": "🪨", "title": "hard（形容詞）＝硬的", "text": "反義詞是 soft。", "example": {"en": "This bed is too hard. I like a soft one.", "zh": "這張床太硬了。我喜歡軟床。"}},
+          {"icon": "😓", "title": "It's hard to V＝做……很難", "text": "hard＝difficult。", "example": {"en": "It's hard to talk Jack into going out with us.", "zh": "要說服傑克跟我們出去很困難。"}},
+          {"icon": "💪", "title": "hard（副詞）＝努力地；猛烈地", "text": "work hard、study hard、rain hard，副詞就是 hard，不加 ly。", "example": {"en": "It's raining hard now.", "zh": "雨現在下得很大。"}},
+          {"icon": "⚠️", "title": "hardly＝幾乎不", "text": "hardly 不是 hard 的副詞！它本身就有否定的意思。", "example": {"en": "I could hardly hear you because of the noise.", "zh": "因為太吵了，我幾乎聽不到你說話。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🪨", "label": "硬的", "say": "a hard bed"},
+            {"icon": "😓", "label": "困難的", "say": "It's hard to do."},
+            {"icon": "💪", "label": "努力地／猛烈地", "say": "work hard, rain hard"},
+            {"icon": "⚠️", "label": "幾乎不", "say": "hardly"}
+          ]
+        },
+        "trap": "work hardly ✗（變成幾乎不工作）→ work hard ○。"
+      },
+      "practice": [
+        {"q": "It's raining ____. Take an umbrella.", "choices": ["hard", "hardly", "hardness", "harden"], "answer": 0, "explain": "雨下得很大 → 副詞 hard（猛烈地）。"},
+        {"q": "I was so tired that I could ____ open my eyes.", "choices": ["hardly", "hard", "hardness", "harder"], "answer": 0, "explain": "累到「幾乎無法」睜開眼 → hardly。"},
+        {"q": "It is ____ to learn a new language in a month.", "choices": ["hard", "hardly", "hardness", "hardship"], "answer": 0, "explain": "It is hard to V＝做……很難。"},
+        {"q": "Jenny works ____, so her boss likes her.", "choices": ["hard", "hardly", "hardness", "harden"], "answer": 0, "explain": "工作努力 → work hard。work hardly 是幾乎不工作。"},
+        {"q": "This bread is too ____ to eat.", "choices": ["hard", "hardly", "hardness", "harden"], "answer": 0, "explain": "麵包太硬 → 形容詞 hard。"}
+      ],
+      "q3": {"q": "Ken ____ ever eats vegetables. He only likes meat.", "choices": ["hardly", "hard", "hardness", "harder"], "answer": 0, "explain": "hardly ever＝幾乎從不。"}
+    },
+    {
+      "id": "uncountable",
+      "title": "milk、tea 怎麼數",
+      "q1": {
+        "q": "I'd like to add some ____ to my coffee.",
+        "zh": "我想在咖啡裡加點牛奶。",
+        "choices": ["milk", "milks", "a milk", "many milk"],
+        "answer": 0,
+        "notes": [
+          "milk 是不可數名詞，some milk。",
+          "不可數名詞不加 s。",
+          "不可數名詞前面不加 a。",
+          "many 修飾可數名詞；不可數要用 much 或 some。"
+        ]
+      },
+      "card": {
+        "title": "milk、tea 怎麼數",
+        "steps": [
+          {"icon": "🥛", "title": "milk 不可數", "text": "不加 a、不加 s。可以用 some、much。", "example": {"en": "I'd like to add some milk to my coffee.", "zh": "我想在咖啡裡加點牛奶。"}},
+          {"icon": "🍵", "title": "a cup of tea", "text": "要數不可數名詞，就數「容器」：a cup of、a glass of、a bottle of。", "example": {"en": "Monica read the newspaper while drinking a cup of tea.", "zh": "莫妮卡邊讀報紙邊喝一杯茶。"}},
+          {"icon": "🧀", "title": "a piece / slice of cheese", "text": "兩片就說 two slices of cheese，加 s 的是 slice。", "example": {"en": "I'd like two slices of cheese on my bread.", "zh": "我的麵包上想要兩片起司。"}},
+          {"icon": "🎬", "title": "not sb's cup of tea＝不是某人的菜", "text": "表示不是某人喜歡的東西。", "example": {"en": "Romantic movies aren't Tom's cup of tea; he prefers action movies.", "zh": "愛情電影非湯姆所好，他比較喜歡動作片。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🥛", "label": "不可數", "say": "some milk, much milk"},
+            {"icon": "🍵", "label": "數容器", "say": "a cup of tea, two glasses of milk"},
+            {"icon": "🧀", "label": "數片數", "say": "a slice of cheese"},
+            {"icon": "🎬", "label": "不是某人的菜", "say": "not my cup of tea"}
+          ]
+        },
+        "trap": "two milks ✗ → two glasses of milk ○；many milk ✗ → much milk ○。"
+      },
+      "practice": [
+        {"q": "Can I have two ____ of milk?", "choices": ["glasses", "glass", "glasss", "glassies"], "answer": 0, "explain": "數容器，容器變複數 → two glasses of milk。"},
+        {"q": "There isn't ____ milk left in the fridge.", "choices": ["much", "many", "a", "few"], "answer": 0, "explain": "milk 不可數 → much。many、few 修飾可數名詞。"},
+        {"q": "Would you like a ____ of cheese?", "choices": ["slice", "cup", "glass", "bottle"], "answer": 0, "explain": "起司用片數 → a slice of cheese。"},
+        {"q": "Horror movies are not my cup of ____.", "choices": ["tea", "coffee", "milk", "water"], "answer": 0, "explain": "not my cup of tea＝不是我的菜，固定說法。"},
+        {"q": "I drink three ____ of tea every day.", "choices": ["cups", "cup", "a cup", "cupful"], "answer": 0, "explain": "three＋複數容器 → three cups of tea。"}
+      ],
+      "q3": {"q": "Please buy ____ milk on your way home.", "choices": ["some", "many", "a", "few"], "answer": 0, "explain": "milk 不可數 → some milk。"}
+    },
+    {
+      "id": "by-sea",
+      "title": "by sea 和 on foot",
+      "q1": {
+        "q": "We traveled to Green Island ____ sea.",
+        "zh": "我們搭船去綠島。",
+        "choices": ["by", "on", "in", "with"],
+        "answer": 0,
+        "notes": [
+          "by＋交通方式＝搭……，by sea＝搭船走海路。",
+          "on 用在 on foot（走路），不說 on sea。",
+          "in the sea 是「在海裡」，不是交通方式。",
+          "with 是「和……一起」或「用（工具）」，不表示交通方式。"
+        ]
+      },
+      "card": {
+        "title": "by sea 和 on foot",
+        "steps": [
+          {"icon": "🚢", "title": "by＋交通方式（不加 a / the）", "text": "by sea、by ship、by boat、by car、by bus。", "example": {"en": "We traveled to Green Island by sea.", "zh": "我們搭船去綠島。"}},
+          {"icon": "🚶", "title": "on foot＝走路", "text": "走路不是 by foot，而是 on foot。", "example": {"en": "It takes Vicky 20 minutes to get to school on foot.", "zh": "薇琪走路去學校要花 20 分鐘。"}},
+          {"icon": "🌅", "title": "by the sea＝在海邊", "text": "有 the 的 by the sea 是地點，不是交通方式。", "example": {"en": "Adam sat by the sea to watch the sunset.", "zh": "亞當坐在海邊觀賞日落。"}},
+          {"icon": "⛵", "title": "in the same boat＝處境相同", "text": "大家在同一條船上。", "example": {"en": "Stop complaining! We're all in the same boat.", "zh": "別再抱怨了！我們的處境都一樣。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🚢", "label": "搭……", "say": "by sea, by ship, by boat"},
+            {"icon": "🚶", "label": "走路", "say": "on foot"},
+            {"icon": "🌅", "label": "在海邊", "say": "by the sea"},
+            {"icon": "⛵", "label": "處境相同", "say": "in the same boat"}
+          ]
+        },
+        "trap": "by a ship ✗ → by ship ○；by foot ✗ → on foot ○。"
+      },
+      "practice": [
+        {"q": "We could only cross the river ____ boat.", "choices": ["by", "on", "in", "with"], "answer": 0, "explain": "by＋交通方式 → by boat。"},
+        {"q": "I usually go to school ____ foot.", "choices": ["on", "by", "in", "with"], "answer": 0, "explain": "走路是 on foot，不說 by foot。"},
+        {"q": "The goods were carried to Europe by ____.", "choices": ["ship", "a ship", "the ship", "ships"], "answer": 0, "explain": "by＋交通方式，不加冠詞、不加 s → by ship。"},
+        {"q": "We all have a test tomorrow. We're in the same ____.", "choices": ["boat", "ship", "sea", "car"], "answer": 0, "explain": "in the same boat＝處境相同。"},
+        {"q": "They have a small house ____ the sea.", "choices": ["by", "of", "to", "from"], "answer": 0, "explain": "by the sea＝在海邊。"}
+      ],
+      "q3": {"q": "Do you go to work ____ car or by bus?", "choices": ["by", "on", "in", "with"], "answer": 0, "explain": "by＋交通方式 → by car。"}
+    },
+    {
+      "id": "reason",
+      "title": "reason 和 important",
+      "q1": {
+        "q": "I don't know the reason ____ my girlfriend's anger.",
+        "zh": "我不知道我女友生氣的原因。",
+        "choices": ["for", "of", "why", "because"],
+        "answer": 0,
+        "notes": [
+          "the reason for＋名詞＝……的原因。",
+          "reason 不搭配 of。",
+          "why 後面要接完整句子（主詞＋動詞），這裡後面是名詞 anger。",
+          "because 是連接詞，不放在 the reason 後面。"
+        ]
+      },
+      "card": {
+        "title": "reason 和 important",
+        "steps": [
+          {"icon": "🔍", "title": "the reason for＋名詞", "text": "後面接名詞時用 for。", "example": {"en": "I don't know the reason for my girlfriend's anger.", "zh": "我不知道我女友生氣的原因。"}},
+          {"icon": "❓", "title": "the reason why＋句子", "text": "後面接完整句子時用 why。", "example": {"en": "I don't know the reason why my girlfriend is angry.", "zh": "我不知道我女友生氣的原因。"}},
+          {"icon": "🤷", "title": "for some reason＝不知怎麼地", "text": "固定片語。", "example": {"en": "For some reason, Mr. Brown didn't arrive as scheduled.", "zh": "不知怎麼地，布朗先生沒有依約前來。"}},
+          {"icon": "⭐", "title": "It is important (for sb) to V", "text": "對人重要：be important to sb。做某事很重要：It is important to V。", "example": {"en": "It is important for you to pay attention in class.", "zh": "你把注意力集中在課堂上很重要。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🔍", "label": "＋名詞", "say": "the reason for"},
+            {"icon": "❓", "label": "＋句子", "say": "the reason why"},
+            {"icon": "🤷", "label": "不知怎麼地", "say": "for some reason"},
+            {"icon": "⭐", "label": "做某事很重要", "say": "It is important for sb to do"}
+          ]
+        },
+        "trap": "the reason of ✗ → the reason for ○；the reason why＋名詞 ✗。"
+      },
+      "practice": [
+        {"q": "Can you tell me the reason ____ you were late?", "choices": ["why", "for", "of", "because"], "answer": 0, "explain": "後面是句子 you were late → the reason why。"},
+        {"q": "What's the reason ____ the delay?", "choices": ["for", "why", "of", "because"], "answer": 0, "explain": "後面是名詞 the delay → the reason for。"},
+        {"q": "For ____ reason, the lights went off.", "choices": ["some", "any", "much", "many"], "answer": 0, "explain": "for some reason＝不知怎麼地。"},
+        {"q": "It is important ____ students to get enough sleep.", "choices": ["for", "of", "to", "with"], "answer": 0, "explain": "It is important for sb to V。"},
+        {"q": "It's important ____ on time for class.", "choices": ["to be", "being", "be", "been"], "answer": 0, "explain": "It is important to V → to be on time。"}
+      ],
+      "q3": {"q": "Nobody knows the reason ____ the fire.", "choices": ["for", "why", "of", "because"], "answer": 0, "explain": "後面是名詞 the fire → the reason for。"}
+    },
+    {
+      "id": "crazy",
+      "title": "crazy 的用法",
+      "q1": {
+        "q": "Turn that music down! It's driving me ____!",
+        "zh": "把音樂關小聲！它讓我快抓狂了！",
+        "choices": ["crazy", "crazily", "craze", "to crazy"],
+        "answer": 0,
+        "notes": [
+          "drive / make sb crazy＝讓某人抓狂，後面接形容詞 crazy。",
+          "crazily 是副詞，drive sb 後面要接形容詞。",
+          "craze 是名詞「狂熱」，意思不對。",
+          "crazy 是形容詞，前面不加 to。"
+        ]
+      },
+      "card": {
+        "title": "crazy 的用法",
+        "steps": [
+          {"icon": "🎵", "title": "drive / make sb crazy＝讓人抓狂", "text": "drive 和 make 後面都接形容詞 crazy。", "example": {"en": "Turn that music down! It's driving me crazy!", "zh": "把音樂關小聲！它讓我快抓狂了！"}},
+          {"icon": "🙃", "title": "be crazy to V＝做……很荒唐", "text": "後面接 to＋原形動詞。", "example": {"en": "You'd be crazy to turn down an opportunity like this.", "zh": "你拒絕像這樣的機會真是荒唐。"}},
+          {"icon": "🍫", "title": "be crazy about＝對……很著迷", "text": "about 後面接名詞或 V-ing。", "example": {"en": "I'm crazy about chocolate ice cream.", "zh": "我好喜歡巧克力冰淇淋。"}},
+          {"icon": "🔥", "title": "have a hot temper＝脾氣暴躁", "text": "同單元的 hot 也能形容脾氣。", "example": {"en": "David has a hot temper, so nobody wants to work with him.", "zh": "大衛脾氣暴躁，所以沒人想和他一起工作。"}}
+        ],
+        "summary": {
+          "title": "一次比較",
+          "rows": [
+            {"icon": "🎵", "label": "讓人抓狂", "say": "drive me crazy"},
+            {"icon": "🙃", "label": "做……很荒唐", "say": "be crazy to do"},
+            {"icon": "🍫", "label": "很著迷", "say": "be crazy about"},
+            {"icon": "🔥", "label": "脾氣暴躁", "say": "have a hot temper"}
+          ]
+        },
+        "trap": "crazy of ✗ → crazy about ○；drive me crazily ✗ → drive me crazy ○。"
+      },
+      "practice": [
+        {"q": "My little brother is crazy ____ dinosaurs.", "choices": ["about", "of", "at", "with"], "answer": 0, "explain": "be crazy about＝對……很著迷。"},
+        {"q": "The noise from next door is making me ____.", "choices": ["crazy", "crazily", "craze", "to crazy"], "answer": 0, "explain": "make sb＋形容詞 → make me crazy。"},
+        {"q": "You'd be crazy ____ out in this storm.", "choices": ["to go", "going", "go", "went"], "answer": 0, "explain": "be crazy to V＝做……很荒唐。"},
+        {"q": "Mia is crazy about ____ K-pop songs.", "choices": ["singing", "sing", "to sing", "sang"], "answer": 0, "explain": "介系詞 about 後面接 V-ing。"},
+        {"q": "Our boss has a hot ____. Everyone is afraid of him.", "choices": ["temper", "mood", "heart", "head"], "answer": 0, "explain": "have a hot temper＝脾氣暴躁。"}
+      ],
+      "q3": {"q": "Lots of teens are crazy ____ online games.", "choices": ["about", "of", "at", "to"], "answer": 0, "explain": "be crazy about＝對……很著迷。"}
+    }
+  ]
+}
