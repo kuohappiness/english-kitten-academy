@@ -5,6 +5,7 @@
 (function(){
  const FILES = ['focus/unit01.json', 'focus/unit02.json', 'focus/unit03.json', 'focus/unit10.json'];
  const WAIT = 3; // 重點卡停留秒數
+ let jumpToBox = false; // 點了單元列的闖關單元 → 首頁重畫後直接捲到闖關卡片
  const SEL_KEY = 'kitten-academy-focus-unit'; // 單元按鈕列上目前選的是不是闖關單元
  let packs = null, run = null, timer = null;
  const css = document.createElement('style');
@@ -216,7 +217,7 @@
        list.forEach(p => {
          const b = document.createElement('button');
          b.className = 'btn ' + (p === chosen ? 'primary' : 'secondary'); b.dataset.focusUnit = p.id; b.textContent = p.unitTitle || p.title;
-         b.onclick = () => { try { localStorage.setItem(SEL_KEY, p.id); } catch (_) {} home(); };
+         b.onclick = () => { try { localStorage.setItem(SEL_KEY, p.id); } catch (_) {} jumpToBox = true; home(); };
          const num = el => { const m = /Unit\s*(\d+)/i.exec(el.textContent || ''); return m ? +m[1] : 0; };
          const mine = num(b), after = [...row.children].find(x => num(x) > mine);
          if (after) row.insertBefore(b, after); else row.appendChild(b);
@@ -226,11 +227,15 @@
      const box = document.createElement('div'); box.id = 'focus-box';
      if (chosen) {
        box.innerHTML = card(chosen);
-       const lessons = $('lesson-list'); if (lessons) lessons.replaceWith(box); else search.parentNode.insertBefore(box, search.nextSibling);
+       // 闖關卡片放在單元列正下方（考前速測、總複習之前），點了單元就看得到
+       const lessons = $('lesson-list'); if (lessons) lessons.remove();
+       const picker = row && row.closest('.searchbox');
+       if (picker) picker.parentNode.insertBefore(box, picker.nextSibling); else search.parentNode.insertBefore(box, search.nextSibling);
        const chip = $('unit-chip'); if (chip) chip.textContent = `📗 ${chosen.unitTitle || chosen.title}${chosen.pages ? ' · ' + chosen.pages : ''}`;
        const b = loadBest()[chosen.id], boxes = document.querySelectorAll('#app .scoreboard .scorebox');
        if (boxes[1]) boxes[1].innerHTML = `<b>${b ? b.score + ' / ' + b.n : '—'}</b><small>本單元最佳成績</small>`;
        box.querySelectorAll('[data-focus]').forEach(x => x.onclick = () => start(chosen));
+       if (jumpToBox) { jumpToBox = false; box.scrollIntoView({behavior: 'smooth', block: 'start'}); }
      }
      bindSearch(list);
    });
