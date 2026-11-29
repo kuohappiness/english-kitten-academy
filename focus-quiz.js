@@ -13,7 +13,12 @@
 .fq-card h2{color:#63493f;margin:4px 0 12px}.fq-card li{margin:8px 0;line-height:1.7;font-size:17px}
 .fq-ex{background:#f2faf7;border-radius:14px;padding:10px 14px;margin:12px 0}.fq-ex p{margin:6px 0;font-weight:800;color:#3c5f53;display:flex;gap:8px;align-items:flex-start}.fq-ex small{display:block;color:#7c968c;font-weight:700}
 .fq-say{border:0;background:#fff;border-radius:50%;width:34px;height:34px;box-shadow:0 2px 0 #b5dfc7;flex:0 0 auto}
-.fq-trap{background:#fff7e5;border:1px solid #f3daab;border-radius:14px;padding:10px 14px;font-weight:800;color:#8a5a2b}`;
+.fq-trap{background:#fff7e5;border:1px solid #f3daab;border-radius:14px;padding:10px 14px;font-weight:800;color:#8a5a2b;margin-top:12px}
+.fq-cardtitle{font-weight:900;color:#a48b6d;font-size:14px}.fq-dots{display:flex;gap:6px;margin:8px 0 14px}.fq-dots i{width:22px;height:7px;border-radius:5px;background:#f0e0d2}.fq-dots i.on{background:#ffab75}.fq-dots i.done{background:#b6e9d4}
+.fq-step{display:flex;gap:16px;align-items:center}.fq-icon{font-size:56px;line-height:1;background:#fff4e8;border-radius:22px;padding:12px;flex:0 0 auto}.fq-num{font-size:13px;font-weight:900;color:#c0703a}.fq-step h2{margin:2px 0 4px;color:#63493f;font-size:clamp(22px,4vw,28px)}.fq-text{margin:0;font-size:17px;color:#6b574b;font-weight:700;line-height:1.6}
+.fq-forms{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}.fq-form{border:2px solid #e2c7aa;border-bottom:4px solid #d6a97b;border-radius:14px;background:#fff9e9;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;color:#6b4f38}.fq-form small{font-size:12px;font-weight:800;color:#a48b6d}.fq-form b{font-size:19px}.fq-form i{font-style:normal;font-size:14px}.fq-form.all{background:#f2faf7;border-color:#b5dfc7;border-bottom-color:#81bfa6}.fq-form.all b{font-size:15px}
+.fq-sumrow{border-top:2px dashed #f2e1d2;padding-top:10px;margin-top:10px}.fq-sumlabel{font-weight:900;color:#63493f;font-size:17px;display:flex;gap:8px;align-items:center}.fq-sumlabel span{font-size:26px}.fq-sumrow .fq-forms{margin:8px 0 4px}
+@media(max-width:550px){.fq-forms{grid-template-columns:repeat(2,minmax(0,1fr))}.fq-form.all{grid-column:span 2}.fq-icon{font-size:40px;padding:9px}}`;
  document.head.appendChild(css);
 
  const shuffleArr = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -73,7 +78,7 @@
        // 第一題只告訴對錯，解說放在下一頁的重點卡，答對的學生也要翻過去看
        run.pick = pick; if (good) run.right1++;
        $('fq-after').innerHTML = `<div class="fq-verdict ${good ? 'good' : 'bad'}"><span>${good ? '🐱🎉 答對了！' : '🐾 答錯了'}</span><button class="btn mint" id="fq-next">📖 看重點卡 →</button></div>`;
-       $('fq-next').onclick = () => { run.step = 'card'; show(); };
+       $('fq-next').onclick = () => { run.step = 'card'; run.cardAt = 0; show(); };
        return;
      }
      if (key === 'q2') { if (good) run.right2++; else run.missed.push(s); }
@@ -83,9 +88,23 @@
        <div class="answer">${esc(filled(q))}</div><p class="muted">${esc(q.explain || '')}</p>
        <div class="actions">${speakBtn(filled(q))}<button class="btn mint" id="fq-next">${last ? '看成績 →' : '下一組 →'}</button></div></div>`;
      bindSpeak($('fq-after'));
-     $('fq-next').onclick = () => { if (last) finish(); else { run.at++; run.step = run.retry ? 'card' : 'q1'; show(); } };
+     $('fq-next').onclick = () => { if (last) finish(); else { run.at++; run.step = run.retry ? 'card' : 'q1'; run.cardAt = 0; show(); } };
    });
    $('fq-exit').onclick = () => { if (confirm('確定結束這次闖關嗎？')) { stop(); run = null; home(); } };
+ }
+ const FORM_LABELS = ['原形', '過去式', '過去分詞', 'V-ing'];
+ const formsHtml = f => f && f.length ? `<div class="fq-forms">${f.map((w, i) => `<button class="fq-form" type="button" data-say="${esc(w)}"><small>${esc(FORM_LABELS[i] || '')}</small><b>${esc(w)}</b><i>🔊</i></button>`).join('')}<button class="fq-form all" type="button" data-say="${esc(f.join(', '))}" data-slow="1"><small>慢速連續念</small><b>🐢 全部</b><i>🔊</i></button></div>` : '';
+ const exampleHtml = e => e ? `<div class="fq-ex"><p><button class="fq-say" type="button" data-say="${esc(e.en)}" title="聽發音">🔊</button><button class="fq-say" type="button" data-say="${esc(e.en)}" data-slow="1" title="慢速">🐢</button><span>${esc(e.en)}<small>${esc(e.zh || '')}</small></span></p></div>` : '';
+ function countdown(sec, label, onGo) {
+   const go = $('fq-go'); let left = sec;
+   go.disabled = true; go.textContent = `請先讀完（${left}）`;
+   timer = setInterval(() => {
+     left--;
+     if ($('fq-go') !== go) { stop(); return; }
+     if (left > 0) { go.textContent = `請先讀完（${left}）`; return; }
+     stop(); go.disabled = false; go.textContent = label;
+   }, 1000);
+   go.onclick = onGo;
  }
  function showCard() {
    const s = run.list[run.at], c = s.card, q = s.q1;
@@ -93,22 +112,38 @@
    if (run.retry) mine = `<div class="fq-mine bad">🐾 這個重點上次沒過關，再看一次，等一下換一題練習。</div>`;
    else if (run.pick === q.answer) mine = `<div class="fq-mine good"><small>你剛剛答對了：${esc(filled(q))}</small>✅ 為什麼對：${esc(q.notes[q.answer])}</div>`;
    else mine = `<div class="fq-mine bad"><small>你剛剛選了「${esc(q.choices[run.pick])}」，正確是「${esc(q.choices[q.answer])}」：${esc(filled(q))}</small>❌ 你選的錯在哪：${esc(q.notes[run.pick])}<br>✅ 正確的理由：${esc(q.notes[q.answer])}</div>`;
-   $('app').innerHTML = `${top()}${mine}<div class="fq-card"><h2>📖 ${esc(c.title)}</h2>
-     <ul>${c.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
-     ${(c.examples || []).length ? `<div class="fq-ex">${c.examples.map(e => `<p><button class="fq-say" type="button" data-say="${esc(e.en)}" title="聽發音">🔊</button><span>${esc(e.en)}<small>${esc(e.zh || '')}</small></span></p>`).join('')}</div>` : ''}
-     ${c.trap ? `<div class="fq-trap">⚠️ 小陷阱：${esc(c.trap)}</div>` : ''}</div>
-     <div class="actions"><button class="btn primary" id="fq-go" disabled>請先讀完重點（${WAIT}）</button><button class="btn secondary" id="fq-exit">🏠 結束闖關</button></div>`;
+   const toQuestion = () => { run.step = run.retry ? 'q3' : 'q2'; show(); };
+   const exit = () => { if (confirm('確定結束這次闖關嗎？')) { stop(); run = null; home(); } };
+   if (!c.steps) {
+     // 舊格式：一頁列完所有重點
+     $('app').innerHTML = `${top()}${mine}<div class="fq-card"><h2>📖 ${esc(c.title)}</h2>
+       <ul>${c.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+       ${(c.examples || []).map(exampleHtml).join('')}
+       ${c.trap ? `<div class="fq-trap">⚠️ 小陷阱：${esc(c.trap)}</div>` : ''}</div>
+       <div class="actions"><button class="btn primary" id="fq-go" disabled></button><button class="btn secondary" id="fq-exit">🏠 結束闖關</button></div>`;
+     bindSpeak($('app')); countdown(WAIT, '看懂了，下一題 →', toQuestion); $('fq-exit').onclick = exit;
+     return;
+   }
+   // 新格式：一個解釋配一個例句，一步一頁，最後統整
+   const n = c.steps.length + (c.summary ? 1 : 0), at = run.cardAt || 0, last = at === n - 1;
+   const dots = `<div class="fq-dots">${Array.from({length: n}, (_, i) => `<i class="${i === at ? 'on' : i < at ? 'done' : ''}"></i>`).join('')}</div>`;
+   let body;
+   if (at < c.steps.length) {
+     const st = c.steps[at];
+     body = `<div class="fq-step"><div class="fq-icon">${esc(st.icon || '📖')}</div><div><div class="fq-num">重點 ${at + 1} / ${c.steps.length}</div><h2>${esc(st.title)}</h2><p class="fq-text">${esc(st.text || '')}</p></div></div>
+       ${formsHtml(st.forms)}${exampleHtml(st.example)}`;
+   } else {
+     const sm = c.summary;
+     body = `<div class="fq-step"><div class="fq-icon">🧩</div><div><div class="fq-num">統整</div><h2>${esc(sm.title || '一次比較')}</h2></div></div>
+       ${sm.rows.map(r => `<div class="fq-sumrow"><div class="fq-sumlabel"><span>${esc(r.icon || '')}</span>${esc(r.label)}</div>${formsHtml(r.forms)}</div>`).join('')}
+       ${c.trap ? `<div class="fq-trap">⚠️ 小陷阱：${esc(c.trap)}</div>` : ''}`;
+   }
+   $('app').innerHTML = `${top()}${at === 0 ? mine : ''}<div class="fq-card"><div class="fq-cardtitle">📖 ${esc(c.title)}</div>${dots}${body}</div>
+     <div class="actions">${at > 0 ? '<button class="btn secondary" id="fq-back">← 上一步</button>' : ''}<button class="btn primary" id="fq-go" disabled></button><button class="btn secondary" id="fq-exit">🏠 結束闖關</button></div>`;
    bindSpeak($('app'));
-   let left = WAIT;
-   const go = $('fq-go');
-   timer = setInterval(() => {
-     left--;
-     if (!$('fq-go') || $('fq-go') !== go) { stop(); return; }
-     if (left > 0) { go.textContent = `請先讀完重點（${left}）`; return; }
-     stop(); go.disabled = false; go.textContent = '看懂了，下一題 →';
-   }, 1000);
-   go.onclick = () => { run.step = run.retry ? 'q3' : 'q2'; show(); };
-   $('fq-exit').onclick = () => { if (confirm('確定結束這次闖關嗎？')) { stop(); run = null; home(); } };
+   if ($('fq-back')) $('fq-back').onclick = () => { stop(); run.cardAt = at - 1; showCard(); };
+   countdown(last ? WAIT : 2, last ? '看懂了，下一題 →' : '下一步 →', last ? toQuestion : () => { stop(); run.cardAt = at + 1; showCard(); window.scrollTo({top: 0}); });
+   $('fq-exit').onclick = exit;
  }
  function finish() {
    stop(); stage = 'focus-end'; header();
@@ -128,7 +163,7 @@
    }
    $('app').innerHTML = `<div class="quiz-finish"><div class="completion-cat">${missed.length ? '🐱📚' : '😻🎊'}</div><h1>${esc(pack.title)}${retry ? '：再練一次完成！' : ' 完成！'}</h1>${body}
      <div class="actions">${missed.length ? '<button class="btn primary" id="fq-retry">🔁 再練一次</button>' : ''}<button class="btn ${missed.length ? 'secondary' : 'primary'}" id="fq-again">🎯 從頭再闖一次</button><button class="btn secondary" id="fq-home">🏠 回首頁</button></div></div>`;
-   if ($('fq-retry')) $('fq-retry').onclick = () => { run = {pack, at: 0, step: 'card', retry: true, list: missed, missed: [], pick: null}; show(); };
+   if ($('fq-retry')) $('fq-retry').onclick = () => { run = {pack, at: 0, step: 'card', cardAt: 0, retry: true, list: missed, missed: [], pick: null}; show(); };
    $('fq-again').onclick = () => start(pack);
    $('fq-home').onclick = () => { run = null; home(); };
  }

@@ -140,7 +140,8 @@ if (fs.existsSync(focusDir)) {
         if (k !== 'q1' && !q.explain) err(qw, '缺少解說 explain');
       }
       const c = s.card;
-      if (!c || !c.title || !Array.isArray(c.points) || !c.points.length) err(sw, '重點卡 card 需要 title 和 points');
+      if (!c || !c.title || !((Array.isArray(c.points) && c.points.length) || (Array.isArray(c.steps) && c.steps.length))) err(sw, '重點卡 card 需要 title，以及 points 或 steps');
+      else if (c.steps) { c.steps.forEach((st, i) => { if (!st.title || !st.example || !st.example.en) err(`${sw} 重點卡第 ${i + 1} 步`, '需要 title 和例句 example.en'); }); if (c.summary && !(c.summary.rows || []).length) err(sw, '統整 summary 需要 rows'); }
     }
     if (!errors.length) console.log(`文法語意闖關 ${file}：${d.sets.length} 組。`);
   }
