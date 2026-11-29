@@ -117,6 +117,35 @@ if (fs.existsSync(ltDir)) {
   }
 }
 
+// 文法語意闖關（lessons/focus/*.json，由 focus-quiz.js 讀取）
+const focusDir = path.join(dir, 'focus');
+if (fs.existsSync(focusDir)) {
+  for (const f of fs.readdirSync(focusDir).filter(f => f.endsWith('.json'))) {
+    const file = 'focus/' + f, d = readJson(file);
+    if (!d) continue;
+    if (!d.id || !d.title) err(file, '缺少 id 或 title');
+    if (!Array.isArray(d.sets) || !d.sets.length) { err(file, '需要有至少一組 sets'); continue; }
+    const ids = new Set();
+    for (const [si, s] of d.sets.entries()) {
+      const sw = `${file} 第 ${si + 1} 組（${s.id || '?'}）`;
+      if (!/^[a-z0-9-]+$/.test(s.id || '') || ids.has(s.id)) err(sw, 'id 缺少、重複，或不是小寫英文／數字／減號'); ids.add(s.id);
+      if (!s.title) err(sw, '缺少 title');
+      for (const k of ['q1', 'q2', 'q3']) {
+        const q = s[k], qw = `${sw} ${k}`;
+        if (!q || !q.q) { err(qw, '缺少題目'); continue; }
+        if (q.q.split('____').length !== 2) err(qw, '題目要剛好一個 ____');
+        if (!Array.isArray(q.choices) || q.choices.length !== 4 || new Set(q.choices).size !== 4) { err(qw, 'choices 必須是 4 個不重複的選項'); continue; }
+        if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer > 3) err(qw, 'answer 必須是 0 到 3');
+        if (k === 'q1' && (!Array.isArray(q.notes) || q.notes.length !== 4 || q.notes.some(x => !x))) err(qw, '第一題要有 4 則 notes（每個選項為什麼對／錯）');
+        if (k !== 'q1' && !q.explain) err(qw, '缺少解說 explain');
+      }
+      const c = s.card;
+      if (!c || !c.title || !Array.isArray(c.points) || !c.points.length) err(sw, '重點卡 card 需要 title 和 points');
+    }
+    if (!errors.length) console.log(`文法語意闖關 ${file}：${d.sets.length} 組。`);
+  }
+}
+
 warnings.forEach(w => console.log(w));
 if (errors.length) {
   errors.forEach(e => console.log(e));

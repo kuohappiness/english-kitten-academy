@@ -1,0 +1,148 @@
+// 文法語意闖關：題庫在 lessons/focus/（例如 unit10.json）
+// 每組三步：第一題 → 重點卡（獨立一頁，3 秒後才出現「下一題」）→ 同類型第二題。
+// 第二題答錯的概念，最後進入「再練一次」：再看一次重點卡，再做第三題。
+// 成績只存在這台裝置（localStorage），不影響闖關積分與排行榜。
+(function(){
+ const FILES = ['focus/unit10.json'];
+ const WAIT = 3; // 重點卡停留秒數
+ let packs = null, run = null, timer = null;
+ const css = document.createElement('style');
+ css.textContent = `.fq-steps{display:flex;gap:6px;margin:4px 0 14px;flex-wrap:wrap}.fq-steps span{font-size:13px;font-weight:900;padding:5px 11px;border-radius:20px;background:#f4efe9;color:#9d8472}.fq-steps span.on{background:#ffe3c9;color:#633d24}.fq-steps span.done{background:#e5f8ed;color:#358363}
+.fq-verdict{margin-top:16px;padding:14px 16px;border-radius:16px;font-weight:900;font-size:18px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.fq-verdict.good{background:#ecfff1;color:#2f7a52}.fq-verdict.bad{background:#fff0f0;color:#c52d40}
+.fq-mine{border-radius:16px;padding:14px 16px;margin:0 0 16px;font-weight:800;line-height:1.7}.fq-mine.good{background:#ecfff1;border:2px solid #b0e8c0;color:#2f6553}.fq-mine.bad{background:#fff0f0;border:2px solid #ffc2c8;color:#8a2a36}.fq-mine small{display:block;font-size:13px;opacity:.8}
+.fq-card h2{color:#63493f;margin:4px 0 12px}.fq-card li{margin:8px 0;line-height:1.7;font-size:17px}
+.fq-ex{background:#f2faf7;border-radius:14px;padding:10px 14px;margin:12px 0}.fq-ex p{margin:6px 0;font-weight:800;color:#3c5f53;display:flex;gap:8px;align-items:flex-start}.fq-ex small{display:block;color:#7c968c;font-weight:700}
+.fq-say{border:0;background:#fff;border-radius:50%;width:34px;height:34px;box-shadow:0 2px 0 #b5dfc7;flex:0 0 auto}
+.fq-trap{background:#fff7e5;border:1px solid #f3daab;border-radius:14px;padding:10px 14px;font-weight:800;color:#8a5a2b}`;
+ document.head.appendChild(css);
+
+ const shuffleArr = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+ const storeKey = () => 'kitten-academy-focus:' + (db.active || '訪客');
+ const loadBest = () => { try { return JSON.parse(localStorage.getItem(storeKey()) || '{}'); } catch (_) { return {}; } };
+ const saveBest = (id, score, n) => {
+   if (guest) return;
+   try { const b = loadBest(); if (!b[id] || score > b[id].score) { b[id] = {score, n, at: Date.now()}; localStorage.setItem(storeKey(), JSON.stringify(b)); } } catch (_) {}
+ };
+ async function load() {
+   if (packs) return packs;
+   packs = (await Promise.all(FILES.map(async f => { try { return await (await fetch('lessons/' + f, {cache: 'no-cache'})).json(); } catch (_) { return null; } }))).filter(Boolean);
+   return packs;
+ }
+ const filled = q => q.q.replace('____', q.choices[q.answer]);
+ const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
+
+ function card(p) {
+   const b = loadBest()[p.id];
+   return `<div class="homecard"><h2>🎯 ${esc(p.title)}</h2><p>${esc(p.subtitle || '')}</p>
+     <p class="smallnote">每組三步：先作答 → 看重點卡 → 同類型再一題。第二題答錯的概念，最後會再練一次。${b ? `<br>最佳成績：${b.score} / ${b.n}` : ''}</p>
+     <div class="actions" style="margin-top:8px"><button class="btn ${b ? 'secondary' : 'primary'}" data-focus="${esc(p.id)}">${b ? '🔁 再闖一次' : '開始闖關 →'}</button></div>
+     <p class="smallnote">闖關成績只記在這台裝置上，不影響闖關積分。</p></div>`;
+ }
+ function start(pack) {
+   run = {pack, at: 0, step: 'q1', right1: 0, right2: 0, missed: [], retry: false, list: pack.sets, pick: null};
+   show();
+ }
+ function steps() {
+   const names = run.retry ? ['重點卡', '再練一題'] : ['第一題', '重點卡', '同類型再一題'];
+   const cur = run.retry ? {card: 0, q3: 1}[run.step] : {q1: 0, card: 1, q2: 2}[run.step];
+   return `<div class="fq-steps">${names.map((n, i) => `<span class="${i < cur ? 'done' : i === cur ? 'on' : ''}">${i < cur ? '✓ ' : ''}${esc(n)}</span>`).join('')}</div>`;
+ }
+ function top() {
+   const s = run.list[run.at], n = run.list.length;
+   return `<div class="statline"><strong>🎯 ${esc(run.pack.title)}${run.retry ? '（再練一次）' : ''}</strong><span>第 ${run.at + 1} / ${n} 組 · ${esc(s.title)}</span></div>
+     <div class="progress"><div style="width:${run.at / n * 100}%"></div></div>${steps()}`;
+ }
+ function show() {
+   stop(); stage = 'focus'; header();
+   ({q1: () => question('q1'), card: showCard, q2: () => question('q2'), q3: () => question('q3')})[run.step]();
+   window.scrollTo({top: 0});
+ }
+ function question(key) {
+   const s = run.list[run.at], q = s[key], order = shuffleArr(q.choices.map((_, i) => i));
+   const label = key === 'q1' ? '選出最正確的答案' : key === 'q2' ? '同類型再一題：剛剛的重點用得上嗎？' : '再練一題';
+   $('app').innerHTML = `${top()}<div class="prompt grammar-prompt"><small>${label}</small><h2>${esc(q.q)}</h2></div>
+     <div class="grammar-options">${order.map(i => `<button class="grammar-option" data-choice="${i}">${esc(q.choices[i])}</button>`).join('')}</div>
+     <div id="fq-after"></div>
+     <div class="actions"><button class="btn secondary" id="fq-exit">🏠 結束闖關</button></div>`;
+   const buttons = [...document.querySelectorAll('[data-choice]')];
+   buttons.forEach(b => b.onclick = () => {
+     const pick = +b.dataset.choice, good = pick === q.answer;
+     buttons.forEach(x => { x.disabled = true; x.classList.toggle('correct', +x.dataset.choice === q.answer); x.classList.toggle('incorrect', x === b && !good); });
+     if (good) party();
+     if (key === 'q1') {
+       // 第一題只告訴對錯，解說放在下一頁的重點卡，答對的學生也要翻過去看
+       run.pick = pick; if (good) run.right1++;
+       $('fq-after').innerHTML = `<div class="fq-verdict ${good ? 'good' : 'bad'}"><span>${good ? '🐱🎉 答對了！' : '🐾 答錯了'}</span><button class="btn mint" id="fq-next">📖 看重點卡 →</button></div>`;
+       $('fq-next').onclick = () => { run.step = 'card'; show(); };
+       return;
+     }
+     if (key === 'q2') { if (good) run.right2++; else run.missed.push(s); }
+     if (key === 'q3' && !good) run.missed.push(s);
+     const last = run.at + 1 >= run.list.length;
+     $('fq-after').innerHTML = `<div class="feedback ${good ? 'good' : ''}"><h3>${good ? '🐱🎉 答對了！' : '🐾 正確答案是「' + esc(q.choices[q.answer]) + '」'}</h3>
+       <div class="answer">${esc(filled(q))}</div><p class="muted">${esc(q.explain || '')}</p>
+       <div class="actions">${speakBtn(filled(q))}<button class="btn mint" id="fq-next">${last ? '看成績 →' : '下一組 →'}</button></div></div>`;
+     bindSpeak($('fq-after'));
+     $('fq-next').onclick = () => { if (last) finish(); else { run.at++; run.step = run.retry ? 'card' : 'q1'; show(); } };
+   });
+   $('fq-exit').onclick = () => { if (confirm('確定結束這次闖關嗎？')) { stop(); run = null; home(); } };
+ }
+ function showCard() {
+   const s = run.list[run.at], c = s.card, q = s.q1;
+   let mine;
+   if (run.retry) mine = `<div class="fq-mine bad">🐾 這個重點上次沒過關，再看一次，等一下換一題練習。</div>`;
+   else if (run.pick === q.answer) mine = `<div class="fq-mine good"><small>你剛剛答對了：${esc(filled(q))}</small>✅ 為什麼對：${esc(q.notes[q.answer])}</div>`;
+   else mine = `<div class="fq-mine bad"><small>你剛剛選了「${esc(q.choices[run.pick])}」，正確是「${esc(q.choices[q.answer])}」：${esc(filled(q))}</small>❌ 你選的錯在哪：${esc(q.notes[run.pick])}<br>✅ 正確的理由：${esc(q.notes[q.answer])}</div>`;
+   $('app').innerHTML = `${top()}${mine}<div class="fq-card"><h2>📖 ${esc(c.title)}</h2>
+     <ul>${c.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+     ${(c.examples || []).length ? `<div class="fq-ex">${c.examples.map(e => `<p><button class="fq-say" type="button" data-say="${esc(e.en)}" title="聽發音">🔊</button><span>${esc(e.en)}<small>${esc(e.zh || '')}</small></span></p>`).join('')}</div>` : ''}
+     ${c.trap ? `<div class="fq-trap">⚠️ 小陷阱：${esc(c.trap)}</div>` : ''}</div>
+     <div class="actions"><button class="btn primary" id="fq-go" disabled>請先讀完重點（${WAIT}）</button><button class="btn secondary" id="fq-exit">🏠 結束闖關</button></div>`;
+   bindSpeak($('app'));
+   let left = WAIT;
+   const go = $('fq-go');
+   timer = setInterval(() => {
+     left--;
+     if (!$('fq-go') || $('fq-go') !== go) { stop(); return; }
+     if (left > 0) { go.textContent = `請先讀完重點（${left}）`; return; }
+     stop(); go.disabled = false; go.textContent = '看懂了，下一題 →';
+   }, 1000);
+   go.onclick = () => { run.step = run.retry ? 'q3' : 'q2'; show(); };
+   $('fq-exit').onclick = () => { if (confirm('確定結束這次闖關嗎？')) { stop(); run = null; home(); } };
+ }
+ function finish() {
+   stop(); stage = 'focus-end'; header();
+   const {pack, missed, retry} = run, n = pack.sets.length;
+   let body;
+   if (!retry) {
+     const score = run.right1 + run.right2;
+     saveBest(pack.id, score, n * 2);
+     if (score >= n * 2 * 0.8) party();
+     body = `<div class="scoreboard"><div class="scorebox"><b>${run.right1} / ${n}</b><small>第一題答對</small></div><div class="scorebox"><b>${run.right2} / ${n}</b><small>看完重點後答對</small></div><div class="scorebox"><b>${missed.length}</b><small>需要再練的概念</small></div></div>
+       ${missed.length ? `<div class="quiz-info" style="text-align:left"><strong>還不熟的重點</strong>${missed.map(s => `<p>• ${esc(s.card.title)}</p>`).join('')}</div>` : '<p class="quiz-info">看完重點後全部答對，太厲害了！</p>'}`;
+   } else {
+     body = missed.length
+       ? `<div class="quiz-info" style="text-align:left"><strong>這幾個重點還要再加油</strong>${missed.map(s => `<p>• ${esc(s.card.title)}</p>`).join('')}<p class="muted">建議回課本把例句再讀一次，過幾天再闖一次。</p></div>`
+       : '<p class="quiz-info">再練一次全部答對，這些重點都學會了！</p>';
+     if (!missed.length) party();
+   }
+   $('app').innerHTML = `<div class="quiz-finish"><div class="completion-cat">${missed.length ? '🐱📚' : '😻🎊'}</div><h1>${esc(pack.title)}${retry ? '：再練一次完成！' : ' 完成！'}</h1>${body}
+     <div class="actions">${missed.length ? '<button class="btn primary" id="fq-retry">🔁 再練一次</button>' : ''}<button class="btn ${missed.length ? 'secondary' : 'primary'}" id="fq-again">🎯 從頭再闖一次</button><button class="btn secondary" id="fq-home">🏠 回首頁</button></div></div>`;
+   if ($('fq-retry')) $('fq-retry').onclick = () => { run = {pack, at: 0, step: 'card', retry: true, list: missed, missed: [], pick: null}; show(); };
+   $('fq-again').onclick = () => start(pack);
+   $('fq-home').onclick = () => { run = null; home(); };
+ }
+ const previous = window.onHomeRendered;
+ window.onHomeRendered = function() {
+   if (previous) previous();
+   stop(); run = null;
+   load().then(list => {
+     const search = $('search-wrap');
+     if (!search || stage !== 'home' || $('focus-box') || !list.length) return;
+     const box = document.createElement('div'); box.id = 'focus-box';
+     box.innerHTML = list.map(card).join('');
+     search.parentNode.insertBefore(box, search);
+     box.querySelectorAll('[data-focus]').forEach(b => b.onclick = () => start(list.find(p => p.id === b.dataset.focus)));
+   });
+ };
+})();
