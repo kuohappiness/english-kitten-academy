@@ -3,8 +3,9 @@
 // 練習有答錯的概念，最後進入「再練一次」：再看一次重點卡，再做第三題。
 // 成績只存在這台裝置（localStorage），不影響闖關積分與排行榜。
 (function(){
- const FILES = ['focus/unit10.json'];
+ const FILES = ['focus/unit01.json', 'focus/unit02.json', 'focus/unit03.json', 'focus/unit10.json'];
  const WAIT = 3; // 重點卡停留秒數
+ const SEL_KEY = 'kitten-academy-focus-unit'; // 單元按鈕列上目前選的是不是闖關單元
  let packs = null, run = null, timer = null;
  const css = document.createElement('style');
  css.textContent = `.fq-steps{display:flex;gap:6px;margin:4px 0 14px;flex-wrap:wrap}.fq-steps span{font-size:13px;font-weight:900;padding:5px 11px;border-radius:20px;background:#f4efe9;color:#9d8472}.fq-steps span.on{background:#ffe3c9;color:#633d24}.fq-steps span.done{background:#e5f8ed;color:#358363}
@@ -206,10 +207,31 @@
    load().then(list => {
      const search = $('search-wrap');
      if (!search || stage !== 'home' || $('focus-box') || !list.length) return;
+     // 單元按鈕列：依單元編號插入闖關格式的單元（Unit 01–03 排在 Unit 05 前、Unit 10 排在 Unit 09 後），選了就把下方主題列表換成闖關卡片
+     const row = document.querySelector('#app .searchbox .unit-buttons');
+     let sel = null; try { sel = localStorage.getItem(SEL_KEY); } catch (_) {}
+     const chosen = list.find(p => p.id === sel);
+     if (row) {
+       row.querySelectorAll('[data-unit]').forEach(b => b.addEventListener('click', () => { try { localStorage.removeItem(SEL_KEY); } catch (_) {} }, true));
+       list.forEach(p => {
+         const b = document.createElement('button');
+         b.className = 'btn ' + (p === chosen ? 'primary' : 'secondary'); b.dataset.focusUnit = p.id; b.textContent = p.unitTitle || p.title;
+         b.onclick = () => { try { localStorage.setItem(SEL_KEY, p.id); } catch (_) {} home(); };
+         const num = el => { const m = /Unit\s*(\d+)/i.exec(el.textContent || ''); return m ? +m[1] : 0; };
+         const mine = num(b), after = [...row.children].find(x => num(x) > mine);
+         if (after) row.insertBefore(b, after); else row.appendChild(b);
+       });
+       if (chosen) row.querySelectorAll('[data-unit]').forEach(b => { b.classList.remove('primary'); b.classList.add('secondary'); });
+     }
      const box = document.createElement('div'); box.id = 'focus-box';
-     box.innerHTML = list.map(card).join('');
-     search.parentNode.insertBefore(box, search);
-     box.querySelectorAll('[data-focus]').forEach(b => b.onclick = () => start(list.find(p => p.id === b.dataset.focus)));
+     if (chosen) {
+       box.innerHTML = card(chosen);
+       const lessons = $('lesson-list'); if (lessons) lessons.replaceWith(box); else search.parentNode.insertBefore(box, search.nextSibling);
+       const chip = $('unit-chip'); if (chip) chip.textContent = `📗 ${chosen.unitTitle || chosen.title}${chosen.pages ? ' · ' + chosen.pages : ''}`;
+       const b = loadBest()[chosen.id], boxes = document.querySelectorAll('#app .scoreboard .scorebox');
+       if (boxes[1]) boxes[1].innerHTML = `<b>${b ? b.score + ' / ' + b.n : '—'}</b><small>本單元最佳成績</small>`;
+       box.querySelectorAll('[data-focus]').forEach(x => x.onclick = () => start(chosen));
+     }
      bindSearch(list);
    });
  };
