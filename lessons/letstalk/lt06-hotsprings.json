@@ -1,0 +1,423 @@
+{
+ "id": "lt06-hotsprings",
+ "title": "第六課 Amazing Hot Springs",
+ "subtitle": "12/15–12/16 · 課本 p.28–30",
+ "slides": [
+  {
+   "title": "課文大意：溫泉怎麼形成",
+   "points": [
+    "Hot springs（溫泉）是 nature（大自然）中很神奇的一部分。",
+    "underground（地下的）水變熱，再升回地球的 surface（表面），就成了溫泉。",
+    "有些溫泉在戶外的雪山或森林裡，人們喜歡在溫水中 relaxing（放鬆）、欣賞美景。",
+    "有些溫泉水含有 minerals（礦物質），能讓肌肉放鬆、皮膚變軟。冷天時很受歡迎。"
+   ],
+   "examples": [
+    "They form when underground water becomes hot.",
+    "Hot springs are popular places to visit during cold weather."
+   ]
+  },
+  {
+   "title": "對話大意：日本雪地溫泉、溫泉度假村",
+   "points": [
+    "Zach 的 nature program 介紹溫泉；Emily 覺得四周都是雪的那個最酷，在日本的山上。",
+    "在冬天泡溫泉特別棒，Emily 想找時間試試看。",
+    "Ivy 和朋友去了溫泉 resort（度假村），pools（池子）有不同的 temperatures（溫度），室內戶外都有。",
+    "溫水和礦物質能幫助 muscle aches and pains（肌肉痠痛）；Ivy 的朋友有 back problems（背痛），泡完好多了。"
+   ],
+   "examples": [
+    "Soaking in a hot spring in winter is especially nice!",
+    "Sitting in a hot spring is a good way to reduce stress."
+   ]
+  },
+  {
+   "title": "重點單字（一）",
+   "points": [
+    "nature (n) 大自然：We learn about nature in science class.",
+    "form (v) 形成：The students formed a line outside.",
+    "underground (adj) 地下的：We rode the underground train.",
+    "surface (n) 表面：Ice formed on the surface of the water.",
+    "relax (v) 放鬆：I like to listen to music to relax."
+   ],
+   "tip": "form 也是名詞「表格」：fill out a form（填表）"
+  },
+  {
+   "title": "重點單字（二）",
+   "points": [
+    "trip (n) 旅行：Let's take a trip to Japan.",
+    "pool (n) 水池；游泳池：Can we swim in this pool?",
+    "temperature (n) 溫度：The temperature is very hot today.",
+    "problem (n) 問題：There's a big problem with your plan.",
+    "pain (n) 疼痛；ache (n) 疼痛：I have pretty bad neck pain.",
+    "hot spring 溫泉、mineral 礦物質、resort 度假村"
+   ],
+   "tip": "ache 常加在身體部位後面：headache 頭痛、stomachache 胃痛、toothache 牙痛"
+  },
+  {
+   "title": "in the mountains（不是 on the mountains）",
+   "points": [
+    "住在山上、去山上種菜、去山上度假…英文一律用 in the mountains。"
+   ],
+   "examples": [
+    "In the mountains of Japan.",
+    "My grandparents live in the mountains.",
+    "The farmer plants potatoes in the mountains.",
+    "She enjoys the fresh air in the mountains."
+   ]
+  },
+  {
+   "title": "字首 under-",
+   "points": [
+    "1. 在…下面的：underground 地下的、underwater 水下的、underpass 地下道",
+    "2. 未達標、不足的：underage 未成年的、underpaid 薪資過低的"
+   ],
+   "examples": [
+    "Underground water becomes hot.",
+    "He loves taking photos of underwater animals.",
+    "The underage driver was pulled over by the police.",
+    "Ben is an underpaid worker."
+   ]
+  },
+  {
+   "title": "sometime vs. sometimes",
+   "points": [
+    "sometime：未來或過去的某個時候（時間不確定）→「改天」",
+    "sometimes：頻率副詞「有時候、偶爾」"
+   ],
+   "examples": [
+    "You should go sometime.",
+    "Let's have lunch sometime.",
+    "I'll call you sometime next week.",
+    "He sometimes walks to work.",
+    "We sometimes eat out on weekends."
+   ],
+   "tip": "I’ll have to try that sometime!（改天一定要試試）"
+  },
+  {
+   "title": "relaxed vs. relaxing",
+   "points": [
+    "relaxed（過去分詞）：修飾人的感受「感到放鬆的」",
+    "relaxing（現在分詞）：修飾事物「令人放鬆的」"
+   ],
+   "examples": [
+    "All of us felt so relaxed when we got out of the water.",
+    "He looks very relaxed on vacation.",
+    "A hot bath is very relaxing after a long day.",
+    "We had a relaxing afternoon at a café."
+   ],
+   "tip": "和第三課 excited / exciting 是同一個規則。"
+  },
+  {
+   "title": "句型：The … with … is the …（最高級）",
+   "points": [
+    "with + 名詞 用來描述是哪一個；the + 最高級 選出最…的",
+    "主詞是 The one / The man / The house（單數）→ is"
+   ],
+   "examples": [
+    "The one with snow all around it is the coolest.",
+    "The man with the red hat is the tallest.",
+    "The house with the large garden is the prettiest."
+   ]
+  },
+  {
+   "title": "句型：All of us felt … when we …；V-ing 當主詞",
+   "points": [
+    "All of us felt + 形容詞 + when we + 過去式：我們…的時候都覺得…",
+    "動名詞當主詞：Soaking… / Sitting… is…",
+    "How + 形容詞!：How relaxing! / How fun!"
+   ],
+   "examples": [
+    "All of us felt tired when we stayed up too late.",
+    "All of us felt excited when we took a vacation.",
+    "Sitting in a hot spring is a good way to reduce stress."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "一、課文短文",
+   "bank": [
+    "surface",
+    "weather",
+    "relaxing",
+    "nature",
+    "minerals",
+    "underground",
+    "form",
+    "muscles"
+   ],
+   "lines": [
+    {
+     "text": "Hot springs are an amazing part of {{1}}. They {{2}} when {{3}} water becomes hot. When the water rises back to the Earth’s {{4}}, it’s a hot spring. People enjoy {{5}} in the warm water and looking at beautiful views. Some hot springs have {{6}} in the water. They help {{7}} relax and make skin soft. Hot springs are popular places to visit during cold {{8}}."
+    }
+   ],
+   "explain": {
+    "2": "form (v) 形成",
+    "3": "underground 地下的",
+    "5": "enjoy + V-ing"
+   },
+   "answers": {
+    "1": "D",
+    "2": "G",
+    "3": "F",
+    "4": "A",
+    "5": "C",
+    "6": "E",
+    "7": "H",
+    "8": "B"
+   }
+  },
+  {
+   "id": "s2",
+   "title": "二、對話與句型",
+   "bank": [
+    "coolest",
+    "in",
+    "Soaking",
+    "resort",
+    "relaxed",
+    "relaxing",
+    "with",
+    "temperatures",
+    "sometime"
+   ],
+   "lines": [
+    {
+     "label": "Conversation A",
+     "note": "(in the studio)"
+    },
+    {
+     "who": "Emily",
+     "text": "Wow. The one {{9}} snow all around it is the {{10}}. Where is it?"
+    },
+    {
+     "who": "Zach",
+     "text": "{{11}} the mountains of Japan. People soak in the hot water outside."
+    },
+    {
+     "who": "Emily",
+     "text": "How {{12}}!"
+    },
+    {
+     "label": "Conversation B"
+    },
+    {
+     "who": "Zach",
+     "text": "{{13}} in a hot spring in winter is especially nice!"
+    },
+    {
+     "who": "Emily",
+     "text": "I’ll have to try that {{14}}!"
+    },
+    {
+     "label": "Conversation C",
+     "note": "(in the coffee shop)"
+    },
+    {
+     "who": "Ivy",
+     "text": "My friends and I went to a hot springs {{15}}. The pools had different {{16}}."
+    },
+    {
+     "who": "Ivy",
+     "text": "All of us felt so {{17}} when we got out of the water."
+    },
+    {
+     "label": "圈選正確的形式"
+    },
+    {
+     "text": "He {{18}} walks to work. He doesn’t drive every day."
+    },
+    {
+     "text": "My grandparents live {{19}} the mountains."
+    },
+    {
+     "text": "The man with the red hat {{20}} the tallest."
+    }
+   ],
+   "options": {
+    "18": [
+     "sometime",
+     "sometimes",
+     "some time"
+    ],
+    "19": [
+     "in",
+     "on",
+     "at"
+    ],
+    "20": [
+     "is",
+     "are",
+     "be"
+    ]
+   },
+   "answers": {
+    "9": "G",
+    "10": "A",
+    "11": "B",
+    "12": "F",
+    "13": "C",
+    "14": "I",
+    "15": "D",
+    "16": "H",
+    "17": "E",
+    "18": "sometimes",
+    "19": "in",
+    "20": "is"
+   },
+   "explain": {
+    "9": "The … with … 描述是哪一個",
+    "10": "the + 最高級",
+    "11": "in the mountains（句首大寫）",
+    "12": "How relaxing! 修飾事情 → relaxing",
+    "13": "動名詞當主詞（句首大寫）",
+    "14": "sometime 改天",
+    "16": "temperature 溫度",
+    "17": "修飾人的感受 → relaxed",
+    "18": "頻率副詞「有時候」",
+    "19": "in the mountains",
+    "20": "主詞 The man 單數"
+   }
+  },
+  {
+   "id": "s3",
+   "title": "三、新編對話：寒假去泡湯",
+   "bank": [
+    "minerals",
+    "trip",
+    "stress",
+    "pools",
+    "back",
+    "snow",
+    "muscles",
+    "outdoor",
+    "resort",
+    "indoor",
+    "nature",
+    "temperatures",
+    "pain",
+    "soaked",
+    "skin"
+   ],
+   "lines": [
+    {
+     "label": "Conversation",
+     "note": "(after winter vacation)"
+    },
+    {
+     "who": "Leo",
+     "text": "How was your {{21}}, Amy?"
+    },
+    {
+     "who": "Amy",
+     "text": "Great! My family went to a hot springs {{22}} in the mountains."
+    },
+    {
+     "who": "Leo",
+     "text": "Cool! Tell me about it."
+    },
+    {
+     "who": "Amy",
+     "text": "There were many hot {{23}}. Some were very hot, and some were just warm. They had different {{24}}."
+    },
+    {
+     "who": "Leo",
+     "text": "Were they inside or outside?"
+    },
+    {
+     "who": "Amy",
+     "text": "Both. I liked the {{25}} pools more than the {{26}} ones because there was {{27}} all around!"
+    },
+    {
+     "who": "Leo",
+     "text": "That sounds amazing."
+    },
+    {
+     "who": "Amy",
+     "text": "We {{28}} in the water for an hour. My {{29}} felt so relaxed, and my {{30}} felt soft."
+    },
+    {
+     "who": "Leo",
+     "text": "Is that because of the {{31}} in the water?"
+    },
+    {
+     "who": "Amy",
+     "text": "Yes. My grandpa has {{32}} problems. The warm water helped his {{33}}."
+    },
+    {
+     "who": "Leo",
+     "text": "Sitting in a hot spring is a good way to reduce {{34}}, too."
+    },
+    {
+     "who": "Amy",
+     "text": "Right. I love {{35}}. Hot springs are an amazing part of it."
+    }
+   ],
+   "explain": {
+    "25": "outdoor 戶外的（四周有雪）",
+    "26": "indoor 室內的",
+    "28": "soak 浸泡；過去式 soaked",
+    "34": "reduce stress 減輕壓力"
+   },
+   "answers": {
+    "21": "B",
+    "22": "I",
+    "23": "D",
+    "24": "L",
+    "25": "H",
+    "26": "J",
+    "27": "F",
+    "28": "N",
+    "29": "G",
+    "30": "O",
+    "31": "A",
+    "32": "E",
+    "33": "M",
+    "34": "C",
+    "35": "K"
+   }
+  },
+  {
+   "id": "s4",
+   "title": "四、文意理解：關於溫泉",
+   "bank": [
+    "muscle aches",
+    "underground",
+    "cold",
+    "sad",
+    "surface",
+    "hot",
+    "only inside",
+    "inside and outside"
+   ],
+   "lines": [
+    {
+     "text": "A hot spring forms when {{36}} water becomes hot."
+    },
+    {
+     "text": "The hot water rises back to the Earth’s {{37}}."
+    },
+    {
+     "text": "Hot springs are popular places to visit in {{38}} weather."
+    },
+    {
+     "text": "People soak in hot springs {{39}}, not only indoors."
+    },
+    {
+     "text": "Warm water and minerals can help {{40}} and pains."
+    }
+   ],
+   "explain": {
+    "39": "課本 Quiz：People only soak in hot springs inside. → F",
+    "40": "Find It：What can help muscle aches and pains?"
+   },
+   "answers": {
+    "36": "B",
+    "37": "E",
+    "38": "C",
+    "39": "H",
+    "40": "A"
+   }
+  }
+ ]
+}

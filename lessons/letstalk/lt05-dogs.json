@@ -1,0 +1,447 @@
+{
+ "id": "lt05-dogs",
+ "title": "第五課 Sit and Stay!",
+ "subtitle": "12/1–12/2 · 課本 p.10–12",
+ "slides": [
+  {
+   "title": "課文大意：怎麼訓練狗狗",
+   "points": [
+    "Training（訓練）幫助狗學會 obey（服從）、聽人的話。",
+    "短短的課最有效：一開始每次 5–10 分鐘，每天安排訓練時間；動物要練習很多次才學得會。",
+    "每次都用同樣的 commands（指令）：選了 “stay” 當指令，就一直用它。",
+    "狗做得好時給 treats（零食）或 praise（讚美），學得更快。時間久了，狗會變得很 obedient（聽話的）。"
+   ],
+   "examples": [
+    "Training helps dogs learn to obey and to listen to people.",
+    "With time and practice, dogs can become very obedient pets."
+   ]
+  },
+  {
+   "title": "對話大意：Zach 要養狗、Milo 教 Gus",
+   "points": [
+    "Zach 的孩子想養狗，Emily 說要 train 牠們、教牠們服從指令：sit、stay、come。",
+    "要常常練習，還要 review（複習）才不會忘；指令不要改來改去。",
+    "Milo 想教朋友的狗 Gus 一些 tricks（把戲）；Gus 很有 energy（精力），會撲人。",
+    "Betty 說：命令 → 服從 → 給 reward（獎賞）；訓練時間要短，並在成功時結束。"
+   ],
+   "examples": [
+    "It sounds like he needs more training.",
+    "Keep the training time short. And end it with success."
+   ]
+  },
+  {
+   "title": "重點單字（一）",
+   "points": [
+    "train (v) 訓練：He's training his dog to play dead.（training (n) 訓練）",
+    "command (n) 指示；命令：He gave the command to stop.",
+    "stay (v) 待著不動；留下：Stay there until I come back.",
+    "treat (n) 零食；點心：Candy is her favorite treat.",
+    "praise (n)(v) 讚美：Give them praise for doing well. / The teacher praised her students."
+   ],
+   "tip": "praise 當名詞不可數：give them praise ✓，a praise ✗"
+  },
+  {
+   "title": "重點單字（二）",
+   "points": [
+    "trick (n) 把戲；技巧：Does Kasper know any tricks?",
+    "energy (n) 精力；能量：The boys have a lot of energy.",
+    "sound (v) 聽起來像：You sound tired. Please get some rest.",
+    "besides (prep) 除了…之外（還有）：What do you play besides baseball?",
+    "reward (n) 獎賞：The boy got a reward for being good.",
+    "obedient (adj) 聽話的；obey (v) 服從"
+   ],
+   "tip": "besides（除了…還有，加進去） vs. except（除了…以外，排除）"
+  },
+  {
+   "title": "片語：think about / think of",
+   "points": [
+    "think about：針對某主題比較深入、全面地思考",
+    "think of：忽然想到某事；瞬間的聯想"
+   ],
+   "examples": [
+    "What are you thinking about?",
+    "Let me think about where to go later.",
+    "Don't think about work today.",
+    "I thought of a good game!",
+    "Think of a number from 1 to 10."
+   ]
+  },
+  {
+   "title": "review 的用法：re- ＝重複",
+   "points": [
+    "re-（重複）＋ view（看）→ review",
+    "動詞「複習」、動詞「檢查、審查」、名詞「評論」"
+   ],
+   "examples": [
+    "And review so they don't forget.",
+    "Let's review the words we learned yesterday.",
+    "Please review this report before you send it to the boss.",
+    "The restaurant got a five-star review."
+   ]
+  },
+  {
+   "title": "I'm not sure …：三種用法",
+   "points": [
+    "1. 不確定：I'm not sure + 名詞子句",
+    "2. 委婉拒絕或猶豫：I'm not sure about…",
+    "3. 禮貌表達不贊同：I'm not sure that's a good idea."
+   ],
+   "examples": [
+    "I'm not sure, but he's big.",
+    "I'm not sure what time the meeting starts.",
+    "I'm not sure about this dress. Can I try another one?",
+    "I'm not sure that's a good idea."
+   ]
+  },
+  {
+   "title": "reward：可數 vs. 不可數",
+   "points": [
+    "可數：具體的獎勵或報酬（a reward）",
+    "不可數：抽象的成就感、回報"
+   ],
+   "examples": [
+    "When they obey, give them a reward.",
+    "My dad gave me a bicycle as a reward.",
+    "There is a $50 reward for the lost cat.",
+    "She finds great reward in teaching children."
+   ]
+  },
+  {
+   "title": "句型：It sounds like + 句子",
+   "points": [
+    "聽起來好像…：It sounds like + 主詞 + 動詞",
+    "sound + 形容詞：You sound tired.（聽起來很累）"
+   ],
+   "examples": [
+    "It sounds like he needs more training.",
+    "It sounds like she wants to leave now.",
+    "It sounds like they plan to help us."
+   ],
+   "tip": "It sounds like 後面接完整句子；sound 後面直接接形容詞，不加 like。"
+  },
+  {
+   "title": "句型：They should … ／ have to ／ so",
+   "points": [
+    "should + 原形動詞：應該…",
+    "have to + 原形動詞：必須…（You have to train them.）",
+    "so + 句子：以便、所以（practice a lot so they learn）",
+    "help + 受詞 + (to) V：Training helps dogs learn to obey."
+   ],
+   "examples": [
+    "They should learn to sit, stay and come.",
+    "They should buy a gift for their mom.",
+    "They should practice their English.",
+    "You have to practice with them a lot so they learn."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "一、課文短文",
+   "bank": [
+    "obey",
+    "commands",
+    "Training",
+    "obedient",
+    "praise",
+    "practice",
+    "treats",
+    "lessons"
+   ],
+   "lines": [
+    {
+     "text": "{{1}} helps dogs learn to {{2}} and to listen to people. Short {{3}} work best, beginning with about 5–10 minutes each. Animals need to {{4}} many times to learn something. It is also important to use the same {{5}} each time. Dogs also learn faster when they get {{6}} or {{7}} for doing well. With time and practice, dogs can become very {{8}} pets."
+    }
+   ],
+   "explain": {
+    "1": "動名詞當主詞（句首大寫）",
+    "2": "learn to obey 學會服從",
+    "6": "treat 零食；get treats 得到零食",
+    "8": "obedient 聽話的"
+   },
+   "answers": {
+    "1": "C",
+    "2": "A",
+    "3": "H",
+    "4": "F",
+    "5": "B",
+    "6": "G",
+    "7": "E",
+    "8": "D"
+   }
+  },
+  {
+   "id": "s2",
+   "title": "二、對話與句型",
+   "bank": [
+    "of",
+    "train",
+    "sounds",
+    "reward",
+    "so",
+    "sure",
+    "besides",
+    "review",
+    "about"
+   ],
+   "lines": [
+    {
+     "label": "Conversation A",
+     "note": "(in the coffee shop)"
+    },
+    {
+     "who": "Emily",
+     "text": "Hi, Zach. What are you thinking {{9}}?"
+    },
+    {
+     "who": "Zach",
+     "text": "My kids want to get a dog. But I’m not {{10}} about that."
+    },
+    {
+     "who": "Emily",
+     "text": "Dogs are good pets. But you have to {{11}} them."
+    },
+    {
+     "label": "Conversation B"
+    },
+    {
+     "who": "Emily",
+     "text": "You have to practice with them a lot {{12}} they learn."
+    },
+    {
+     "who": "Zach",
+     "text": "And {{13}} so they don’t forget."
+    },
+    {
+     "label": "Conversation C",
+     "note": "(in a park)"
+    },
+    {
+     "who": "Milo",
+     "text": "Gus has a lot of energy. He jumps on people."
+    },
+    {
+     "who": "Betty",
+     "text": "It {{14}} like he needs more training. Dogs need to obey people {{15}} their owner."
+    },
+    {
+     "who": "Betty",
+     "text": "Give them a command. When they obey, give them a {{16}}."
+    },
+    {
+     "label": "Conversation D"
+    },
+    {
+     "who": "Zach",
+     "text": "Hey, I just thought {{17}} a good name for our dog: Lucky!"
+    },
+    {
+     "label": "圈選正確的形式"
+    },
+    {
+     "text": "You {{18}} tired. Please get some rest."
+    },
+    {
+     "text": "It sounds like they {{19}} to help us."
+    },
+    {
+     "text": "They should {{20}} their English."
+    }
+   ],
+   "options": {
+    "18": [
+     "sound",
+     "sound like",
+     "sounds like"
+    ],
+    "19": [
+     "plan",
+     "planning",
+     "to plan"
+    ],
+    "20": [
+     "practice",
+     "practices",
+     "practicing"
+    ]
+   },
+   "answers": {
+    "9": "I",
+    "10": "F",
+    "11": "B",
+    "12": "E",
+    "13": "H",
+    "14": "C",
+    "15": "G",
+    "16": "D",
+    "17": "A",
+    "18": "sound",
+    "19": "plan",
+    "20": "practice"
+   },
+   "explain": {
+    "9": "think about 深入思考",
+    "10": "I’m not sure about… 不確定",
+    "12": "so + 句子：以便",
+    "13": "review 複習",
+    "14": "It sounds like + 句子",
+    "15": "besides 除了…之外（還有）",
+    "16": "a reward 具體的獎賞",
+    "17": "think of 忽然想到",
+    "18": "sound + 形容詞（不加 like）",
+    "19": "It sounds like + 完整句子",
+    "20": "should + 原形動詞"
+   }
+  },
+  {
+   "id": "s3",
+   "title": "三、新編對話：我的新小狗",
+   "bank": [
+    "practice",
+    "sit",
+    "short",
+    "commands",
+    "same",
+    "puppy",
+    "tricks",
+    "energy",
+    "train",
+    "treat",
+    "forget",
+    "praise",
+    "success",
+    "obedient",
+    "change"
+   ],
+   "lines": [
+    {
+     "label": "Conversation",
+     "note": "(at school)"
+    },
+    {
+     "who": "Amy",
+     "text": "I have a new {{21}}! His name is Max. He’s only three months old."
+    },
+    {
+     "who": "Leo",
+     "text": "So cute! Is he a good dog?"
+    },
+    {
+     "who": "Amy",
+     "text": "Not yet. He has a lot of {{22}}. He runs and jumps all day."
+    },
+    {
+     "who": "Leo",
+     "text": "Does he know any {{23}}?"
+    },
+    {
+     "who": "Amy",
+     "text": "No. I want to {{24}} him, but I don’t know how."
+    },
+    {
+     "who": "Leo",
+     "text": "Start with easy {{25}}, like “{{26}},” “stay” and “come.”"
+    },
+    {
+     "who": "Amy",
+     "text": "OK. Should I use different words?"
+    },
+    {
+     "who": "Leo",
+     "text": "No. Use the {{27}} words every time. Don’t {{28}} them."
+    },
+    {
+     "who": "Amy",
+     "text": "What should I do when he obeys?"
+    },
+    {
+     "who": "Leo",
+     "text": "Give him a {{29}}, like a small piece of meat. Or {{30}} him: “Good boy!”"
+    },
+    {
+     "who": "Amy",
+     "text": "How long is each lesson?"
+    },
+    {
+     "who": "Leo",
+     "text": "Keep it {{31}}, only 5–10 minutes. And end it with {{32}}."
+    },
+    {
+     "who": "Amy",
+     "text": "Do we need to {{33}} every day?"
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, and review often so he doesn’t {{34}}. Soon Max will be very {{35}}!"
+    }
+   ],
+   "explain": {
+    "21": "puppy 小狗",
+    "23": "trick 把戲",
+    "28": "指令不要改",
+    "30": "praise (v) 讚美",
+    "32": "end it with success 在成功時結束"
+   },
+   "answers": {
+    "21": "F",
+    "22": "H",
+    "23": "G",
+    "24": "I",
+    "25": "D",
+    "26": "B",
+    "27": "E",
+    "28": "O",
+    "29": "J",
+    "30": "L",
+    "31": "C",
+    "32": "M",
+    "33": "A",
+    "34": "K",
+    "35": "N"
+   }
+  },
+  {
+   "id": "s4",
+   "title": "四、文意理解：訓練狗的對與錯",
+   "bank": [
+    "besides",
+    "every day",
+    "obey",
+    "the same",
+    "change",
+    "an hour",
+    "only",
+    "5–10 minutes"
+   ],
+   "lines": [
+    {
+     "text": "A good training lesson for a dog is about {{36}} long."
+    },
+    {
+     "text": "You should plan a training time {{37}}."
+    },
+    {
+     "text": "Always use {{38}} commands. Don’t change them."
+    },
+    {
+     "text": "When a dog does what you say, it is learning to {{39}}."
+    },
+    {
+     "text": "Dogs need to obey other people {{40}} their owner."
+    }
+   ],
+   "explain": {
+    "36": "課文：beginning with about 5–10 minutes",
+    "40": "不是 only 只聽主人的"
+   },
+   "answers": {
+    "36": "H",
+    "37": "B",
+    "38": "D",
+    "39": "C",
+    "40": "A"
+   }
+  }
+ ]
+}

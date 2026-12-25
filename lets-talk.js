@@ -1,7 +1,7 @@
 // 大家說英語分頁：題庫在 lessons/letstalk/（例如 lt02-photos.json）
 // 每課有「重點提醒」投影片＋學習單（字母選項填空、圈選題）。成績只存在這台裝置，不影響闖關積分。
 (function(){
- const FILES = ['letstalk/lt02-photos.json', 'letstalk/lt03-cats.json', 'letstalk/lt04-eyes.json'];
+ const FILES = ['letstalk/lt02-photos.json', 'letstalk/lt03-cats.json', 'letstalk/lt04-eyes.json', 'letstalk/lt05-dogs.json', 'letstalk/lt06-hotsprings.json', 'letstalk/lt07-chat.json', 'letstalk/lt08-gifts.json'];
  const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
  let lessons = null;
  const css = document.createElement('style');
