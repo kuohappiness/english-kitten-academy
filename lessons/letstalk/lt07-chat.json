@@ -1,0 +1,441 @@
+{
+ "id": "lt07-chat",
+ "title": "第七課 Chat With a Friend",
+ "subtitle": "12/21–12/22 · 課本 p.40–42",
+ "slides": [
+  {
+   "title": "課文大意：和朋友傳訊息聊天",
+   "points": [
+    "很多人用 text（傳簡訊）和朋友 chat（聊天），朋友會回覆你的 messages（訊息）。",
+    "你可能會問：“Hey, what are you up to?”（在幹嘛？）或 “Where are you?”",
+    "朋友可能 right away（馬上）回答，也可能 after a while（過一會兒）才 respond（回應）。",
+    "朋友可能回：“I'm just chilling at home.”（在家放空）或 “I'm at the gym.” 用簡訊聊天很方便。"
+   ],
+   "examples": [
+    "Many people chat by text. It's very convenient."
+   ]
+  },
+  {
+   "title": "對話大意：Ken 在家放空、Ivy 期待聖誕節",
+   "points": [
+    "Emily 和 Milo 在 gym（健身房）遇到，Milo 傳訊息問 Ken 在哪；Ken 在家 chilling，不想來。",
+    "Emily 很忙，在規劃一個 fancy（華麗的）聖誕活動；Ivy 很期待聖誕節，喜歡跟親友相處。",
+    "Ken 本來要傳訊息給 Ivy，後來 decided（決定）in person（當面）問她。",
+    "Ken 在 editing（編輯）Zach 的旅遊 interview（訪談），Ivy 說 Zach 隨時會回來。"
+   ],
+   "examples": [
+    "Sometimes I'm too busy. So I can't text back right away.",
+    "He'll be back any minute."
+   ]
+  },
+  {
+   "title": "重點單字（一）",
+   "points": [
+    "chat (v) 閒談，聊天：My sister likes to chat with people.",
+    "message (n) 訊息：Becky writes long messages.",
+    "right away (idiom) 馬上，立即：I can't give an answer right away.",
+    "while (n) 片刻；一段時間：I have to rest a while first.",
+    "gym (n) 健身房：My brother goes to the gym every day."
+   ],
+   "tip": "chat 的 -ing／過去式要重複 t：chatting、chatted"
+  },
+  {
+   "title": "重點單字（二）",
+   "points": [
+    "fancy (adj) 華麗的，別緻的：What are you wearing to the fancy party?",
+    "agree (v) 同意：I agree. We should just say yes.",
+    "decide (v) 決定：Did you decide to stay home tonight?",
+    "in person (idiom) 親自，當面：Let's talk about this in person.",
+    "interview (n) 採訪；面試：Please come in for your interview now.",
+    "respond (v) 回應；chill (v) 放空、放鬆；edit (v) 編輯"
+   ],
+   "tip": "decide to + V：decided to check with you in person"
+  },
+  {
+   "title": "while 的片語",
+   "points": [
+    "after a while：過一會兒、不久之後",
+    "for a while：一陣子",
+    "once in a while：偶爾"
+   ],
+   "examples": [
+    "But sometimes he responds after a while.",
+    "It rained at first, but after a while, the sun came out.",
+    "Please wait here for a while.",
+    "We go to the movies once in a while."
+   ]
+  },
+  {
+   "title": "V + someone + back：回覆、回報",
+   "points": [
+    "副詞 back 有「反回」的意思。",
+    "text him back 回他簡訊、call you back 回電話、pay you back 還錢"
+   ],
+   "examples": [
+    "Are you going to text him back?",
+    "My friend texted me back.",
+    "I am busy now. I will call you back later.",
+    "Thank you for the money. I will pay you back tomorrow."
+   ]
+  },
+  {
+   "title": "worry：名詞 vs. 動詞",
+   "points": [
+    "名詞：worry 憂慮（No worries! 別擔心／沒關係）",
+    "動詞：worry (about) 擔心"
+   ],
+   "examples": [
+    "No worries! Talk to you later, bye.",
+    "Finding a job is her biggest worry right now.",
+    "Your health is my only worry.",
+    "Don't worry. Everything will be fine.",
+    "My parents worry about me all the time."
+   ]
+  },
+  {
+   "title": "get off 的用法",
+   "points": [
+    "get off the phone：結束通話、掛電話",
+    "off 有「離開、停止使用」的感覺，後面接不同名詞意思不同。"
+   ],
+   "examples": [
+    "I just got off the phone with Emily.",
+    "Get off the table! It is dangerous.",
+    "I usually get off work at 6:00 p.m.",
+    "We should get off the bus at the next stop."
+   ]
+  },
+  {
+   "title": "句型：Is … at …?",
+   "points": [
+    "問某人是否在某地：Is + 人 + at/in + 地點?",
+    "回答：Yes, he is. / No, he isn't. He's at home."
+   ],
+   "examples": [
+    "Is he here at the gym, too?",
+    "Is your mom at the store?",
+    "Is Bill at school?"
+   ]
+  },
+  {
+   "title": "句型：enjoy / keep / love to",
+   "points": [
+    "enjoy + V-ing：喜歡做…（I enjoy spending time…）",
+    "keep + V-ing：持續做…（keep chatting）",
+    "would love to + V：很想…；do have to：真的必須（加強語氣）",
+    "be busy + V-ing：忙著做…（I'm busy planning…）"
+   ],
+   "examples": [
+    "I enjoy spending time with friends and family at this time of year.",
+    "I enjoy spending weekends with my dad at the lake.",
+    "I'd love to keep chatting, but I do have to go now."
+   ],
+   "tip": "enjoy to spend ✗ → enjoy spending ✓"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "title": "一、課文短文",
+   "bank": [
+    "messages",
+    "gym",
+    "respond",
+    "chilling",
+    "right away",
+    "up to",
+    "while",
+    "chat"
+   ],
+   "lines": [
+    {
+     "text": "How do you {{1}} with your friends? Maybe you text them, and they reply to your {{2}}. You might ask, “Hey, what are you {{3}}?” or “Where are you?” They may answer {{4}}. Or they may {{5}} after a {{6}}. Your friend might text back, “I’m just {{7}} at home.” or “I’m at the {{8}}.” Many people chat by text. It’s very convenient."
+    }
+   ],
+   "explain": {
+    "3": "What are you up to? 你在做什麼？",
+    "6": "after a while 過一會兒",
+    "7": "chill 放空；be + V-ing"
+   },
+   "answers": {
+    "1": "H",
+    "2": "A",
+    "3": "F",
+    "4": "E",
+    "5": "C",
+    "6": "G",
+    "7": "D",
+    "8": "B"
+   }
+  },
+  {
+   "id": "s2",
+   "title": "二、對話與句型",
+   "bank": [
+    "at",
+    "off",
+    "chatting",
+    "planning",
+    "person",
+    "decided",
+    "back",
+    "spending",
+    "worries"
+   ],
+   "lines": [
+    {
+     "label": "Conversation A",
+     "note": "(at the gym)"
+    },
+    {
+     "who": "Emily",
+     "text": "Where’s Ken? Is he here {{9}} the gym, too?"
+    },
+    {
+     "who": "Milo",
+     "text": "No, he’s at home. His message says, “I’m just chilling.”"
+    },
+    {
+     "who": "Emily",
+     "text": "Are you going to text him {{10}}?"
+    },
+    {
+     "label": "Conversation B",
+     "note": "(in the studio)"
+    },
+    {
+     "who": "Emily",
+     "text": "I’m busy {{11}} a fancy Christmas event."
+    },
+    {
+     "who": "Ivy",
+     "text": "I enjoy {{12}} time with friends and family at this time of year."
+    },
+    {
+     "who": "Emily",
+     "text": "I agree. I’d love to keep {{13}}, but I do have to go now."
+    },
+    {
+     "who": "Ivy",
+     "text": "No {{14}}! Talk to you later, bye."
+    },
+    {
+     "label": "Conversation C",
+     "note": "(later)"
+    },
+    {
+     "who": "Ivy",
+     "text": "I just got {{15}} the phone with Emily. What’s up?"
+    },
+    {
+     "who": "Ken",
+     "text": "I was going to text you. But I {{16}} to check with you in {{17}}."
+    },
+    {
+     "label": "圈選正確的形式"
+    },
+    {
+     "text": "Please wait here for a {{18}}."
+    },
+    {
+     "text": "Don’t {{19}}. Everything will be fine."
+    },
+    {
+     "text": "I enjoy {{20}} weekends with my dad at the lake."
+    }
+   ],
+   "options": {
+    "18": [
+     "while",
+     "whiles",
+     "while ago"
+    ],
+    "19": [
+     "worry",
+     "worries",
+     "worried"
+    ],
+    "20": [
+     "spend",
+     "to spend",
+     "spending"
+    ]
+   },
+   "answers": {
+    "9": "A",
+    "10": "G",
+    "11": "D",
+    "12": "H",
+    "13": "C",
+    "14": "I",
+    "15": "B",
+    "16": "F",
+    "17": "E",
+    "18": "while",
+    "19": "worry",
+    "20": "spending"
+   },
+   "explain": {
+    "9": "Is … at …? at the gym",
+    "10": "text someone back 回訊息",
+    "11": "be busy + V-ing",
+    "12": "enjoy + V-ing",
+    "13": "keep + V-ing",
+    "14": "No worries! 名詞複數",
+    "15": "get off the phone 掛電話",
+    "16": "decide to + V（過去式）",
+    "17": "in person 當面",
+    "18": "for a while 一下子",
+    "19": "Don’t + 原形動詞 worry",
+    "20": "enjoy + V-ing"
+   }
+  },
+  {
+   "id": "s3",
+   "title": "三、新編對話：週末傳訊息",
+   "bank": [
+    "text",
+    "worries",
+    "in person",
+    "agree",
+    "respond",
+    "messages",
+    "chilling",
+    "busy",
+    "gym",
+    "right away",
+    "decide",
+    "while",
+    "fancy",
+    "interview",
+    "chat"
+   ],
+   "lines": [
+    {
+     "label": "Conversation",
+     "note": "(Saturday afternoon)"
+    },
+    {
+     "who": "Amy",
+     "text": "Hi, Leo! I tried to {{21}} you this morning. What were you up to?"
+    },
+    {
+     "who": "Leo",
+     "text": "Sorry! I was just {{22}} at home and watching TV. I didn’t check my {{23}}."
+    },
+    {
+     "who": "Amy",
+     "text": "That’s OK. You don’t have to reply {{24}}."
+    },
+    {
+     "who": "Leo",
+     "text": "Sometimes I’m too {{25}}, so I {{26}} after a {{27}}."
+    },
+    {
+     "who": "Amy",
+     "text": "Same here. Now I’m at the {{28}}. I’m exercising with my sister."
+    },
+    {
+     "who": "Leo",
+     "text": "Can we {{29}} later? I have a question."
+    },
+    {
+     "who": "Amy",
+     "text": "Sure. Texting is easy, but I think talking face to face is better."
+    },
+    {
+     "who": "Leo",
+     "text": "I {{30}}. Let’s meet at the coffee shop."
+    },
+    {
+     "who": "Amy",
+     "text": "OK. Oh, my school is having a {{31}} Christmas party next week."
+    },
+    {
+     "who": "Leo",
+     "text": "Cool! What are you going to wear?"
+    },
+    {
+     "who": "Amy",
+     "text": "I can’t {{32}}. I’ll show you my dresses {{33}} at the coffee shop."
+    },
+    {
+     "who": "Leo",
+     "text": "Sorry, I’ll be a little late. I have a job {{34}} at four."
+    },
+    {
+     "who": "Amy",
+     "text": "No {{35}}! Good luck. See you later!"
+    }
+   ],
+   "explain": {
+    "24": "right away 馬上",
+    "27": "after a while 過一會兒",
+    "31": "fancy 華麗的",
+    "33": "in person 當面",
+    "34": "job interview 工作面試",
+    "35": "No worries! 沒關係"
+   },
+   "answers": {
+    "21": "A",
+    "22": "G",
+    "23": "F",
+    "24": "J",
+    "25": "H",
+    "26": "E",
+    "27": "L",
+    "28": "I",
+    "29": "O",
+    "30": "D",
+    "31": "M",
+    "32": "K",
+    "33": "C",
+    "34": "N",
+    "35": "B"
+   }
+  },
+  {
+   "id": "s4",
+   "title": "四、文意理解：誰在哪裡？",
+   "bank": [
+    "Christmas",
+    "at the gym",
+    "editing",
+    "at home",
+    "sleeping",
+    "too busy",
+    "in person",
+    "at school"
+   ],
+   "lines": [
+    {
+     "text": "Ken is {{36}}. He is chilling and relaxing."
+    },
+    {
+     "text": "Emily and Milo are {{37}}. They are going to exercise."
+    },
+    {
+     "text": "Emily can’t text back right away when she is {{38}}."
+    },
+    {
+     "text": "Ken is {{39}} Zach’s travel interview with Bella."
+    },
+    {
+     "text": "Ken decided to ask Ivy {{40}}, not by text."
+    }
+   ],
+   "explain": {
+    "36": "Quiz：Where is Ken? → B. At home",
+    "38": "Find It：When can’t Emily text back right away?",
+    "39": "Find It：What is Ken editing?"
+   },
+   "answers": {
+    "36": "D",
+    "37": "B",
+    "38": "F",
+    "39": "C",
+    "40": "G"
+   }
+  }
+ ]
+}
